@@ -15,3 +15,7 @@ Data: football-data.co.uk. Not a betting system: no league is profitable in back
 - `daily.sh` – everything in one go: fresh data, model, forecasts, dashboard files, and the tracker
 - `tracker.py` – saves each forecast before kick-off in `output/history/predictions.csv` (first forecast per game is kept)
   and grades past games against results in `output/dashboard/tracker.json`
+
+## Team news (Premier League)
+
+`fpl.py` reads the official Fantasy Premier League data each day: who is injured, suspended or doubtful (with chance of playing), each player's season xG + xA and minutes, and recent form. For each team it works out the share of attack (xG + xA) and of goalkeeper/defender minutes that is missing, and turns that into multipliers on the team's expected goals scored and conceded (capped at ±25%). `forecast.py` applies them to Premier League games in the next 10 days and also keeps the forecast before team news (`base_*` columns), so the tracker can measure whether the news helps. The sizes are set by judgement: FPL gives no injury history, so this part cannot be backtested yet. Daily snapshots are saved in `data/fpl/` to build that history.

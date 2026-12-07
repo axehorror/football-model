@@ -10,8 +10,33 @@ fx = pd.read_csv(os.path.join(m.RAW, "fixtures.csv"), encoding="latin-1")
 fx.columns = [c.lstrip("﻿ï»¿") for c in fx.columns]
 fx["date"] = m._parse_dates(fx["Date"])
 fx = fx[(fx.date >= today) & fx.Div.isin(m.LEAGUES)]
+fpl_path = os.path.join(m.OUT, "fpl_fixtures.csv")
+if NAME == "forecasts" and os.path.exists(fpl_path):  # Premier League games FPL lists before football-data does (no odds yet)
+    f = pd.read_csv(fpl_path, parse_dates=["date"])
+    f = f[(f.date >= today) & (f.date <= today + pd.Timedelta(days=10))]
+    have = set(zip(fx.date[fx.Div == "E0"], fx.HomeTeam[fx.Div == "E0"]))
+    f = f[[(d, h) not in have for d, h in zip(f.date, f.home)]]
+    fx = pd.concat([fx, pd.DataFrame({"Div": "E0", "date": f.date, "Time": f.time, "HomeTeam": f.home, "AwayTeam": f.away,
+                                      "AvgH": np.nan, "AvgD": np.nan, "AvgA": np.nan})], ignore_index=True)
 if NAME != "forecasts":  # only games whose result is not in the data yet
     fx = fx[fx.date < pd.Timestamp.today().normalize()]
+
+# Premier League team news (fpl.py): multipliers on each side's scoring rate for the coming games
+news_path = os.path.join(m.OUT, "team_news.csv")
+news = pd.read_csv(news_path).set_index("team") if NAME == "forecasts" and os.path.exists(news_path) else None
+
+
+def with_news(p, home, away):
+    """Scale the model's expected goals by team news, then redo the score probabilities."""
+    a = lambda t, c: float(news[c].get(t, 1.0))
+    lh = p["lh"] * a(home, "attack_mult") * a(away, "concede_mult")
+    la = p["la"] * a(away, "attack_mult") * a(home, "concede_mult")
+    M = m.score_matrix(lh, la)
+    i, j = np.unravel_index(M.argmax(), M.shape)
+    n = M.shape[0]
+    return dict(lh=lh, la=la, ph=np.tril(M, -1).sum(), pd=np.trace(M), pa=np.triu(M, 1).sum(),
+                over25=1 - M[np.add.outer(range(n), range(n)) <= 2].sum(), btts=M[1:, 1:].sum(), top_score=f"{i}-{j}")
+
 
 data = {c: m.load_understat(m.load_league(c)) for c in m.LEAGUES}
 coef = m.fit_xg_from_shots(pd.concat(data.values()))
@@ -25,14 +50,19 @@ for code, block in fx.groupby("Div"):
     train = played[(played.date < fit_at) & (played.date >= fit_at - pd.Timedelta(days=m.WINDOW))]
     params = m.fit(train, fit_at, m.prior_centers_for(df, fit_at, season))
     for r in block.itertuples():
-        p = m.predict(params, r.HomeTeam, r.AwayTeam)
+        p = base = m.predict(params, r.HomeTeam, r.AwayTeam)
+        adj = code == "E0" and news is not None and (r.date - today).days <= 10
+        if adj:
+            p = with_news(base, r.HomeTeam, r.AwayTeam)
         o = np.array([r.AvgH, r.AvgD, r.AvgA], float)
         imp = (1 / o) / (1 / o).sum() if np.isfinite(o).all() else [np.nan] * 3
         rows.append({"league": m.LEAGUES[code], "date": r.date.date(), "time": r.Time, "home": r.HomeTeam,
                      "away": r.AwayTeam, "xg_home": round(p["lh"], 2), "xg_away": round(p["la"], 2),
                      "p_home": round(p["ph"], 3), "p_draw": round(p["pd"], 3), "p_away": round(p["pa"], 3),
                      "mkt_home": round(imp[0], 3), "mkt_draw": round(imp[1], 3), "mkt_away": round(imp[2], 3),
-                     "over25": round(p["over25"], 3), "btts": round(p["btts"], 3), "likely_score": p["top_score"]})
+                     "over25": round(p["over25"], 3), "btts": round(p["btts"], 3), "likely_score": p["top_score"],
+                     "base_home": round(base["ph"], 3), "base_draw": round(base["pd"], 3), "base_away": round(base["pa"], 3),
+                     "team_news": bool(adj)})
     cur = set(df[df.season == season].home)
     for t in cur:
         ratings.append({"league": m.LEAGUES[code], "team": t, "attack": round(params["att"][t], 3),

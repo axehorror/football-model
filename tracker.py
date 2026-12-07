@@ -1,6 +1,6 @@
 """Prediction tracker: log every forecast before kick-off, then grade it against the result.
 
-- output/history/predictions.csv  — every forecast logged by forecast.py runs (first one per game is kept)
+- output/history/predictions.csv  — forecasts logged by daily runs (latest before kick-off is kept)
 - output/dashboard/tracker.json   — last DAYS days of games: prediction, market, result, right/wrong
 Games with no logged forecast fall back to the walk-forward backtest prediction (made with only
 earlier games), marked source="recomputed".
@@ -17,18 +17,24 @@ today = pd.Timestamp(sys.argv[1]) if len(sys.argv) > 1 else pd.Timestamp.today()
 CODE_OF = {v: k for k, v in m.LEAGUES.items()}
 OUTS = ["Home", "Draw", "Away"]
 
-# 1. log new forecasts (keep the first forecast made for each game)
+# 1. log new forecasts (the last one made before the game is kept)
 cols = ["made_on", "league", "date", "time", "home", "away", "p_home", "p_draw", "p_away",
-        "mkt_home", "mkt_draw", "mkt_away", "xg_home", "xg_away", "likely_score"]
+        "mkt_home", "mkt_draw", "mkt_away", "xg_home", "xg_away", "likely_score",
+        "base_home", "base_draw", "base_away", "team_news"]  # base_* = before the team-news adjustment
 log = pd.read_csv(LOG) if os.path.exists(LOG) else pd.DataFrame(columns=cols)
 fx = pd.read_csv(os.path.join(m.OUT, "forecasts.csv"))
 fx["made_on"] = str(today.date())
-new = fx[cols].merge(log[["league", "date", "home", "away"]], how="left", indicator=True,
-                     on=["league", "date", "home", "away"])
-new = new[new._merge == "left_only"].drop(columns="_merge")
+fx = fx.reindex(columns=cols)
+# games not yet played: replace the logged forecast with today's, so the latest team news counts
+key = ["league", "date", "home", "away"]
+fx["date"] = fx.date.astype(str)
+log["date"] = log.date.astype(str)
+upd = log.merge(fx[key], on=key, how="left", indicator=True)._merge == "both"
+new = fx[cols]
+log = log[~upd.values]
 log = pd.concat([log, new], ignore_index=True)
 log.to_csv(LOG, index=False)
-print(f"logged {len(new)} new forecasts, {len(log)} in total")
+print(f"logged {len(new)} forecasts ({int(upd.sum())} updated), {len(log)} in total")
 
 # 2. results + recomputed predictions for the last DAYS days
 start = today - pd.Timedelta(days=DAYS)
@@ -49,6 +55,8 @@ for code, name in m.LEAGUES.items():
             r = L.iloc[0]
             p = [r.p_home, r.p_draw, r.p_away]; mk = [r.mkt_home, r.mkt_draw, r.mkt_away]
             src, ls, t = "logged before kick-off", r.likely_score, r.time
+            if r.get("team_news") in (True, "True"):
+                src = "logged before kick-off, with team news"
         elif not (RC := rc[(rc.date == g.date) & (rc.home == g.home) & (rc.away == g.away)]).empty and \
                 bt[(bt.date == g.date) & (bt.home == g.home) & (bt.away == g.away)].empty:
             r = RC.iloc[0]

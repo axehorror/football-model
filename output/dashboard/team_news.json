@@ -1,0 +1,202 @@
+{
+ "rows": [
+  {
+   "team": "Sunderland",
+   "missing_attack_pct": 43.7,
+   "missing_defence_pct": 15.9,
+   "form_ratio": 1.34,
+   "attack_mult": 0.798,
+   "concede_mult": 1.032,
+   "key_absentees": "E.Le F\u00e9e (out); Xhaka (out); Meunier (out); Brobbey (50%); Ballard (out)"
+  },
+  {
+   "team": "Liverpool",
+   "missing_attack_pct": 26.2,
+   "missing_defence_pct": 1.2,
+   "form_ratio": 1.05,
+   "attack_mult": 0.871,
+   "concede_mult": 1.002,
+   "key_absentees": "Mac Allister (out); Barcola (out); Gakpo (out); Gravenberch (out); Frimpong (75%)"
+  },
+  {
+   "team": "Fulham",
+   "missing_attack_pct": 18.6,
+   "missing_defence_pct": 24.0,
+   "form_ratio": 0.79,
+   "attack_mult": 0.897,
+   "concede_mult": 1.048,
+   "key_absentees": "Bassey (out); King (75%); Bobb (out); Sessegnon (75%)"
+  },
+  {
+   "team": "Chelsea",
+   "missing_attack_pct": 14.8,
+   "missing_defence_pct": 21.9,
+   "form_ratio": 0.8,
+   "attack_mult": 0.916,
+   "concede_mult": 1.044,
+   "key_absentees": "Lacroix (out); Jo\u00e3o Pedro (out); Hato (out); James (out)"
+  },
+  {
+   "team": "Arsenal",
+   "missing_attack_pct": 12.0,
+   "missing_defence_pct": 0.0,
+   "form_ratio": 0.72,
+   "attack_mult": 0.926,
+   "concede_mult": 1.0,
+   "key_absentees": "Saka (out)"
+  },
+  {
+   "team": "Coventry",
+   "missing_attack_pct": 13.9,
+   "missing_defence_pct": 5.5,
+   "form_ratio": 0.98,
+   "attack_mult": 0.929,
+   "concede_mult": 1.011,
+   "key_absentees": "Yirenkyi (75%); Awoniyi (out); Amenda (out)"
+  },
+  {
+   "team": "Hull",
+   "missing_attack_pct": 13.4,
+   "missing_defence_pct": 1.0,
+   "form_ratio": 1.03,
+   "attack_mult": 0.934,
+   "concede_mult": 1.002,
+   "key_absentees": "Stroud (25%); Iroegbunam (out)"
+  },
+  {
+   "team": "Brighton",
+   "missing_attack_pct": 9.1,
+   "missing_defence_pct": 11.2,
+   "form_ratio": 0.76,
+   "attack_mult": 0.943,
+   "concede_mult": 1.022,
+   "key_absentees": "Dunk (out); Andr\u00e9s (out); Yalcouy\u00e9 (out)"
+  },
+  {
+   "team": "Tottenham",
+   "missing_attack_pct": 9.8,
+   "missing_defence_pct": 0.0,
+   "form_ratio": 0.85,
+   "attack_mult": 0.944,
+   "concede_mult": 1.0,
+   "key_absentees": "Tel (out); S\u00e1vio (out)"
+  },
+  {
+   "team": "Man United",
+   "missing_attack_pct": 9.4,
+   "missing_defence_pct": 18.8,
+   "form_ratio": 0.91,
+   "attack_mult": 0.948,
+   "concede_mult": 1.038,
+   "key_absentees": "Maguire (50%); Mainoo (75%); Yoro (50%); Shaw (50%); Rashford (out)"
+  },
+  {
+   "team": "Nott'm Forest",
+   "missing_attack_pct": 9.3,
+   "missing_defence_pct": 0.0,
+   "form_ratio": 1.05,
+   "attack_mult": 0.956,
+   "concede_mult": 1.0,
+   "key_absentees": "McAtee (out)"
+  },
+  {
+   "team": "Brentford",
+   "missing_attack_pct": 4.7,
+   "missing_defence_pct": 10.9,
+   "form_ratio": 0.91,
+   "attack_mult": 0.972,
+   "concede_mult": 1.022,
+   "key_absentees": "Hickey (out)"
+  },
+  {
+   "team": "Ipswich",
+   "missing_attack_pct": 1.8,
+   "missing_defence_pct": 0.8,
+   "form_ratio": 0.75,
+   "attack_mult": 0.978,
+   "concede_mult": 1.002,
+   "key_absentees": "Palacios (out)"
+  },
+  {
+   "team": "Crystal Palace",
+   "missing_attack_pct": 1.8,
+   "missing_defence_pct": 6.3,
+   "form_ratio": 0.81,
+   "attack_mult": 0.982,
+   "concede_mult": 1.013,
+   "key_absentees": "Mitchell (75%)"
+  },
+  {
+   "team": "Everton",
+   "missing_attack_pct": 0.3,
+   "missing_defence_pct": 0.0,
+   "form_ratio": 0.67,
+   "attack_mult": 0.982,
+   "concede_mult": 1.0,
+   "key_absentees": "None"
+  },
+  {
+   "team": "Leeds",
+   "missing_attack_pct": 3.3,
+   "missing_defence_pct": 0.0,
+   "form_ratio": 1.01,
+   "attack_mult": 0.984,
+   "concede_mult": 1.0,
+   "key_absentees": "Okafor (75%)"
+  },
+  {
+   "team": "Newcastle",
+   "missing_attack_pct": 2.4,
+   "missing_defence_pct": 13.9,
+   "form_ratio": 0.96,
+   "attack_mult": 0.986,
+   "concede_mult": 1.028,
+   "key_absentees": "Dedi\u0107 (out); Steur (75%)"
+  },
+  {
+   "team": "Man City",
+   "missing_attack_pct": 0.3,
+   "missing_defence_pct": 0.0,
+   "form_ratio": 0.77,
+   "attack_mult": 0.987,
+   "concede_mult": 1.0,
+   "key_absentees": "None"
+  },
+  {
+   "team": "Aston Villa",
+   "missing_attack_pct": 0.3,
+   "missing_defence_pct": 4.2,
+   "form_ratio": 0.81,
+   "attack_mult": 0.989,
+   "concede_mult": 1.008,
+   "key_absentees": "Mings (75%)"
+  },
+  {
+   "team": "Bournemouth",
+   "missing_attack_pct": 0.0,
+   "missing_defence_pct": 0.3,
+   "form_ratio": 0.97,
+   "attack_mult": 0.999,
+   "concede_mult": 1.001,
+   "key_absentees": "None"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Input",
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 07 Dec 2026"
+  },
+  {
+   "label": "fpl.py",
+   "value": "\"\"\"Premier League team news from the official Fantasy Premier League (FPL) data.\n\nFor each team, works out how much of its attack and defence is unavailable for the next game:\n- attack: share of the team's season xG + xA (expected goal involvements) produced by players who are\n  injured, suspended, doubtful or gone, weighted by how unlikely they are to play\n- defence: the same with minutes played by goalkeepers and defenders\n- form: available players' recent FPL form (points per game, last 30 days) vs their season average,\n  weighted by minutes\n\nThese become multipliers on the team's attack and defence in the goals model. FPL only gives the\nCURRENT status, not history, so the sizes below are judgement, not fitted: the tracker logs the\nmodel with and without them so the effect can be measured on real games.\nSaves a dated snapshot in data/fpl/ so the history can be rebuilt later.\n\"\"\"\nimport json, os, sys, urllib.request\nimport numpy as np, pandas as pd\n\nHERE = os.path.dirname(os.path.abspath(__file__))\nFPL = os.path.join(HERE, \"data\", \"fpl\"); os.makedirs(FPL, exist_ok=True)\nOUT = os.path.join(HERE, \"output\")\n\nREPLACEMENT = 0.5    # a stand-in produces about half of what the missing player did\nDEF_WEIGHT = 0.4     # losing all regular defenders/GK would add ~40% to goals conceded\nFORM_WEIGHT = 0.05   # hot/cold form moves goals by at most a few percent\nCAP = 0.25           # no team's attack or defence moves more than 25%\nNAMES = {\"Coventry City\": \"Coventry\", \"Hull City\": \"Hull\", \"Ipswich Town\": \"Ipswich\", \"Man Utd\": \"Man United\",\n         \"Spurs\": \"Tottenham\"}\n\n\ndef fetch(path):\n    req = urllib.request.Request(f\"https://fantasy.premierleague.com/api/{path}\", headers={\"User-Agent\": \"Mozilla/5.0\"})\n    return json.load(urllib.request.urlopen(req, timeout=60))\n\n\ndef load(today):\n    snap = os.path.join(FPL, f\"bootstrap_{today:%Y-%m-%d}.json\")\n    if os.path.exists(snap):\n        boot = json.load(open(snap))\n    else:\n        boot = fetch(\"bootstrap-static/\")\n        keep = [\"id\", \"web_name\", \"team\", \"element_type\", \"status\", \"chance_of_playing_next_round\", \"news\",\n                \"minutes\", \"expected_goal_involvements\", \"expected_goals\", \"expected_assists\", \"form\",\n                \"points_per_game\", \"starts\"]\n        boot = {\"teams\": [{\"id\": t[\"id\"], \"name\": t[\"name\"]} for t in boot[\"teams\"]],\n                \"events\": [{k: e[k] for k in (\"id\", \"name\", \"deadline_time\", \"is_current\", \"is_next\")} for e in boot[\"events\"]],\n                \"elements\": [{k: p.get(k) for k in keep} for p in boot[\"elements\"]]}\n        json.dump(boot, open(snap, \"w\"))\n    fx = fetch(\"fixtures/?future=1\")\n    return boot, fx\n\n\ndef team_news(boot):\n    teams = {t[\"id\"]: NAMES.get(t[\"name\"], t[\"name\"]) for t in boot[\"teams\"]}\n    p = pd.DataFrame(boot[\"elements\"])\n    for c in (\"minutes\", \"expected_goal_involvements\", \"form\", \"points_per_game\"):\n        p[c] = pd.to_numeric(p[c], errors=\"coerce\").fillna(0)\n    p = p[p.minutes > 0].copy()\n    # chance of playing: FPL gives it for flagged players; available players are 100%\n    p[\"play\"] = np.where(p.status == \"a\", 1.0, p.chance_of_playing_next_round.fillna(0).astype(float) / 100)\n    p[\"team_name\"] = p.team.map(teams)\n    rows, absentees = [], []\n    for tid, g in p.groupby(\"team\"):\n        xgi, mins = g.expected_goal_involvements, g.minutes\n        miss_att = float(((1 - g.play) * xgi).sum() / max(xgi.sum(), 1e-9))\n        d = g[g.element_type.isin([1, 2])]\n        miss_def = float(((1 - d.play) * d.minutes).sum() / max(d.minutes.sum(), 1e-9))\n        av = g[g.play > 0.5]\n        ppg = (av.points_per_game * av.minutes).sum() / max(av.minutes.sum(), 1)\n        form = (av.form * av.minutes).sum() / max(av.minutes.sum(), 1)\n        form_ratio = form / ppg if ppg > 0 else 1.0\n        att = np.clip(1 - REPLACEMENT * miss_att + FORM_WEIGHT * np.clip(form_ratio - 1, -1, 1), 1 - CAP, 1 + CAP)\n        dfn = np.clip(1 + DEF_WEIGHT * REPLACEMENT * miss_def, 1 - CAP, 1 + CAP)   # >1 = concedes more\n        out = g[g.play < 1].copy()\n        out[\"att_share\"] = out.expected_goal_involvements / max(xgi.sum(), 1e-9)\n        out[\"min_share\"] = out.minutes / max(mins.sum(), 1e-9)\n        out = out[(out.min_share > 0.02)].sort_values(\"min_share\", ascending=False)\n        names = \"; \".join(f\"{r.web_name} ({'out' if r.play == 0 else f'{round(r.play * 100)}%'})\" for r in out.head(6).itertuples())\n        rows.append({\"team\": teams[tid], \"missing_attack_pct\": round(100 * miss_att, 1), \"missing_defence_pct\": round(100 * miss_def, 1),\n                     \"form_ratio\": round(float(form_ratio), 2), \"attack_mult\": round(float(att), 3), \"concede_mult\": round(float(dfn), 3),\n                     \"key_absentees\": names or \"None\"})\n        for r in out.itertuples():\n            absentees.append({\"team\": teams[tid], \"player\": r.web_name, \"status\": {\"i\": \"Injured\", \"s\": \"Suspended\", \"d\": \"Doubtful\",\n                              \"u\": \"Unavailable\", \"n\": \"Not available\"}.get(r.status, r.status),\n                              \"chance\": round(r.play * 100), \"news\": r.news, \"share_of_team_minutes_pct\": round(100 * r.min_share, 1),\n                              \"share_of_team_xgi_pct\": round(100 * r.att_share, 1)})\n    return pd.DataFrame(rows).sort_values(\"attack_mult\"), pd.DataFrame(absentees)\n\n\ndef upcoming(boot, fx, today):\n    teams = {t[\"id\"]: NAMES.get(t[\"name\"], t[\"name\"]) for t in boot[\"teams\"]}\n    rows = []\n    for f in fx:\n        if not f.get(\"kickoff_time\"):\n            continue\n        k = pd.Timestamp(f[\"kickoff_time\"]).tz_convert(\"Europe/London\")\n        if k.tz_localize(None).normalize() >= today:\n            rows.append({\"date\": k.strftime(\"%Y-%m-%d\"), \"time\": k.strftime(\"%H:%M\"), \"home\": teams[f[\"team_h\"]],\n                         \"away\": teams[f[\"team_a\"]], \"gameweek\": f[\"event\"]})\n    return pd.DataFrame(rows)\n\n\nif __name__ == \"__main__\":\n    today = pd.Timestamp(sys.argv[1]) if len(sys.argv) > 1 else pd.Timestamp.today().normalize()\n    boot, fx = load(today)\n    news, absent = team_news(boot)\n    os.makedirs(OUT, exist_ok=True)\n    news.to_csv(os.path.join(OUT, \"team_news.csv\"), index=False)\n    absent.to_csv(os.path.join(OUT, \"absentees.csv\"), index=False)\n    upcoming(boot, fx, today).to_csv(os.path.join(OUT, \"fpl_fixtures.csv\"), index=False)\n    code = [{\"label\": n, \"value\": open(os.path.join(HERE, n)).read(), \"type\": \"code\", \"lang\": \"python\"} for n in (\"fpl.py\", \"forecast.py\")]\n    src = f\"Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), {today:%d %b %Y}\"\n    os.makedirs(os.path.join(OUT, \"dashboard\"), exist_ok=True)\n    for name, df in ((\"team_news\", news), (\"absentees\", absent)):\n        json.dump({\"rows\": json.loads(df.to_json(orient=\"records\")), \"meta\": [{\"label\": \"Input\", \"value\": src}] + code},\n                  open(os.path.join(OUT, \"dashboard\", f\"{name}.json\"), \"w\"), indent=1)\n    print(news.to_string(index=False))\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "forecast.py",
+   "value": "\"\"\"Forecast upcoming fixtures (data/raw/fixtures.csv) with the model fit on all results to date.\"\"\"\nimport os, sys\nimport numpy as np, pandas as pd\nimport model as m\n\ntoday = pd.Timestamp(sys.argv[1]) if len(sys.argv) > 1 else pd.Timestamp.today().normalize()\n# optional 2nd arg: output name (e.g. forecasts_recent) \u2014 used for recent games still awaiting results\nNAME = sys.argv[2] if len(sys.argv) > 2 else \"forecasts\"\nfx = pd.read_csv(os.path.join(m.RAW, \"fixtures.csv\"), encoding=\"latin-1\")\nfx.columns = [c.lstrip(\"\ufeff\u00ef\u00bb\u00bf\") for c in fx.columns]\nfx[\"date\"] = m._parse_dates(fx[\"Date\"])\nfx = fx[(fx.date >= today) & fx.Div.isin(m.LEAGUES)]\nfpl_path = os.path.join(m.OUT, \"fpl_fixtures.csv\")\nif NAME == \"forecasts\" and os.path.exists(fpl_path):  # Premier League games FPL lists before football-data does (no odds yet)\n    f = pd.read_csv(fpl_path, parse_dates=[\"date\"])\n    f = f[(f.date >= today) & (f.date <= today + pd.Timedelta(days=10))]\n    have = set(zip(fx.date[fx.Div == \"E0\"], fx.HomeTeam[fx.Div == \"E0\"]))\n    f = f[[(d, h) not in have for d, h in zip(f.date, f.home)]]\n    fx = pd.concat([fx, pd.DataFrame({\"Div\": \"E0\", \"date\": f.date, \"Time\": f.time, \"HomeTeam\": f.home, \"AwayTeam\": f.away,\n                                      \"AvgH\": np.nan, \"AvgD\": np.nan, \"AvgA\": np.nan})], ignore_index=True)\nif NAME != \"forecasts\":  # only games whose result is not in the data yet\n    fx = fx[fx.date < pd.Timestamp.today().normalize()]\n\n# Premier League team news (fpl.py): multipliers on each side's scoring rate for the coming games\nnews_path = os.path.join(m.OUT, \"team_news.csv\")\nnews = pd.read_csv(news_path).set_index(\"team\") if NAME == \"forecasts\" and os.path.exists(news_path) else None\n\n\ndef with_news(p, home, away):\n    \"\"\"Scale the model's expected goals by team news, then redo the score probabilities.\"\"\"\n    a = lambda t, c: float(news[c].get(t, 1.0))\n    lh = p[\"lh\"] * a(home, \"attack_mult\") * a(away, \"concede_mult\")\n    la = p[\"la\"] * a(away, \"attack_mult\") * a(home, \"concede_mult\")\n    M = m.score_matrix(lh, la)\n    i, j = np.unravel_index(M.argmax(), M.shape)\n    n = M.shape[0]\n    return dict(lh=lh, la=la, ph=np.tril(M, -1).sum(), pd=np.trace(M), pa=np.triu(M, 1).sum(),\n                over25=1 - M[np.add.outer(range(n), range(n)) <= 2].sum(), btts=M[1:, 1:].sum(), top_score=f\"{i}-{j}\")\n\n\ndata = {c: m.load_understat(m.load_league(c)) for c in m.LEAGUES}\ncoef = m.fit_xg_from_shots(pd.concat(data.values()))\nrows, ratings = [], []\nfor code, block in fx.groupby(\"Div\"):\n    df = m.add_xg_target(data[code], coef)\n    played = df[df.hg.notna()]\n    season = played.season.iat[-1]\n    # recent games: fit only on results before the first of them, as a pre-match forecast would\n    fit_at = today if NAME == \"forecasts\" else block.date.min()\n    train = played[(played.date < fit_at) & (played.date >= fit_at - pd.Timedelta(days=m.WINDOW))]\n    params = m.fit(train, fit_at, m.prior_centers_for(df, fit_at, season))\n    for r in block.itertuples():\n        p = base = m.predict(params, r.HomeTeam, r.AwayTeam)\n        adj = code == \"E0\" and news is not None and (r.date - today).days <= 10\n        if adj:\n            p = with_news(base, r.HomeTeam, r.AwayTeam)\n        o = np.array([r.AvgH, r.AvgD, r.AvgA], float)\n        imp = (1 / o) / (1 / o).sum() if np.isfinite(o).all() else [np.nan] * 3\n        rows.append({\"league\": m.LEAGUES[code], \"date\": r.date.date(), \"time\": r.Time, \"home\": r.HomeTeam,\n                     \"away\": r.AwayTeam, \"xg_home\": round(p[\"lh\"], 2), \"xg_away\": round(p[\"la\"], 2),\n                     \"p_home\": round(p[\"ph\"], 3), \"p_draw\": round(p[\"pd\"], 3), \"p_away\": round(p[\"pa\"], 3),\n                     \"mkt_home\": round(imp[0], 3), \"mkt_draw\": round(imp[1], 3), \"mkt_away\": round(imp[2], 3),\n                     \"over25\": round(p[\"over25\"], 3), \"btts\": round(p[\"btts\"], 3), \"likely_score\": p[\"top_score\"],\n                     \"base_home\": round(base[\"ph\"], 3), \"base_draw\": round(base[\"pd\"], 3), \"base_away\": round(base[\"pa\"], 3),\n                     \"team_news\": bool(adj)})\n    cur = set(df[df.season == season].home)\n    for t in cur:\n        ratings.append({\"league\": m.LEAGUES[code], \"team\": t, \"attack\": round(params[\"att\"][t], 3),\n                        \"defence\": round(params[\"def\"][t], 3),\n                        \"strength\": round(params[\"att\"][t] - params[\"def\"][t], 3)})\n\nos.makedirs(m.OUT, exist_ok=True)\nout = pd.DataFrame(rows).sort_values([\"date\", \"league\", \"time\"])\nout.to_csv(os.path.join(m.OUT, f\"{NAME}.csv\"), index=False)\nif NAME == \"forecasts\":\n    pd.DataFrame(ratings).sort_values([\"league\", \"strength\"], ascending=[True, False]).to_csv(\n        os.path.join(m.OUT, \"ratings.csv\"), index=False)\nprint(out.to_string(index=False))\n",
+   "type": "code",
+   "lang": "python"
+  }
+ ]
+}

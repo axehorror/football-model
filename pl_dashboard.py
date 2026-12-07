@@ -14,7 +14,14 @@ CODE = [{"label": n, "value": open(os.path.join(HERE, n)).read(), "type": "code"
         for n in ("model.py", "pl_dashboard.py")]
 
 
+def clean(v):  # NaN is not valid JSON: write null
+    if isinstance(v, dict): return {k: clean(x) for k, x in v.items()}
+    if isinstance(v, list): return [clean(x) for x in v]
+    return None if isinstance(v, float) and v != v else v
+
+
 def write(name, rows, inputs, extra_code=()):
+    rows = clean(rows)
     meta = [{"label": "Input", "value": inputs}] + CODE + [
         {"label": n, "value": open(os.path.join(HERE, n)).read(), "type": "code", "lang": "python"} for n in extra_code]
     json.dump({"rows": rows, "meta": meta}, open(os.path.join(OUTD, f"{name}.json"), "w"), indent=1, default=float)
@@ -109,12 +116,14 @@ fx = fx[fx.league == "Premier League"]
 fx_rows = []
 for r in fx.itertuples():
     M = m.score_matrix(r.xg_home, r.xg_away); i, j = map(int, r.likely_score.split("-"))
+    nn = lambda v: None if pd.isna(v) else v   # no odds yet for games FPL lists before football-data
     fx_rows.append({"match": f"{r.home} v {r.away}", "date": str(r.date), "time": r.time, "home": r.home, "away": r.away,
-                    "p_H": r.p_home, "p_D": r.p_draw, "p_A": r.p_away, "mkt_H": r.mkt_home, "mkt_D": r.mkt_draw,
-                    "mkt_A": r.mkt_away, "xg_H": r.xg_home, "xg_A": r.xg_away, "likely_score": r.likely_score,
-                    "p_likely_score": round(float(M[i, j]), 3), "p_over25": r.over25, "gap_H": round(r.p_home - r.mkt_home, 3)})
-write("fixtures", fx_rows, f"Model fitted on all results through {last:%d %b %Y}; market = average pre-match odds, margin removed",
-      ("forecast.py",))
+                    "p_H": r.p_home, "p_D": r.p_draw, "p_A": r.p_away, "mkt_H": nn(r.mkt_home), "mkt_D": nn(r.mkt_draw),
+                    "mkt_A": nn(r.mkt_away), "xg_H": r.xg_home, "xg_A": r.xg_away, "likely_score": r.likely_score,
+                    "p_likely_score": round(float(M[i, j]), 3), "p_over25": r.over25, "gap_H": nn(round(r.p_home - r.mkt_home, 3)),
+                    "base_H": r.base_home, "base_D": r.base_draw, "base_A": r.base_away, "team_news": bool(r.team_news)})
+write("fixtures", fx_rows, f"Model fitted on all results through {last:%d %b %Y}; market = average pre-match odds, margin removed; "
+      "team news = Fantasy Premier League injuries, suspensions and form (base_* = before team news)", ("forecast.py", "fpl.py"))
 
 for name in ("league_summary", "league_fixtures"):
     p = os.path.join(OUTD, f"{name}.json")
