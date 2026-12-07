@@ -9,3 +9,9 @@ as `data/understat/<code>.csv` with columns date,home,away,hxg,axg).
 - `refresh.sh` – download latest data and rerun both
 
 Data: football-data.co.uk. Not a betting system: no league is profitable in backtest.
+
+## Daily tracker
+
+- `daily.sh` – everything in one go: fresh data, model, forecasts, dashboard files, and the tracker
+- `tracker.py` – saves each forecast before kick-off in `output/history/predictions.csv` (first forecast per game is kept)
+  and grades past games against results in `output/dashboard/tracker.json`
