@@ -3,6 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 ./refresh.sh > /dev/null          # downloads data, runs model.py + forecast.py
+python3 forecast.py "$(date -u -d '10 days ago' +%F)" forecasts_recent > /dev/null  # played games still awaiting results
 python3 build_dashboard.py > /dev/null
 python3 pl_dashboard.py > /dev/null
 python3 tracker.py                # logs forecasts to output/history/predictions.csv, writes tracker.json

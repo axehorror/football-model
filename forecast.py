@@ -4,10 +4,14 @@ import numpy as np, pandas as pd
 import model as m
 
 today = pd.Timestamp(sys.argv[1]) if len(sys.argv) > 1 else pd.Timestamp.today().normalize()
+# optional 2nd arg: output name (e.g. forecasts_recent) — used for recent games still awaiting results
+NAME = sys.argv[2] if len(sys.argv) > 2 else "forecasts"
 fx = pd.read_csv(os.path.join(m.RAW, "fixtures.csv"), encoding="latin-1")
 fx.columns = [c.lstrip("﻿ï»¿") for c in fx.columns]
 fx["date"] = m._parse_dates(fx["Date"])
 fx = fx[(fx.date >= today) & fx.Div.isin(m.LEAGUES)]
+if NAME != "forecasts":  # only games whose result is not in the data yet
+    fx = fx[fx.date < pd.Timestamp.today().normalize()]
 
 data = {c: m.load_understat(m.load_league(c)) for c in m.LEAGUES}
 coef = m.fit_xg_from_shots(pd.concat(data.values()))
@@ -16,8 +20,10 @@ for code, block in fx.groupby("Div"):
     df = m.add_xg_target(data[code], coef)
     played = df[df.hg.notna()]
     season = played.season.iat[-1]
-    train = played[played.date >= today - pd.Timedelta(days=m.WINDOW)]
-    params = m.fit(train, today, m.prior_centers_for(df, today, season))
+    # recent games: fit only on results before the first of them, as a pre-match forecast would
+    fit_at = today if NAME == "forecasts" else block.date.min()
+    train = played[(played.date < fit_at) & (played.date >= fit_at - pd.Timedelta(days=m.WINDOW))]
+    params = m.fit(train, fit_at, m.prior_centers_for(df, fit_at, season))
     for r in block.itertuples():
         p = m.predict(params, r.HomeTeam, r.AwayTeam)
         o = np.array([r.AvgH, r.AvgD, r.AvgA], float)
@@ -35,7 +41,8 @@ for code, block in fx.groupby("Div"):
 
 os.makedirs(m.OUT, exist_ok=True)
 out = pd.DataFrame(rows).sort_values(["date", "league", "time"])
-out.to_csv(os.path.join(m.OUT, "forecasts.csv"), index=False)
-pd.DataFrame(ratings).sort_values(["league", "strength"], ascending=[True, False]).to_csv(
-    os.path.join(m.OUT, "ratings.csv"), index=False)
+out.to_csv(os.path.join(m.OUT, f"{NAME}.csv"), index=False)
+if NAME == "forecasts":
+    pd.DataFrame(ratings).sort_values(["league", "strength"], ascending=[True, False]).to_csv(
+        os.path.join(m.OUT, "ratings.csv"), index=False)
 print(out.to_string(index=False))
