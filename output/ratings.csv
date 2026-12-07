@@ -1,0 +1,71 @@
+league,team,attack,defence,strength
+La Liga,Barcelona,0.692,-0.244,0.936
+La Liga,Real Madrid,0.449,-0.316,0.765
+La Liga,Ath Madrid,0.238,-0.208,0.446
+La Liga,Villarreal,0.182,-0.071,0.253
+La Liga,Ath Bilbao,0.076,-0.094,0.171
+La Liga,Betis,0.11,-0.001,0.111
+La Liga,Alaves,-0.016,-0.036,0.02
+La Liga,Sevilla,-0.019,-0.013,-0.006
+La Liga,Vallecano,-0.034,-0.026,-0.008
+La Liga,Celta,-0.13,-0.087,-0.043
+La Liga,Sociedad,0.089,0.194,-0.105
+La Liga,Espanol,-0.208,-0.05,-0.157
+La Liga,Osasuna,-0.098,0.068,-0.166
+La Liga,Valencia,-0.214,-0.035,-0.179
+La Liga,Elche,-0.09,0.102,-0.193
+La Liga,Levante,-0.056,0.178,-0.234
+La Liga,La Coruna,-0.181,0.135,-0.316
+La Liga,Getafe,-0.442,-0.078,-0.364
+La Liga,Santander,0.099,0.476,-0.377
+La Liga,Malaga,-0.335,0.329,-0.665
+Primeira Liga,Porto,0.378,-0.455,0.833
+Primeira Liga,Benfica,0.541,-0.277,0.818
+Primeira Liga,Sp Lisbon,0.466,-0.259,0.725
+Primeira Liga,Sp Braga,0.128,-0.218,0.345
+Primeira Liga,Gil Vicente,0.012,-0.149,0.16
+Primeira Liga,Santa Clara,-0.065,-0.198,0.133
+Primeira Liga,Guimaraes,-0.006,-0.07,0.063
+Primeira Liga,Famalicao,-0.032,-0.044,0.012
+Primeira Liga,Arouca,-0.044,-0.033,-0.011
+Primeira Liga,Alverca,-0.028,0.078,-0.106
+Primeira Liga,Academico Viseu,-0.064,0.101,-0.165
+Primeira Liga,Estrela,-0.042,0.162,-0.204
+Primeira Liga,Nacional,-0.097,0.135,-0.232
+Primeira Liga,Estoril,-0.054,0.223,-0.277
+Primeira Liga,Moreirense,-0.19,0.097,-0.287
+Primeira Liga,Casa Pia,-0.298,0.15,-0.448
+Primeira Liga,Rio Ave,-0.223,0.238,-0.461
+Primeira Liga,Maritimo,-0.268,0.29,-0.558
+Scottish Premiership,Celtic,0.37,-0.295,0.664
+Scottish Premiership,Rangers,0.354,-0.28,0.634
+Scottish Premiership,Hearts,0.28,-0.143,0.423
+Scottish Premiership,Motherwell,-0.029,-0.101,0.072
+Scottish Premiership,Hibernian,-0.067,-0.07,0.003
+Scottish Premiership,Falkirk,-0.033,-0.01,-0.023
+Scottish Premiership,Dundee United,-0.037,0.095,-0.132
+Scottish Premiership,Aberdeen,-0.157,0.091,-0.248
+Scottish Premiership,Kilmarnock,-0.058,0.201,-0.259
+Scottish Premiership,St Johnstone,-0.066,0.204,-0.27
+Scottish Premiership,St Mirren,-0.215,0.084,-0.299
+Scottish Premiership,Dundee,-0.168,0.201,-0.37
+Serie A,Inter,0.506,-0.174,0.68
+Serie A,Roma,0.386,-0.194,0.58
+Serie A,Como,0.169,-0.312,0.482
+Serie A,Juventus,0.134,-0.25,0.383
+Serie A,Napoli,0.108,-0.257,0.365
+Serie A,Milan,0.173,-0.134,0.307
+Serie A,Lazio,0.113,-0.12,0.234
+Serie A,Bologna,0.014,-0.089,0.103
+Serie A,Atalanta,0.154,0.065,0.089
+Serie A,Frosinone,0.244,0.306,-0.063
+Serie A,Fiorentina,-0.025,0.092,-0.117
+Serie A,Genoa,-0.183,-0.016,-0.167
+Serie A,Torino,-0.128,0.095,-0.223
+Serie A,Cagliari,-0.218,0.033,-0.251
+Serie A,Udinese,-0.12,0.151,-0.271
+Serie A,Sassuolo,-0.084,0.237,-0.321
+Serie A,Monza,-0.038,0.299,-0.336
+Serie A,Lecce,-0.268,0.138,-0.405
+Serie A,Parma,-0.332,0.13,-0.462
+Serie A,Venezia,-0.266,0.211,-0.477
