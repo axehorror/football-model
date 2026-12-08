@@ -120,7 +120,7 @@ for r in fx.itertuples():
     fx_rows.append({"match": f"{r.home} v {r.away}", "date": str(r.date), "time": r.time, "home": r.home, "away": r.away,
                     "p_H": r.p_home, "p_D": r.p_draw, "p_A": r.p_away, "mkt_H": nn(r.mkt_home), "mkt_D": nn(r.mkt_draw),
                     "mkt_A": nn(r.mkt_away), "xg_H": r.xg_home, "xg_A": r.xg_away, "likely_score": r.likely_score,
-                    "p_likely_score": round(float(M[i, j]), 3), "p_over25": r.over25, "gap_H": nn(round(r.p_home - r.mkt_home, 3)),
+                    "p_likely_score": round(float(M[i, j]), 3), "p_over25": r.over25, "mkt_over25": nn(r.mkt_over25), "p_btts": r.btts, "gap_H": nn(round(r.p_home - r.mkt_home, 3)),
                     "base_H": r.base_home, "base_D": r.base_draw, "base_A": r.base_away, "team_news": bool(r.team_news)})
 write("fixtures", fx_rows, f"Model fitted on all results through {last:%d %b %Y}; market = average pre-match odds, margin removed; "
       "team news = Fantasy Premier League injuries, suspensions and form (base_* = before team news)", ("forecast.py", "fpl.py"))

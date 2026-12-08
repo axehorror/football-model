@@ -37,7 +37,7 @@ def load_league(code):
                            "hg": d["HG"], "ag": d["AG"], "season": d["Season"].astype(str),
                            "oh": d["AvgCH"], "od": d["AvgCD"], "oa": d["AvgCA"],
                            "mh": d["MaxCH"], "md": d["MaxCD"], "ma": d["MaxCA"]})
-        for c in ["hs", "as_", "hst", "ast", "hxg", "axg", "ref", "hr", "ar"]:
+        for c in ["hs", "as_", "hst", "ast", "hxg", "axg", "ref", "hr", "ar", "o_ov", "o_un"]:
             df[c] = np.nan
     else:
         frames = []
@@ -54,7 +54,10 @@ def load_league(code):
                 "hxg": g("HxG"), "axg": g("AxG"), "ref": g("Referee"), "hr": g("HR"), "ar": g("AR"),
                 "oh": pick("AvgCH", "PSCH", "B365CH", "AvgH"), "od": pick("AvgCD", "PSCD", "B365CD", "AvgD"),
                 "oa": pick("AvgCA", "PSCA", "B365CA", "AvgA"),
-                "mh": pick("MaxCH", "MaxH"), "md": pick("MaxCD", "MaxD"), "ma": pick("MaxCA", "MaxA")}))
+                "mh": pick("MaxCH", "MaxH"), "md": pick("MaxCD", "MaxD"), "ma": pick("MaxCA", "MaxA"),
+                # over/under 2.5 goals: average closing odds, else Pinnacle closing, else pre-match average
+                "o_ov": pick("AvgC>2.5", "PC>2.5", "Avg>2.5", "BbAv>2.5"),
+                "o_un": pick("AvgC<2.5", "PC<2.5", "Avg<2.5", "BbAv<2.5")}))
         df = pd.concat(frames, ignore_index=True)
     df["league"] = code
     df = df.dropna(subset=["date"]).sort_values("date").reset_index(drop=True)
@@ -193,7 +196,7 @@ def backtest_league(df, first_season):
             p = predict(params, r.home, r.away)
             rows.append({"league": r.league, "season": r.season, "date": r.date, "home": r.home, "away": r.away,
                          "hg": r.hg, "ag": r.ag, **p, "oh": r.oh, "od": r.od, "oa": r.oa,
-                         "mh": r.mh, "md": r.md, "ma": r.ma})
+                         "mh": r.mh, "md": r.md, "ma": r.ma, "o_ov": r.o_ov, "o_un": r.o_un})
     return pd.DataFrame(rows)
 
 
@@ -217,6 +220,25 @@ def evaluate(bt, edge=0.05):
     win = pick == bt.res.values
     bt["bet"] = bet
     bt["profit"] = np.where(bet, np.where(win, odds[np.arange(len(bt)), pick] - 1, -1), 0.0)
+    # over/under 2.5 goals and both teams to score (no BTTS odds in the data: model vs base rate only)
+    over = (bt.hg + bt.ag > 2).astype(float).values
+    yes = ((bt.hg > 0) & (bt.ag > 0)).astype(float).values
+    bt["over"], bt["btts_yes"] = over, yes
+    ou = bt[["o_ov", "o_un"]].values.astype(float)
+    has_ou = np.isfinite(ou).all(1) & (ou > 1).all(1)
+    p_mkt = np.where(has_ou, (1 / ou[:, 0]) / np.nan_to_num((1 / ou).sum(1), nan=1), np.nan)
+    bt["p_over_mkt"] = p_mkt
+    bt["brier_ou_model"] = (bt.over25 - over) ** 2
+    bt["brier_ou_mkt"] = (p_mkt - over) ** 2
+    bt["brier_ou_base"] = (over.mean() - over) ** 2
+    bt["brier_btts_model"] = (bt.btts - yes) ** 2
+    bt["brier_btts_base"] = (yes.mean() - yes) ** 2
+    ev_ov, ev_un = bt.over25 * ou[:, 0] - 1, (1 - bt.over25) * ou[:, 1] - 1
+    side = np.where(ev_ov >= ev_un, 0, 1)
+    bet_ou = has_ou & (np.maximum(ev_ov, ev_un) > edge)
+    won = np.where(side == 0, over == 1, over == 0)
+    bt["bet_ou"] = bet_ou
+    bt["profit_ou"] = np.where(bet_ou, np.where(won, np.where(side == 0, ou[:, 0], ou[:, 1]) - 1, -1), 0.0)
     return bt
 
 
@@ -226,7 +248,21 @@ def summarize(bt):
     nb = bt.bet.sum()
     return pd.Series({"games": len(bt), "accuracy": bt.correct.mean(), "rps_model": rm, "rps_market": rk,
                       "rps_base": rb, "share_of_market_skill": (rb - rm) / (rb - rk),
-                      "bets": int(nb), "roi": bt.profit.sum() / nb if nb else np.nan})
+                      "bets": int(nb), "roi": bt.profit.sum() / nb if nb else np.nan, **summarize_goals(bt)})
+
+
+def summarize_goals(bt):
+    """Over/under 2.5 (model vs closing market vs base rate, Brier score) and both teams to score."""
+    m = bt[bt.brier_ou_mkt.notna()]
+    if not len(m):
+        return {"ou_games": 0, "ou_brier_model": np.nan, "ou_brier_market": np.nan, "ou_brier_base": np.nan,
+                "ou_share_of_market_skill": np.nan, "ou_bets": 0, "ou_roi": np.nan,
+                "btts_brier_model": bt.brier_btts_model.mean(), "btts_brier_base": bt.brier_btts_base.mean()}
+    b, mo, mk = m.brier_ou_base.mean(), m.brier_ou_model.mean(), m.brier_ou_mkt.mean()
+    n = int(bt.bet_ou.sum())
+    return {"ou_games": len(m), "ou_brier_model": mo, "ou_brier_market": mk, "ou_brier_base": b,
+            "ou_share_of_market_skill": (b - mo) / (b - mk), "ou_bets": n, "ou_roi": bt.profit_ou.sum() / n if n else np.nan,
+            "btts_brier_model": bt.brier_btts_model.mean(), "btts_brier_base": bt.brier_btts_base.mean()}
 
 
 if __name__ == "__main__":

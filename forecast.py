@@ -9,6 +9,7 @@ NAME = sys.argv[2] if len(sys.argv) > 2 else "forecasts"
 fx = pd.read_csv(os.path.join(m.RAW, "fixtures.csv"), encoding="latin-1")
 fx.columns = [c.lstrip("﻿ï»¿") for c in fx.columns]
 fx["date"] = m._parse_dates(fx["Date"])
+fx = fx.rename(columns={"Avg>2.5": "AvgO", "Avg<2.5": "AvgU"})  # over/under 2.5 goals odds
 fx = fx[(fx.date >= today) & fx.Div.isin(m.LEAGUES)]
 fpl_path = os.path.join(m.OUT, "fpl_fixtures.csv")
 if NAME == "forecasts" and os.path.exists(fpl_path):  # Premier League games FPL lists before football-data does (no odds yet)
@@ -17,7 +18,7 @@ if NAME == "forecasts" and os.path.exists(fpl_path):  # Premier League games FPL
     have = set(zip(fx.date[fx.Div == "E0"], fx.HomeTeam[fx.Div == "E0"]))
     f = f[[(d, h) not in have for d, h in zip(f.date, f.home)]]
     fx = pd.concat([fx, pd.DataFrame({"Div": "E0", "date": f.date, "Time": f.time, "HomeTeam": f.home, "AwayTeam": f.away,
-                                      "AvgH": np.nan, "AvgD": np.nan, "AvgA": np.nan})], ignore_index=True)
+                                      "AvgH": np.nan, "AvgD": np.nan, "AvgA": np.nan, "AvgO": np.nan, "AvgU": np.nan})], ignore_index=True)
 if NAME != "forecasts":  # only games whose result is not in the data yet
     fx = fx[fx.date < pd.Timestamp.today().normalize()]
 
@@ -56,11 +57,13 @@ for code, block in fx.groupby("Div"):
             p = with_news(base, r.HomeTeam, r.AwayTeam)
         o = np.array([r.AvgH, r.AvgD, r.AvgA], float)
         imp = (1 / o) / (1 / o).sum() if np.isfinite(o).all() else [np.nan] * 3
+        ou = np.array([getattr(r, "AvgO", np.nan), getattr(r, "AvgU", np.nan)], float)
+        mkt_over = (1 / ou[0]) / (1 / ou).sum() if np.isfinite(ou).all() else np.nan
         rows.append({"league": m.LEAGUES[code], "date": r.date.date(), "time": r.Time, "home": r.HomeTeam,
                      "away": r.AwayTeam, "xg_home": round(p["lh"], 2), "xg_away": round(p["la"], 2),
                      "p_home": round(p["ph"], 3), "p_draw": round(p["pd"], 3), "p_away": round(p["pa"], 3),
                      "mkt_home": round(imp[0], 3), "mkt_draw": round(imp[1], 3), "mkt_away": round(imp[2], 3),
-                     "over25": round(p["over25"], 3), "btts": round(p["btts"], 3), "likely_score": p["top_score"],
+                     "over25": round(p["over25"], 3), "mkt_over25": round(mkt_over, 3), "btts": round(p["btts"], 3), "likely_score": p["top_score"],
                      "base_home": round(base["ph"], 3), "base_draw": round(base["pd"], 3), "base_away": round(base["pa"], 3),
                      "team_news": bool(adj)})
     cur = set(df[df.season == season].home)
@@ -71,7 +74,7 @@ for code, block in fx.groupby("Div"):
 
 os.makedirs(m.OUT, exist_ok=True)
 cols = ["league", "date", "time", "home", "away", "xg_home", "xg_away", "p_home", "p_draw", "p_away", "mkt_home", "mkt_draw",
-        "mkt_away", "over25", "btts", "likely_score", "base_home", "base_draw", "base_away", "team_news"]
+        "mkt_away", "over25", "mkt_over25", "btts", "likely_score", "base_home", "base_draw", "base_away", "team_news"]
 out = pd.DataFrame(rows, columns=cols).sort_values(["date", "league", "time"])  # may be empty: no games awaiting results
 out.to_csv(os.path.join(m.OUT, f"{NAME}.csv"), index=False)
 if NAME == "forecasts":
