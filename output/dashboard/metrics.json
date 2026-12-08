@@ -4,34 +4,34 @@
    "forecaster": "Dixon-Coles model",
    "key": "model",
    "rps": 0.199,
-   "log_loss": 0.9701,
-   "brier": 0.5759,
-   "accuracy": 0.5394,
-   "matches": 3550
+   "log_loss": 0.9707,
+   "brier": 0.5763,
+   "accuracy": 0.5385,
+   "matches": 3560
   },
   {
    "forecaster": "Closing betting market",
    "key": "market",
-   "rps": 0.1945,
-   "log_loss": 0.9558,
-   "brier": 0.5662,
-   "accuracy": 0.5499,
-   "matches": 3550
+   "rps": 0.1947,
+   "log_loss": 0.9567,
+   "brier": 0.5668,
+   "accuracy": 0.5489,
+   "matches": 3560
   },
   {
    "forecaster": "Base rates only",
    "key": "base_rate",
-   "rps": 0.2331,
-   "log_loss": 1.0681,
-   "brier": 0.6464,
-   "accuracy": 0.4408,
-   "matches": 3550
+   "rps": 0.233,
+   "log_loss": 1.0684,
+   "brier": 0.6466,
+   "accuracy": 0.4404,
+   "matches": 3560
   }
  ],
  "meta": [
   {
    "label": "Input",
-   "value": "football-data.co.uk Premier League results, shots, xG (2026/27) and average closing odds, 2014/15 to 2026/27; walk-forward test 11 Aug 2017 to 03 Dec 2026"
+   "value": "football-data.co.uk Premier League results, shots, xG (2026/27) and average closing odds, 2014/15 to 2026/27; walk-forward test 11 Aug 2017 to 06 Dec 2026"
   },
   {
    "label": "model.py",

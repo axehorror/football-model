@@ -5,48 +5,48 @@
    "xg_weight": 0,
    "chosen": false,
    "tune_rps": 0.19796,
-   "test_rps": 0.20113
+   "test_rps": 0.20116
   },
   {
    "version": "25% xG, 75% goals",
    "xg_weight": 0.25,
    "chosen": false,
    "tune_rps": 0.19734,
-   "test_rps": 0.2002
+   "test_rps": 0.20023
   },
   {
    "version": "50% xG, 50% goals",
    "xg_weight": 0.5,
    "chosen": true,
-   "tune_rps": 0.19763,
-   "test_rps": 0.19999
+   "tune_rps": 0.19764,
+   "test_rps": 0.20003
   },
   {
    "version": "75% xG, 25% goals",
    "xg_weight": 0.75,
    "chosen": false,
-   "tune_rps": 0.19893,
-   "test_rps": 0.20059
+   "tune_rps": 0.19895,
+   "test_rps": 0.20063
   },
   {
    "version": "xG only",
    "xg_weight": 1,
    "chosen": false,
-   "tune_rps": 0.20132,
-   "test_rps": 0.20205
+   "tune_rps": 0.20136,
+   "test_rps": 0.2021
   },
   {
    "version": "Betting market",
    "xg_weight": null,
    "chosen": false,
    "tune_rps": 0.1948,
-   "test_rps": 0.19435
+   "test_rps": 0.19458
   }
  ],
  "meta": [
   {
    "label": "Input",
-   "value": "football-data.co.uk Premier League results, shots, xG (2026/27) and average closing odds, 2014/15 to 2026/27; walk-forward test 11 Aug 2017 to 03 Dec 2026; xG = real xG for 2026/27, shot-based estimate before"
+   "value": "football-data.co.uk Premier League results, shots, xG (2026/27) and average closing odds, 2014/15 to 2026/27; walk-forward test 11 Aug 2017 to 06 Dec 2026; xG = real xG for 2026/27, shot-based estimate before"
   },
   {
    "label": "model.py",

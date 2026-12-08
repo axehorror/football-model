@@ -263,10 +263,19 @@
   },
   {
    "team": "Man United",
-   "player": "Yoro",
+   "player": "Martinez",
    "status": "Doubtful",
-   "chance": 50,
-   "news": "Hamstring injury - 50% chance of playing",
+   "chance": 75,
+   "news": "Unspecified injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 5.8,
+   "share_of_team_xgi_pct": 2.9
+  },
+  {
+   "team": "Man United",
+   "player": "Yoro",
+   "status": "Injured",
+   "chance": 0,
+   "news": "Hamstring injury - Unknown return date",
    "share_of_team_minutes_pct": 4.6,
    "share_of_team_xgi_pct": 1.4
   },
@@ -274,17 +283,17 @@
    "team": "Man United",
    "player": "Shaw",
    "status": "Doubtful",
-   "chance": 50,
-   "news": "Unspecified injury - 50% chance of playing",
+   "chance": 75,
+   "news": "Unspecified injury - 75% chance of playing",
    "share_of_team_minutes_pct": 4.4,
    "share_of_team_xgi_pct": 3.4
   },
   {
    "team": "Man United",
    "player": "Rashford",
-   "status": "Injured",
-   "chance": 0,
-   "news": "Hip injury - Unknown return date",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Hip injury - 75% chance of playing",
    "share_of_team_minutes_pct": 2.6,
    "share_of_team_xgi_pct": 3.0
   },
@@ -382,7 +391,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 07 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 08 Dec 2026"
   },
   {
    "label": "fpl.py",
