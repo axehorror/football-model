@@ -70,7 +70,9 @@ for code, block in fx.groupby("Div"):
                         "strength": round(params["att"][t] - params["def"][t], 3)})
 
 os.makedirs(m.OUT, exist_ok=True)
-out = pd.DataFrame(rows).sort_values(["date", "league", "time"])
+cols = ["league", "date", "time", "home", "away", "xg_home", "xg_away", "p_home", "p_draw", "p_away", "mkt_home", "mkt_draw",
+        "mkt_away", "over25", "btts", "likely_score", "base_home", "base_draw", "base_away", "team_news"]
+out = pd.DataFrame(rows, columns=cols).sort_values(["date", "league", "time"])  # may be empty: no games awaiting results
 out.to_csv(os.path.join(m.OUT, f"{NAME}.csv"), index=False)
 if NAME == "forecasts":
     pd.DataFrame(ratings).sort_values(["league", "strength"], ascending=[True, False]).to_csv(

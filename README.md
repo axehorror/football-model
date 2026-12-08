@@ -1,6 +1,6 @@
 # Football prediction model
 
-Dixon–Coles-style Poisson goals model, 10 leagues, goals blended 50/50 with xG
+Dixon–Coles-style Poisson goals model, 11 leagues (Championship added Dec 2026), goals blended 50/50 with xG
 (real xG for 2026/27; shot-based estimate before that until Understat data is added
 as `data/understat/<code>.csv` with columns date,home,away,hxg,axg).
 

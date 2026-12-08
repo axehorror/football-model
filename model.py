@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(ROOT, "data", "raw")
 OUT = os.path.join(ROOT, "output")
 
-LEAGUES = {"E0": "Premier League", "SP1": "La Liga", "I1": "Serie A", "D1": "Bundesliga",
+LEAGUES = {"E0": "Premier League", "E1": "Championship", "SP1": "La Liga", "I1": "Serie A", "D1": "Bundesliga",
            "F1": "Ligue 1", "N1": "Eredivisie", "P1": "Primeira Liga", "B1": "Belgian Pro League",
            "SC0": "Scottish Premiership", "BRA": "Brasileirao"}
 HALF_LIFE = 180.0      # days, time-decay of match weights
@@ -155,7 +155,20 @@ def prior_centers_for(df, asof, season):
     prev = seasons[seasons.index(season) - 1] if seasons.index(season) > 0 else None
     cur = set(df[df.season == season].home)
     prev_teams = set(df[df.season == prev].home) if prev else cur
-    return {t: (NEW_TEAM_PRIOR if t not in prev_teams else (0.0, 0.0)) for t in cur}
+    pri = {t: (NEW_TEAM_PRIOR if t not in prev_teams else (0.0, 0.0)) for t in cur}
+    if df.league.iat[0] == "E1" and prev:  # teams relegated from the Premier League start above average
+        e0 = _e0_teams()
+        down = e0.get(prev, set()) - e0.get(season, set())
+        pri.update({t: (-NEW_TEAM_PRIOR[0], -NEW_TEAM_PRIOR[1]) for t in cur & down})
+    return pri
+
+
+_E0 = {}
+def _e0_teams():
+    if not _E0:
+        e0 = load_league("E0")
+        _E0.update({s: set(g.home) for s, g in e0.groupby("season")})
+    return _E0
 
 
 def rps(p, outcome):
