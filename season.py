@@ -4,6 +4,7 @@ Top 30 clubs = the top 3 by points in each of the 10 European leagues (Brazil pl
 Simulation: 1 unit on every game the club played. Model = the model's most likely outcome (walk-forward:
 predicted using only earlier games). Bookies = the bookmakers' favourite (lowest odds). Both are settled at
 the average closing odds: profit = sum of the odds of the winning bets - number of bets.
+Only picks with odds of at least MIN_ODDS are bet (each side on its own); the rest are listed as "no bet".
 Writes output/dashboard/season_clubs.json, season_games.json and season_leagues.json.
 """
 import json, os
@@ -12,6 +13,7 @@ import model as m
 
 SEASON = "2627"
 OUTS = ["Home", "Draw", "Away"]
+MIN_ODDS = 1.5
 clubs, games_out, league_rows = [], [], []
 for code, name in m.LEAGUES.items():
     if code == "BRA":
@@ -31,11 +33,13 @@ for code, name in m.LEAGUES.items():
     idx = np.arange(len(bt))
     bt["model_pick"], bt["book_pick"] = mp, kp
     bt["model_odds"], bt["book_odds"] = O[idx, mp], O[idx, kp]
-    bt["model_ret"] = np.where(mp == res, O[idx, mp], 0.0)
-    bt["book_ret"] = np.where(kp == res, O[idx, kp], 0.0)
-    league_rows.append({"league": name, "games": len(bt),
-                        "model_won": int((mp == res).sum()), "model_profit": round(float(bt.model_ret.sum() - len(bt)), 2),
-                        "book_won": int((kp == res).sum()), "book_profit": round(float(bt.book_ret.sum() - len(bt)), 2)})
+    bt["model_bet"], bt["book_bet"] = bt.model_odds >= MIN_ODDS, bt.book_odds >= MIN_ODDS
+    bt["model_ret"] = np.where((mp == res) & bt.model_bet, O[idx, mp], 0.0)
+    bt["book_ret"] = np.where((kp == res) & bt.book_bet, O[idx, kp], 0.0)
+    nm, nb = int(bt.model_bet.sum()), int(bt.book_bet.sum())
+    league_rows.append({"league": name, "games": len(bt), "model_bets": nm, "book_bets": nb,
+                        "model_won": int((bt.model_ret > 0).sum()), "model_profit": round(float(bt.model_ret.sum() - nm), 2),
+                        "book_won": int((bt.book_ret > 0).sum()), "book_profit": round(float(bt.book_ret.sum() - nb), 2)})
     # table: points per team
     pts = {}
     for r in df.itertuples():
@@ -54,10 +58,11 @@ for code, name in m.LEAGUES.items():
         pts_red = sum(3 if f > a else 1 if f == a else 0 for f, a, rc in zip(gf, ga, own_red) if rc > 0)
         n_red_games = int((own_red > 0).sum())
         clubs.append({"club": t, "league": name, "position": pos, "points": pts[t][0], "played": pts[t][2],
-                      "bets": len(g), "model_won": int((g.model_ret > 0).sum()), "model_returned": round(float(g.model_ret.sum()), 2),
-                      "model_profit": round(float(g.model_ret.sum() - len(g)), 2),
+                      "games": len(g), "model_bets": int(g.model_bet.sum()), "book_bets": int(g.book_bet.sum()),
+                      "model_won": int((g.model_ret > 0).sum()), "model_returned": round(float(g.model_ret.sum()), 2),
+                      "model_profit": round(float(g.model_ret.sum() - g.model_bet.sum()), 2),
                       "book_won": int((g.book_ret > 0).sum()), "book_returned": round(float(g.book_ret.sum()), 2),
-                      "book_profit": round(float(g.book_ret.sum() - len(g)), 2),
+                      "book_profit": round(float(g.book_ret.sum() - g.book_bet.sum()), 2),
                       "reds": int(own_red.sum()), "opp_reds": int(opp_red.sum()), "red_games": n_red_games,
                       "points_in_red_games": int(pts_red),
                       "ppg_red_games": round(pts_red / n_red_games, 2) if n_red_games else None,
@@ -67,9 +72,9 @@ for code, name in m.LEAGUES.items():
                               "score": f"{int(r.hg)}-{int(r.ag)}", "result": OUTS[int(r.res)],
                               "odds_H": round(r.oh, 2), "odds_D": round(r.od, 2), "odds_A": round(r.oa, 2),
                               "model_pick": OUTS[int(r.model_pick)], "model_odds": round(r.model_odds, 2),
-                              "model_return": round(r.model_ret, 2),
+                              "model_bet": bool(r.model_bet), "model_return": round(r.model_ret, 2) if r.model_bet else None,
                               "book_pick": OUTS[int(r.book_pick)], "book_odds": round(r.book_odds, 2),
-                              "book_return": round(r.book_ret, 2),
+                              "book_bet": bool(r.book_bet), "book_return": round(r.book_ret, 2) if r.book_bet else None,
                               "red_for_club": int((r.hr if r.home == t else r.ar) or 0) if pd.notna(r.hr) else 0})
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -81,6 +86,6 @@ for name, rows in (("season_clubs", sorted(clubs, key=lambda c: -c["model_profit
                    ("season_leagues", league_rows)):
     json.dump({"rows": rows, "meta": meta(src)}, open(os.path.join(OUTD, f"{name}.json"), "w"), indent=1, default=float)
 c = pd.DataFrame(clubs)
-print(c[["club", "league", "points", "bets", "model_won", "model_profit", "book_won", "book_profit", "reds", "opp_reds"]].to_string())
+print(c[["club", "league", "points", "games", "model_bets", "model_won", "model_profit", "book_bets", "book_won", "book_profit", "reds", "opp_reds"]].to_string())
 print(pd.DataFrame(league_rows).to_string())
 print("all 30: model", c.model_profit.sum().round(2), "bookies", c.book_profit.sum().round(2))
