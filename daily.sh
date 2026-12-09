@@ -8,3 +8,4 @@ python3 forecast.py "$(date -u -d '10 days ago' +%F)" forecasts_recent > /dev/nu
 python3 build_dashboard.py > /dev/null
 python3 pl_dashboard.py > /dev/null
 python3 tracker.py                # logs forecasts to output/history/predictions.csv, writes tracker.json
+python3 season.py > /dev/null         # this season: top 30 clubs betting simulation and red cards
