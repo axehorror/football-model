@@ -26,7 +26,7 @@
   },
   {
    "team": "Bournemouth",
-   "attack": 0.117,
+   "attack": 0.116,
    "defence": 0.087,
    "overall": 0.203
   },
@@ -57,8 +57,8 @@
   {
    "team": "Aston Villa",
    "attack": 0.081,
-   "defence": -0.067,
-   "overall": 0.014
+   "defence": -0.068,
+   "overall": 0.013
   },
   {
    "team": "Tottenham",
@@ -68,7 +68,7 @@
   },
   {
    "team": "Man United",
-   "attack": 0.137,
+   "attack": 0.138,
    "defence": -0.155,
    "overall": -0.018
   },
@@ -88,7 +88,7 @@
    "team": "Hull",
    "attack": -0.157,
    "defence": 0.057,
-   "overall": -0.099
+   "overall": -0.1
   },
   {
    "team": "Everton",

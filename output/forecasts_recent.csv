@@ -1,1 +1,9 @@
 league,date,time,home,away,xg_home,xg_away,p_home,p_draw,p_away,mkt_home,mkt_draw,mkt_away,over25,mkt_over25,btts,likely_score,base_home,base_draw,base_away,team_news
+Championship,2026-12-08,19:45,Blackburn,Norwich,1.27,1.39,0.335,0.275,0.39,0.284,0.259,0.457,0.496,0.571,0.547,1-1,0.335,0.275,0.39,False
+Championship,2026-12-08,19:45,Millwall,Sheffield United,1.47,1.26,0.413,0.27,0.318,0.382,0.282,0.336,0.513,0.492,0.558,1-1,0.413,0.27,0.318,False
+Championship,2026-12-08,19:45,QPR,Wolves,1.09,1.42,0.28,0.28,0.44,0.294,0.273,0.433,0.459,0.525,0.51,1-1,0.28,0.28,0.44,False
+Championship,2026-12-08,19:45,Swansea,Bolton,2.15,1.35,0.553,0.217,0.23,0.588,0.223,0.189,0.679,0.579,0.659,2-1,0.553,0.217,0.23,False
+Championship,2026-12-08,19:45,West Brom,Cardiff,2.28,1.12,0.63,0.201,0.169,0.587,0.219,0.195,0.66,0.633,0.609,2-1,0.63,0.201,0.169,False
+Championship,2026-12-08,19:45,Wrexham,Charlton,1.47,0.92,0.491,0.28,0.229,0.539,0.26,0.201,0.427,0.473,0.47,1-1,0.491,0.28,0.229,False
+Championship,2026-12-08,20:00,Birmingham,Watford,1.9,0.89,0.604,0.231,0.165,0.654,0.205,0.141,0.53,0.573,0.509,2-0,0.604,0.231,0.165,False
+Championship,2026-12-08,20:00,West Ham,Middlesbrough,1.75,1.38,0.457,0.246,0.297,0.419,0.268,0.313,0.604,0.561,0.623,1-1,0.457,0.246,0.297,False
