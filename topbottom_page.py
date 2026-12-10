@@ -6,7 +6,7 @@ average pre-match odds), the score and the profit of a 1-unit bet: win = odds - 
 Two groups, each its own tab on the page: "top5" = top 5 v bottom 5 in every league (top 3 v bottom 3 in leagues
 of 12 teams or fewer), and "top2" = the mixed rule: top 2 v bottom 2 in small leagues (15 teams or fewer),
 top 5 v bottom 5 in normal leagues (16 teams or more), so mid-table teams don't count; and "noeng" = the
-top 5 rule without England's Premier League and Championship.
+mixed rule (top 2 in small leagues, top 5 in the rest) without England's Premier League and Championship.
 Two ways of choosing the top and bottom 5, both kept on every game:
   - today's table (what the table says now; flatters the top teams, who are top partly by beating these teams);
   - the table on the morning of the game, once both teams have played MIN_PLAYED games (bettable at the time).
@@ -22,8 +22,8 @@ OUTD = os.path.join(HERE, "output", "dashboard")
 MIN_PLAYED = 8
 SMALL = 15
 GROUPS = {"top5": lambda teams: 3 if teams <= 12 else 5, "top2": lambda teams: 2 if teams <= SMALL else 5,
-          "noeng": lambda teams: 3 if teams <= 12 else 5}
-LEFT_OUT = {"noeng": {"England Premier League", "England Championship"}}  # the third tab: top 5 rule without these
+          "noeng": lambda teams: 2 if teams <= SMALL else 5}
+LEFT_OUT = {"noeng": {"England Premier League", "England Championship"}}  # the third tab: the mixed rule without these
 MAIN = {"E0": "England Premier League", "E1": "England Championship", "E2": "England League One", "E3": "England League Two",
         "EC": "England National League", "SC0": "Scotland Premiership", "SC1": "Scotland Championship",
         "SC2": "Scotland League One", "SC3": "Scotland League Two", "D1": "Germany Bundesliga", "D2": "Germany 2. Bundesliga",
