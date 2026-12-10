@@ -9,3 +9,4 @@ python3 build_dashboard.py > /dev/null
 python3 pl_dashboard.py > /dev/null
 python3 tracker.py                # logs forecasts to output/history/predictions.csv, writes tracker.json
 python3 season.py > /dev/null         # this season: top 30 clubs betting simulation and red cards
+python3 season_tb.py > /dev/null      # this season: top 5 v bottom 5 by league, tracked bets

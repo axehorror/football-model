@@ -1,0 +1,64 @@
+{
+ "rows": [
+  {
+   "strategy": "La Liga: top 5 at home v bottom 5",
+   "date": "2026-10-31",
+   "match": "Betis v Malaga",
+   "back": "Betis",
+   "back_pos": 4,
+   "opp_pos": 20,
+   "odds": 1.31,
+   "score": "2-1",
+   "status": "won",
+   "returned": 1.31
+  },
+  {
+   "strategy": "La Liga: top 5 at home v bottom 5",
+   "date": "2026-12-07",
+   "match": "Sevilla v Malaga",
+   "back": "Sevilla",
+   "back_pos": 5,
+   "opp_pos": 20,
+   "odds": 1.43,
+   "score": "6-1",
+   "status": "won",
+   "returned": 1.43
+  },
+  {
+   "strategy": "Ligue 1: top 5 away at bottom 5",
+   "date": "2026-10-30",
+   "match": "Le Havre v Paris SG",
+   "back": "Paris SG",
+   "back_pos": 1,
+   "opp_pos": 18,
+   "odds": 1.28,
+   "score": "1-5",
+   "status": "won",
+   "returned": 1.28
+  },
+  {
+   "strategy": "Ligue 1: top 5 away at bottom 5",
+   "date": "2026-11-07",
+   "match": "Auxerre v Paris FC",
+   "back": "Paris FC",
+   "back_pos": 4,
+   "opp_pos": 14,
+   "odds": 1.59,
+   "score": "0-1",
+   "status": "won",
+   "returned": 1.59
+  }
+ ],
+ "meta": [
+  {
+   "label": "Input",
+   "value": "football-data.co.uk results and average closing odds, 2026/27; upcoming games and odds from output/forecasts.csv"
+  },
+  {
+   "label": "season_tb.py",
+   "value": "\"\"\"This season only: top 5 v bottom 5 in each league, and two tracked bets.\n\nLeague summary: every game between a top-5 and a bottom-5 team by today's table, from the top team's side\n(won/drawn/lost, goals, and a 1-unit bet on the top team at average closing odds; profit = sum of winning odds -\nnumber of bets), split home and away.\nTracked bets (picked from 2018-2026 history in top_bottom.py), using the table on the morning of each game, once both\nteams have played 8 games:\n  - La Liga: a top-5 team at home to a bottom-5 team, back the top team.\n  - Ligue 1: a top-5 team away at a bottom-5 team, back the top team.\nUpcoming qualifying games come from output/forecasts.csv (today's table).\nWrites output/dashboard/season_tb_leagues.json and season_tb_bets.json.\n\"\"\"\nimport json, os\nimport numpy as np, pandas as pd\nimport model as m\n\nCUR, N, MIN_PLAYED = \"2627\", 5, 8\nTRACK = {\"SP1\": (\"La Liga: top 5 at home v bottom 5\", True), \"F1\": (\"Ligue 1: top 5 away at bottom 5\", False)}\n\n\ndef table(games):\n    pts, gd, pl = {}, {}, {}\n    for r in games.itertuples():\n        for t, f, a in ((r.home, r.hg, r.ag), (r.away, r.ag, r.hg)):\n            pts[t] = pts.get(t, 0) + (3 if f > a else 1 if f == a else 0)\n            gd[t] = gd.get(t, 0) + f - a\n            pl[t] = pl.get(t, 0) + 1\n    return sorted(pts, key=lambda t: (-pts[t], -gd[t])), pl\n\n\ndef wdl(d):\n    return f\"{(d.res == 'W').sum()}-{(d.res == 'D').sum()}-{(d.res == 'L').sum()}\"\n\n\ndef profit(d):\n    o = d[d.odds.notna() & (d.odds > 1)]\n    return round(float(o.odds[o.res == \"W\"].sum() - len(o)), 2)\n\n\nleagues, bets = [], []\nfc = pd.read_csv(os.path.join(m.OUT, \"forecasts.csv\"))\nfor code, name in m.LEAGUES.items():\n    if code == \"BRA\":\n        continue\n    df = m.load_league(code)\n    cur = df[(df.season == CUR) & df.hg.notna()].sort_values(\"date\").reset_index(drop=True)\n    order, pl = table(cur)\n    top, bot = order[:N], order[-N:]\n    rows = []\n    for r in cur.itertuples():\n        for t, b, home in ((r.home, r.away, True), (r.away, r.home, False)):\n            if t in top and b in bot:\n                gf, ga = (r.hg, r.ag) if home else (r.ag, r.hg)\n                rows.append(dict(home=home, gf=gf, ga=ga, odds=r.oh if home else r.oa,\n                                 res=\"W\" if gf > ga else \"D\" if gf == ga else \"L\"))\n    d = pd.DataFrame(rows)\n    h, a = d[d.home], d[~d.home]\n    leagues.append({\"league\": name, \"top5\": \", \".join(top), \"bottom5\": \", \".join(bot), \"games\": len(d),\n                    \"wdl\": wdl(d), \"win_pct\": round(100 * (d.res == \"W\").mean(), 1),\n                    \"goals\": f\"{d.gf.sum():.0f}-{d.ga.sum():.0f}\", \"avg_odds\": round(d.odds.mean(), 2), \"profit\": profit(d),\n                    \"home_games\": len(h), \"home_wdl\": wdl(h), \"home_profit\": profit(h),\n                    \"away_games\": len(a), \"away_wdl\": wdl(a), \"away_profit\": profit(a)})\n    if code not in TRACK:\n        continue\n    label, want_home = TRACK[code]\n    for i, r in enumerate(cur.itertuples()):\n        o, p = table(cur[cur.date < r.date])\n        if p.get(r.home, 0) < MIN_PLAYED or p.get(r.away, 0) < MIN_PLAYED:\n            continue\n        t, b = (r.home, r.away) if want_home else (r.away, r.home)\n        if t in o[:N] and b in o[-N:]:\n            gf, ga = (r.hg, r.ag) if want_home else (r.ag, r.hg)\n            odds = r.oh if want_home else r.oa\n            won = gf > ga\n            bets.append({\"strategy\": label, \"date\": f\"{r.date:%Y-%m-%d}\", \"match\": f\"{r.home} v {r.away}\", \"back\": t,\n                         \"back_pos\": o.index(t) + 1, \"opp_pos\": o.index(b) + 1, \"odds\": round(float(odds), 2),\n                         \"score\": f\"{int(r.hg)}-{int(r.ag)}\", \"status\": \"won\" if won else \"lost\",\n                         \"returned\": round(float(odds), 2) if won else 0.0})\n    for r in fc[fc.league == name].itertuples():\n        if pl.get(r.home, 0) < MIN_PLAYED or pl.get(r.away, 0) < MIN_PLAYED:\n            continue\n        t, b = (r.home, r.away) if want_home else (r.away, r.home)\n        if t in top and b in bot:\n            odds = r.odds_home if want_home else r.odds_away\n            bets.append({\"strategy\": label, \"date\": str(r.date), \"match\": f\"{r.home} v {r.away}\", \"back\": t,\n                         \"back_pos\": top.index(t) + 1, \"opp_pos\": order.index(b) + 1,\n                         \"odds\": round(float(odds), 2) if pd.notna(odds) else None, \"score\": None,\n                         \"status\": \"upcoming\", \"returned\": None})\n\nHERE = os.path.dirname(os.path.abspath(__file__))\nmeta = [{\"label\": \"Input\", \"value\": \"football-data.co.uk results and average closing odds, 2026/27; upcoming games and odds from output/forecasts.csv\"},\n        {\"label\": \"season_tb.py\", \"value\": open(os.path.join(HERE, \"season_tb.py\")).read(), \"type\": \"code\", \"lang\": \"python\"}]\nOUTD = os.path.join(m.OUT, \"dashboard\")\nleagues.sort(key=lambda r: -r[\"win_pct\"])\nbets.sort(key=lambda r: (r[\"strategy\"], r[\"date\"]))\nfor nm, rows in ((\"season_tb_leagues\", leagues), (\"season_tb_bets\", bets)):\n    json.dump({\"rows\": rows, \"meta\": meta}, open(os.path.join(OUTD, nm + \".json\"), \"w\"), indent=1, default=float)\nprint(pd.DataFrame(leagues).drop(columns=[\"top5\", \"bottom5\"]).to_string(index=False))\nb = pd.DataFrame(bets)\nprint(b.to_string(index=False))\ns = b[b.status != \"upcoming\"]\nprint(s.groupby(\"strategy\").apply(lambda x: pd.Series({\"bets\": len(x), \"won\": (x.status == \"won\").sum(), \"profit\": round(x.returned.sum() - len(x), 2)})))\n",
+   "type": "code",
+   "lang": "python"
+  }
+ ]
+}
