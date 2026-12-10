@@ -3,7 +3,8 @@
 For every game this season between a top-5 and a bottom-5 team, from the top team's ("our team's") side:
 day, kick-off time (UK), home or away, the odds for our team to win (average closing odds, else the
 average pre-match odds), the score and the profit of a 1-unit bet: win = odds - 1, draw or loss = -1.
-Leagues with SMALL teams or fewer use the top 3 and bottom 3 instead, so mid-table teams don't count.
+Two groups, each its own tab on the page: "top5" = top 5 v bottom 5 (top 3 v bottom 3 in leagues of 12 teams or fewer,
+so mid-table teams don't count), and "top2" = top 2 v bottom 2 in every league.
 Two ways of choosing the top and bottom 5, both kept on every game:
   - today's table (what the table says now; flatters the top teams, who are top partly by beating these teams);
   - the table on the morning of the game, once both teams have played MIN_PLAYED games (bettable at the time).
@@ -16,7 +17,8 @@ import numpy as np, pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(HERE, "data", "raw", "tb")
 OUTD = os.path.join(HERE, "output", "dashboard")
-N, N_SMALL, SMALL, MIN_PLAYED = 5, 3, 12, 8
+MIN_PLAYED = 8
+GROUPS = {"top5": lambda teams: 3 if teams <= 12 else 5, "top2": lambda teams: 2}
 MAIN = {"E0": "England Premier League", "E1": "England Championship", "E2": "England League One", "E3": "England League Two",
         "EC": "England National League", "SC0": "Scotland Premiership", "SC1": "Scotland Championship",
         "SC2": "Scotland League One", "SC3": "Scotland League Two", "D1": "Germany Bundesliga", "D2": "Germany 2. Bundesliga",
@@ -91,11 +93,16 @@ for code, name in {**MAIN, **EXTRA}.items():
         continue
     order, pl = table(played)
     nteams = len(order)
-    n = N_SMALL if nteams <= SMALL else N
-    top, bot = order[:n], order[-n:]
+    tables_then = {}
     for r in played.itertuples():
-        before = played[played.date < r.date]
-        o2, p2 = table(before) if len(before) else ([], {})
+        if r.date not in tables_then:
+            before = played[played.date < r.date]
+            tables_then[r.date] = table(before) if len(before) else ([], {})
+    for group, size in GROUPS.items():
+      n = size(nteams)
+      top, bot = order[:n], order[-n:]
+      for r in played.itertuples():
+        o2, p2 = tables_then[r.date]
         for us, them, home in ((r.home, r.away, True), (r.away, r.home, False)):
             now = us in top and them in bot
             ok_played = p2.get(us, 0) >= MIN_PLAYED and p2.get(them, 0) >= MIN_PLAYED
@@ -106,15 +113,15 @@ for code, name in {**MAIN, **EXTRA}.items():
             odds = r.oh if home else r.oa
             res = "W" if gf > ga else "D" if gf == ga else "L"
             ok = pd.notna(odds) and odds > 1
-            games.append({"league": name, "date": f"{r.date:%Y-%m-%d}", "time": r.time if r.time not in ("nan", "") else None,
+            games.append({"group": group, "league": name, "date": f"{r.date:%Y-%m-%d}", "time": r.time if r.time not in ("nan", "") else None,
                           "match": f"{r.home} v {r.away}", "team": us, "opponent": them, "side": "H" if home else "A",
                           "pos_now": pos(order, us), "opp_pos_now": pos(order, them),
                           "pos_then": pos(o2, us) if o2 else None, "opp_pos_then": pos(o2, them) if o2 else None,
                           "today_table": bool(now), "match_day_table": bool(then),
                           "odds": round(float(odds), 2) if ok else None, "score": f"{int(r.hg)}-{int(r.ag)}", "result": res,
                           "profit": (round(float(odds) - 1, 2) if res == "W" else -1.0) if ok else None, "status": "played"})
-    # upcoming, by today's table
-    if code in MAIN:
+      # upcoming, by today's table
+      if code in MAIN:
         f = fx[fx.Div == code]
         for r in f.itertuples():
             h, a = str(r.HomeTeam).strip(), str(r.AwayTeam).strip()
@@ -122,18 +129,18 @@ for code, name in {**MAIN, **EXTRA}.items():
                 if us in top and them in bot:
                     odds = getattr(r, "AvgH" if home else "AvgA", np.nan)
                     odds = odds if pd.notna(odds) else getattr(r, "B365H" if home else "B365A", np.nan)
-                    games.append({"league": name, "date": f"{pd.to_datetime(r.Date, dayfirst=True):%Y-%m-%d}", "time": str(r.Time),
+                    games.append({"group": group, "league": name, "date": f"{pd.to_datetime(r.Date, dayfirst=True):%Y-%m-%d}", "time": str(r.Time),
                                   "match": f"{h} v {a}", "team": us, "opponent": them, "side": "H" if home else "A",
                                   "pos_now": pos(order, us), "opp_pos_now": pos(order, them), "pos_then": None, "opp_pos_then": None,
                                   "today_table": True, "match_day_table": False,
                                   "odds": round(float(odds), 2) if pd.notna(odds) else None, "score": None, "result": None,
                                   "profit": None, "status": "upcoming"})
-    leagues.append({"league": name, "teams": nteams, "n": n, "played": len(played), "top5": ", ".join(top), "bottom5": ", ".join(bot)})
+      leagues.append({"group": group, "league": name, "teams": nteams, "n": n, "played": len(played), "top5": ", ".join(top), "bottom5": ", ".join(bot)})
 
 g = pd.DataFrame(games)
 for L in leagues:
     for key, col in (("now", "today_table"), ("then", "match_day_table")):
-        x = g[(g.league == L["league"]) & g[col] & (g.status == "played") & g.profit.notna()]
+        x = g[(g.group == L["group"]) & (g.league == L["league"]) & g[col] & (g.status == "played") & g.profit.notna()]
         L[f"{key}_bets"] = len(x)
         L[f"{key}_wdl"] = f"{(x.result == 'W').sum()}-{(x.result == 'D').sum()}-{(x.result == 'L').sum()}"
         L[f"{key}_profit"] = round(float(x.profit.sum()), 2)
@@ -149,6 +156,8 @@ os.makedirs(OUTD, exist_ok=True)
 for nm, rows in (("tb_games", games), ("tb_leagues", leagues)):
     json.dump({"rows": rows, "meta": meta}, open(os.path.join(OUTD, nm + ".json"), "w"), indent=1, default=float)
 lg = pd.DataFrame(leagues)
-print(lg[["league", "teams", "played", "now_bets", "now_wdl", "now_profit", "now_home_profit", "now_away_profit", "then_bets", "then_wdl", "then_profit"]].to_string(index=False))
-print("TOTAL today's table:", lg.now_bets.sum(), round(lg.now_profit.sum(), 2), "| match-day table:", lg.then_bets.sum(), round(lg.then_profit.sum(), 2))
-print("upcoming:", (g.status == "upcoming").sum())
+for grp, lg in lg.groupby("group"):
+  print("==", grp)
+  print(lg[["league", "teams", "played", "now_bets", "now_wdl", "now_profit", "now_home_profit", "now_away_profit", "then_bets", "then_wdl", "then_profit"]].to_string(index=False))
+  print("TOTAL today's table:", lg.now_bets.sum(), round(lg.now_profit.sum(), 2), "| match-day table:", lg.then_bets.sum(), round(lg.then_profit.sum(), 2))
+print("upcoming:", g[g.status == "upcoming"].groupby("group").size().to_dict())

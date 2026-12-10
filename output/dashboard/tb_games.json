@@ -1,6 +1,7 @@
 {
  "rows": [
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-12-09",
    "time": "20:00",
@@ -21,6 +22,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-12-09",
    "time": "20:00",
@@ -41,6 +43,7 @@
    "status": "upcoming"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-12-09",
    "time": "19:45",
@@ -61,6 +64,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-12-09",
    "time": "19:45",
@@ -81,6 +85,7 @@
    "status": "upcoming"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-12-09",
    "time": "19:45",
@@ -101,6 +106,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-12-08",
    "time": "19:45",
@@ -121,6 +127,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-12-08",
    "time": "19:45",
@@ -141,6 +148,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-12-08",
    "time": "19:45",
@@ -161,6 +169,7 @@
    "status": "upcoming"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-12-08",
    "time": "14:00",
@@ -181,6 +190,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-12-08",
    "time": "14:00",
@@ -201,6 +211,7 @@
    "status": "upcoming"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-12-07",
    "time": "20:00",
@@ -221,6 +232,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-12-07",
    "time": "20:00",
@@ -241,6 +253,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-12-07",
    "time": "19:45",
@@ -261,6 +274,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-12-07",
    "time": "18:00",
@@ -281,6 +295,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-12-07",
    "time": "18:00",
@@ -301,6 +316,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-12-07",
    "time": "15:15",
@@ -321,6 +337,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-12-06",
    "time": "19:45",
@@ -341,6 +358,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-12-06",
    "time": "17:30",
@@ -361,6 +379,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-12-06",
    "time": "16:00",
@@ -381,6 +400,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Switzerland Super League",
    "date": "2026-12-06",
    "time": "15:30",
@@ -401,6 +421,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-12-06",
    "time": "15:00",
@@ -421,6 +442,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-12-06",
    "time": "14:30",
@@ -441,6 +463,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-12-06",
    "time": "14:00",
@@ -461,6 +484,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-12-06",
    "time": "13:30",
@@ -481,6 +505,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-12-06",
    "time": "13:00",
@@ -501,6 +526,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-12-06",
    "time": "13:00",
@@ -521,6 +547,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-12-05",
    "time": "20:00",
@@ -541,6 +568,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-12-05",
    "time": "19:45",
@@ -561,6 +589,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-12-05",
    "time": "17:30",
@@ -581,6 +610,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Switzerland Super League",
    "date": "2026-12-05",
    "time": "17:00",
@@ -601,6 +631,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Switzerland Super League",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "match": "Vaduz v Young Boys",
+   "team": "Young Boys",
+   "opponent": "Vaduz",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 11,
+   "pos_then": 2,
+   "opp_pos_then": 11,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.48,
+   "score": "0-1",
+   "result": "W",
+   "profit": 0.48,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-12-05",
    "time": "16:15",
@@ -621,6 +673,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-12-05",
    "time": "15:00",
@@ -641,6 +694,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-12-05",
    "time": "15:00",
@@ -661,6 +715,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League Two",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "match": "Forfar v Clyde",
+   "team": "Clyde",
+   "opponent": "Forfar",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 9,
+   "pos_then": 2,
+   "opp_pos_then": 8,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.73,
+   "score": "1-4",
+   "result": "W",
+   "profit": 0.73,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-12-05",
    "time": "15:00",
@@ -681,6 +757,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-12-05",
    "time": "15:00",
@@ -701,6 +778,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-12-05",
    "time": "15:00",
@@ -721,6 +799,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-12-05",
    "time": "14:30",
@@ -741,6 +820,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-12-05",
    "time": "14:30",
@@ -761,6 +841,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-12-05",
    "time": "14:00",
@@ -781,6 +862,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-12-05",
    "time": "13:00",
@@ -801,6 +883,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-12-05",
    "time": "12:30",
@@ -821,6 +904,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England Championship",
+   "date": "2026-12-05",
+   "time": "12:30",
+   "match": "Middlesbrough v Derby",
+   "team": "Middlesbrough",
+   "opponent": "Derby",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 23,
+   "pos_then": 3,
+   "opp_pos_then": 24,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.27,
+   "score": "1-1",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-12-05",
    "time": "12:00",
@@ -841,6 +946,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-12-04",
    "time": "20:15",
@@ -861,6 +967,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-12-04",
    "time": "19:45",
@@ -881,6 +988,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League Two",
+   "date": "2026-12-04",
+   "time": "19:45",
+   "match": "Dumbarton v Stranraer",
+   "team": "Stranraer",
+   "opponent": "Dumbarton",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 8,
+   "pos_then": 1,
+   "opp_pos_then": 9,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.74,
+   "score": "0-2",
+   "result": "W",
+   "profit": 0.74,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-12-04",
    "time": "19:30",
@@ -901,6 +1030,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-12-04",
    "time": "19:00",
@@ -921,6 +1051,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-12-02",
    "time": "19:30",
@@ -941,6 +1072,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-12-01",
    "time": "19:45",
@@ -961,6 +1093,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-12-01",
    "time": "19:45",
@@ -981,6 +1114,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England League Two",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "match": "Barnet v Rotherham",
+   "team": "Barnet",
+   "opponent": "Rotherham",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 24,
+   "pos_then": 2,
+   "opp_pos_then": 22,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.63,
+   "score": "3-0",
+   "result": "W",
+   "profit": 0.63,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-12-01",
    "time": "19:45",
@@ -1001,6 +1156,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-11-30",
    "time": "19:30",
@@ -1021,6 +1177,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-11-29",
    "time": "18:00",
@@ -1041,6 +1198,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-11-29",
    "time": "16:30",
@@ -1061,6 +1219,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-11-29",
    "time": "15:30",
@@ -1081,6 +1240,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-11-29",
    "time": "15:00",
@@ -1101,6 +1261,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-11-29",
    "time": "15:00",
@@ -1121,6 +1282,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-11-29",
    "time": "14:00",
@@ -1141,6 +1303,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-11-29",
    "time": "14:00",
@@ -1161,6 +1324,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-11-29",
    "time": "13:00",
@@ -1181,6 +1345,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-11-29",
    "time": "13:00",
@@ -1201,6 +1366,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-11-29",
    "time": "12:30",
@@ -1221,6 +1387,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-11-28",
    "time": "18:30",
@@ -1241,6 +1408,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-11-28",
    "time": "17:30",
@@ -1261,6 +1429,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-11-28",
    "time": "16:00",
@@ -1281,6 +1450,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-11-28",
    "time": "15:30",
@@ -1301,6 +1471,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-11-28",
    "time": "15:00",
@@ -1321,6 +1492,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England National League",
+   "date": "2026-11-28",
+   "time": "15:00",
+   "match": "Boreham Wood v Gateshead",
+   "team": "Boreham Wood",
+   "opponent": "Gateshead",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 24,
+   "pos_then": 1,
+   "opp_pos_then": 24,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.09,
+   "score": "3-1",
+   "result": "W",
+   "profit": 0.09,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-11-28",
    "time": "15:00",
@@ -1341,6 +1534,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-11-28",
    "time": "15:00",
@@ -1361,6 +1555,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-11-28",
    "time": "15:00",
@@ -1381,6 +1576,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-11-28",
    "time": "15:00",
@@ -1401,6 +1597,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-11-28",
    "time": "14:00",
@@ -1421,6 +1618,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-11-28",
    "time": "13:45",
@@ -1441,6 +1639,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-11-28",
    "time": "13:00",
@@ -1461,6 +1660,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-11-28",
    "time": "12:30",
@@ -1481,6 +1681,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-11-28",
    "time": "12:00",
@@ -1501,6 +1702,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-11-28",
    "time": "12:00",
@@ -1521,6 +1723,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Germany 2. Bundesliga",
+   "date": "2026-11-28",
+   "time": "12:00",
+   "match": "Hertha v Karlsruhe",
+   "team": "Hertha",
+   "opponent": "Karlsruhe",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 18,
+   "pos_then": 1,
+   "opp_pos_then": 15,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.4,
+   "score": "4-0",
+   "result": "W",
+   "profit": 0.4,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-11-27",
    "time": "19:30",
@@ -1541,6 +1765,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-11-27",
    "time": "18:30",
@@ -1561,6 +1786,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-11-26",
    "time": "20:00",
@@ -1581,6 +1807,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-11-25",
    "time": "19:45",
@@ -1601,6 +1828,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-11-25",
    "time": "19:00",
@@ -1621,6 +1849,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-11-24",
    "time": "20:00",
@@ -1641,6 +1870,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England Championship",
+   "date": "2026-11-24",
+   "time": "20:00",
+   "match": "Wolves v Derby",
+   "team": "Wolves",
+   "opponent": "Derby",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 23,
+   "pos_then": 4,
+   "opp_pos_then": 23,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.25,
+   "score": "3-0",
+   "result": "W",
+   "profit": 0.25,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-11-24",
    "time": "19:45",
@@ -1661,6 +1912,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-11-24",
    "time": "19:45",
@@ -1681,6 +1933,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-11-24",
    "time": "19:45",
@@ -1701,6 +1954,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England League Two",
+   "date": "2026-11-24",
+   "time": "19:45",
+   "match": "Crawley Town v Barnet",
+   "team": "Barnet",
+   "opponent": "Crawley Town",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 22,
+   "pos_then": 2,
+   "opp_pos_then": 24,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.87,
+   "score": "0-0",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-11-24",
    "time": "19:45",
@@ -1721,6 +1996,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-11-24",
    "time": "19:00",
@@ -1741,6 +2017,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-11-23",
    "time": "19:30",
@@ -1761,6 +2038,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Spain Segunda",
+   "date": "2026-11-23",
+   "time": "19:30",
+   "match": "Ceuta v Almeria",
+   "team": "Almeria",
+   "opponent": "Ceuta",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 22,
+   "pos_then": 2,
+   "opp_pos_then": 22,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.93,
+   "score": "2-3",
+   "result": "W",
+   "profit": 0.93,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-11-23",
    "time": "15:00",
@@ -1781,6 +2080,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-11-22",
    "time": "20:00",
@@ -1801,6 +2101,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-11-22",
    "time": "19:45",
@@ -1821,6 +2122,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-11-22",
    "time": "17:30",
@@ -1841,6 +2143,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-11-22",
    "time": "17:00",
@@ -1861,6 +2164,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-11-22",
    "time": "16:30",
@@ -1881,6 +2185,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-11-22",
    "time": "16:30",
@@ -1901,6 +2206,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-11-22",
    "time": "16:00",
@@ -1921,6 +2227,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Turkey Super Lig",
+   "date": "2026-11-22",
+   "time": "16:00",
+   "match": "Trabzonspor v Eyupspor",
+   "team": "Trabzonspor",
+   "opponent": "Eyupspor",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 18,
+   "pos_then": 2,
+   "opp_pos_then": 18,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.07,
+   "score": "1-0",
+   "result": "W",
+   "profit": 0.07,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-11-22",
    "time": "16:00",
@@ -1941,6 +2269,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Austria Bundesliga",
+   "date": "2026-11-22",
+   "time": "16:00",
+   "match": "Austria Vienna v Salzburg",
+   "team": "Salzburg",
+   "opponent": "Austria Vienna",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 9,
+   "pos_then": 2,
+   "opp_pos_then": 11,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.68,
+   "score": "1-0",
+   "result": "L",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-11-22",
    "time": "15:00",
@@ -1961,6 +2311,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Belgium Pro League",
+   "date": "2026-11-22",
+   "time": "15:00",
+   "match": "Kortrijk v St. Gilloise",
+   "team": "St. Gilloise",
+   "opponent": "Kortrijk",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 18,
+   "pos_then": 2,
+   "opp_pos_then": 18,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.3,
+   "score": "0-1",
+   "result": "W",
+   "profit": 0.3,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-11-22",
    "time": "14:00",
@@ -1981,6 +2353,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-11-22",
    "time": "13:30",
@@ -2001,6 +2374,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-11-22",
    "time": "13:30",
@@ -2021,6 +2395,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Netherlands Eredivisie",
+   "date": "2026-11-22",
+   "time": "13:30",
+   "match": "Ajax v Den Haag",
+   "team": "Ajax",
+   "opponent": "Den Haag",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 17,
+   "pos_then": 3,
+   "opp_pos_then": 17,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.23,
+   "score": "3-0",
+   "result": "W",
+   "profit": 0.23,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-11-22",
    "time": "13:00",
@@ -2041,6 +2437,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-11-22",
    "time": "13:00",
@@ -2061,6 +2458,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-11-22",
    "time": "12:30",
@@ -2081,6 +2479,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-11-22",
    "time": "12:30",
@@ -2101,6 +2500,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-11-22",
    "time": "12:30",
@@ -2121,6 +2521,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-11-22",
    "time": "11:15",
@@ -2141,6 +2542,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-11-21",
    "time": "20:00",
@@ -2161,6 +2563,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-11-21",
    "time": "19:45",
@@ -2181,6 +2584,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-11-21",
    "time": "19:45",
@@ -2201,6 +2605,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-11-21",
    "time": "18:30",
@@ -2221,6 +2626,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Austria Bundesliga",
+   "date": "2026-11-21",
+   "time": "18:30",
+   "match": "Grazer AK v SK Rapid",
+   "team": "SK Rapid",
+   "opponent": "Grazer AK",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 11,
+   "pos_then": 1,
+   "opp_pos_then": 10,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.37,
+   "score": "0-3",
+   "result": "W",
+   "profit": 0.37,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-11-21",
    "time": "17:45",
@@ -2241,6 +2668,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Switzerland Super League",
    "date": "2026-11-21",
    "time": "17:00",
@@ -2261,6 +2689,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-11-21",
    "time": "17:00",
@@ -2281,6 +2710,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Italy Serie A",
+   "date": "2026-11-21",
+   "time": "17:00",
+   "match": "Parma v Roma",
+   "team": "Roma",
+   "opponent": "Parma",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 20,
+   "pos_then": 3,
+   "opp_pos_then": 16,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.21,
+   "score": "1-5",
+   "result": "W",
+   "profit": 0.21,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-11-21",
    "time": "16:15",
@@ -2301,6 +2752,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Italy Serie B",
+   "date": "2026-11-21",
+   "time": "16:15",
+   "match": "Catanzaro v Palermo",
+   "team": "Palermo",
+   "opponent": "Catanzaro",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 15,
+   "pos_then": 1,
+   "opp_pos_then": 20,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.88,
+   "score": "3-1",
+   "result": "L",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-11-21",
    "time": "15:00",
@@ -2321,6 +2794,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Premiership",
+   "date": "2026-11-21",
+   "time": "15:00",
+   "match": "Celtic v St Mirren",
+   "team": "Celtic",
+   "opponent": "St Mirren",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 11,
+   "pos_then": 1,
+   "opp_pos_then": 8,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.17,
+   "score": "4-1",
+   "result": "W",
+   "profit": 0.17,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-11-21",
    "time": "15:00",
@@ -2341,6 +2836,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-11-21",
    "time": "15:00",
@@ -2361,6 +2857,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League One",
+   "date": "2026-11-21",
+   "time": "15:00",
+   "match": "Queen of Sth v Hamilton",
+   "team": "Hamilton",
+   "opponent": "Queen of Sth",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 9,
+   "pos_then": 2,
+   "opp_pos_then": 9,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.62,
+   "score": "1-3",
+   "result": "W",
+   "profit": 0.62,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-11-21",
    "time": "15:00",
@@ -2381,6 +2899,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-11-21",
    "time": "15:00",
@@ -2401,6 +2920,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Championship",
+   "date": "2026-11-21",
+   "time": "15:00",
+   "match": "Queens Park v Livingston",
+   "team": "Livingston",
+   "opponent": "Queens Park",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 10,
+   "pos_then": 5,
+   "opp_pos_then": 10,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.47,
+   "score": "1-4",
+   "result": "W",
+   "profit": 0.47,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-11-21",
    "time": "15:00",
@@ -2421,6 +2962,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-11-21",
    "time": "15:00",
@@ -2441,6 +2983,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-11-21",
    "time": "15:00",
@@ -2461,6 +3004,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-11-21",
    "time": "15:00",
@@ -2481,6 +3025,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-11-21",
    "time": "14:30",
@@ -2501,6 +3046,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-11-21",
    "time": "14:30",
@@ -2521,6 +3067,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-11-21",
    "time": "14:30",
@@ -2541,6 +3088,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Germany Bundesliga",
+   "date": "2026-11-21",
+   "time": "14:30",
+   "match": "M'gladbach v Dortmund",
+   "team": "Dortmund",
+   "opponent": "M'gladbach",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 18,
+   "pos_then": 2,
+   "opp_pos_then": 18,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.71,
+   "score": "0-1",
+   "result": "W",
+   "profit": 0.71,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-11-21",
    "time": "14:00",
@@ -2561,6 +3130,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-11-21",
    "time": "14:00",
@@ -2581,6 +3151,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-11-21",
    "time": "13:00",
@@ -2601,6 +3172,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Turkey Super Lig",
+   "date": "2026-11-21",
+   "time": "13:00",
+   "match": "Galatasaray v Samsunspor",
+   "team": "Galatasaray",
+   "opponent": "Samsunspor",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 16,
+   "pos_then": 1,
+   "opp_pos_then": 17,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.28,
+   "score": "2-1",
+   "result": "W",
+   "profit": 0.28,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-11-21",
    "time": "13:00",
@@ -2621,6 +3214,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-11-21",
    "time": "13:00",
@@ -2641,6 +3235,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-11-21",
    "time": "12:30",
@@ -2661,6 +3256,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-11-21",
    "time": "12:30",
@@ -2681,6 +3277,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-11-21",
    "time": "12:00",
@@ -2701,6 +3298,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-11-20",
    "time": "20:00",
@@ -2721,6 +3319,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-11-20",
    "time": "19:30",
@@ -2741,6 +3340,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-11-20",
    "time": "19:30",
@@ -2761,6 +3361,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-11-14",
    "time": "17:30",
@@ -2781,6 +3382,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-11-14",
    "time": "15:00",
@@ -2801,6 +3403,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-11-14",
    "time": "15:00",
@@ -2821,6 +3424,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-11-14",
    "time": "15:00",
@@ -2841,6 +3445,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Championship",
+   "date": "2026-11-14",
+   "time": "15:00",
+   "match": "Livingston v Morton",
+   "team": "Livingston",
+   "opponent": "Morton",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 9,
+   "pos_then": 5,
+   "opp_pos_then": 9,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.28,
+   "score": "2-0",
+   "result": "W",
+   "profit": 0.28,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-11-14",
    "time": "15:00",
@@ -2861,6 +3487,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-11-14",
    "time": "15:00",
@@ -2881,6 +3508,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-11-14",
    "time": "15:00",
@@ -2901,6 +3529,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-11-14",
    "time": "15:00",
@@ -2921,6 +3550,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-11-13",
    "time": "19:30",
@@ -2941,6 +3571,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-11-08",
    "time": "18:00",
@@ -2961,6 +3592,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-11-08",
    "time": "18:00",
@@ -2981,6 +3613,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-11-08",
    "time": "17:00",
@@ -3001,6 +3634,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Denmark Superliga",
+   "date": "2026-11-08",
+   "time": "17:00",
+   "match": "Midtjylland v Sonderjyske",
+   "team": "Midtjylland",
+   "opponent": "Sonderjyske",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 12,
+   "pos_then": 1,
+   "opp_pos_then": 12,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.34,
+   "score": "2-2",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-11-08",
    "time": "16:30",
@@ -3021,6 +3676,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-11-08",
    "time": "16:30",
@@ -3041,6 +3697,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-11-08",
    "time": "16:30",
@@ -3061,6 +3718,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-11-08",
    "time": "16:00",
@@ -3081,6 +3739,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Premiership",
+   "date": "2026-11-08",
+   "time": "16:00",
+   "match": "Celtic v Kilmarnock",
+   "team": "Celtic",
+   "opponent": "Kilmarnock",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 12,
+   "pos_then": 1,
+   "opp_pos_then": 12,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.12,
+   "score": "1-0",
+   "result": "W",
+   "profit": 0.12,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-11-08",
    "time": "15:30",
@@ -3101,6 +3781,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-11-08",
    "time": "15:30",
@@ -3121,6 +3802,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-11-08",
    "time": "15:00",
@@ -3141,6 +3823,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-11-08",
    "time": "15:00",
@@ -3161,6 +3844,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-11-08",
    "time": "14:00",
@@ -3181,6 +3865,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-11-08",
    "time": "14:00",
@@ -3201,6 +3886,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-11-08",
    "time": "14:00",
@@ -3221,6 +3907,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-11-08",
    "time": "13:00",
@@ -3241,6 +3928,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-11-07",
    "time": "20:05",
@@ -3261,6 +3949,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-11-07",
    "time": "20:00",
@@ -3281,6 +3970,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-11-07",
    "time": "20:00",
@@ -3301,6 +3991,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Premiership",
+   "date": "2026-11-07",
+   "time": "20:00",
+   "match": "St Mirren v Rangers",
+   "team": "Rangers",
+   "opponent": "St Mirren",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 11,
+   "pos_then": 2,
+   "opp_pos_then": 8,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.31,
+   "score": "0-2",
+   "result": "W",
+   "profit": 0.31,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-11-07",
    "time": "19:45",
@@ -3321,6 +4033,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Italy Serie A",
+   "date": "2026-11-07",
+   "time": "19:45",
+   "match": "Roma v Sassuolo",
+   "team": "Roma",
+   "opponent": "Sassuolo",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 19,
+   "pos_then": 3,
+   "opp_pos_then": 17,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.3,
+   "score": "3-0",
+   "result": "W",
+   "profit": 0.3,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-11-07",
    "time": "19:15",
@@ -3341,6 +4075,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-11-07",
    "time": "19:00",
@@ -3361,6 +4096,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-11-07",
    "time": "19:00",
@@ -3381,6 +4117,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "France Ligue 2",
+   "date": "2026-11-07",
+   "time": "19:00",
+   "match": "St Etienne v Laval",
+   "team": "St Etienne",
+   "opponent": "Laval",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 15,
+   "pos_then": 1,
+   "opp_pos_then": 17,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.33,
+   "score": "2-0",
+   "result": "W",
+   "profit": 0.33,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-11-07",
    "time": "18:00",
@@ -3401,6 +4159,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-11-07",
    "time": "17:30",
@@ -3421,6 +4180,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England Premier League",
+   "date": "2026-11-07",
+   "time": "17:30",
+   "match": "Nott'm Forest v Man City",
+   "team": "Man City",
+   "opponent": "Nott'm Forest",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 15,
+   "pos_then": 2,
+   "opp_pos_then": 19,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.62,
+   "score": "3-1",
+   "result": "L",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Switzerland Super League",
    "date": "2026-11-07",
    "time": "17:00",
@@ -3441,6 +4222,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-11-07",
    "time": "16:30",
@@ -3461,6 +4243,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Poland Ekstraklasa",
+   "date": "2026-11-07",
+   "time": "16:30",
+   "match": "Gornik Zabrze v Wieczysta Krakow",
+   "team": "Gornik Zabrze",
+   "opponent": "Wieczysta Krakow",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 18,
+   "pos_then": 2,
+   "opp_pos_then": 18,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.54,
+   "score": "2-1",
+   "result": "W",
+   "profit": 0.54,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-11-07",
    "time": "15:00",
@@ -3481,6 +4285,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-11-07",
    "time": "15:00",
@@ -3501,6 +4306,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-11-07",
    "time": "15:00",
@@ -3521,6 +4327,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-11-07",
    "time": "15:00",
@@ -3541,6 +4348,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-11-07",
    "time": "15:00",
@@ -3561,6 +4369,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League One",
+   "date": "2026-11-07",
+   "time": "15:00",
+   "match": "Cove Rangers v Hamilton",
+   "team": "Hamilton",
+   "opponent": "Cove Rangers",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 6,
+   "pos_then": 2,
+   "opp_pos_then": 10,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.57,
+   "score": "4-0",
+   "result": "L",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-11-07",
    "time": "15:00",
@@ -3581,6 +4411,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Championship",
+   "date": "2026-11-07",
+   "time": "15:00",
+   "match": "Queens Park v Partick",
+   "team": "Partick",
+   "opponent": "Queens Park",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 10,
+   "pos_then": 2,
+   "opp_pos_then": 10,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.37,
+   "score": "0-1",
+   "result": "W",
+   "profit": 0.37,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-11-07",
    "time": "15:00",
@@ -3601,6 +4453,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-11-07",
    "time": "15:00",
@@ -3621,6 +4474,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England Championship",
+   "date": "2026-11-07",
+   "time": "15:00",
+   "match": "Preston v Southampton",
+   "team": "Southampton",
+   "opponent": "Preston",
+   "side": "A",
+   "pos_now": 5,
+   "opp_pos_now": 24,
+   "pos_then": 1,
+   "opp_pos_then": 24,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.56,
+   "score": "1-0",
+   "result": "L",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-11-07",
    "time": "13:45",
@@ -3641,6 +4516,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-11-07",
    "time": "13:00",
@@ -3661,6 +4537,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-11-07",
    "time": "13:00",
@@ -3681,6 +4558,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-11-07",
    "time": "12:00",
@@ -3701,6 +4579,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-11-07",
    "time": "12:00",
@@ -3721,6 +4600,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Germany 2. Bundesliga",
+   "date": "2026-11-07",
+   "time": "12:00",
+   "match": "Nurnberg v Darmstadt",
+   "team": "Nurnberg",
+   "opponent": "Darmstadt",
+   "side": "H",
+   "pos_now": 4,
+   "opp_pos_now": 13,
+   "pos_then": 2,
+   "opp_pos_then": 17,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.62,
+   "score": "2-0",
+   "result": "W",
+   "profit": 0.62,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-11-06",
    "time": "19:00",
@@ -3741,6 +4642,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-11-06",
    "time": "19:00",
@@ -3761,6 +4663,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-11-06",
    "time": "18:30",
@@ -3781,6 +4684,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-11-06",
    "time": "18:30",
@@ -3801,6 +4705,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Austria Bundesliga",
+   "date": "2026-11-06",
+   "time": "18:30",
+   "match": "SK Rapid v Wolfsberger AC",
+   "team": "SK Rapid",
+   "opponent": "Wolfsberger AC",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 12,
+   "pos_then": 1,
+   "opp_pos_then": 12,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.21,
+   "score": "6-0",
+   "result": "W",
+   "profit": 0.21,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-11-06",
    "time": "17:00",
@@ -3821,6 +4747,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-11-04",
    "time": "20:00",
@@ -3841,6 +4768,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-11-02",
    "time": "19:45",
@@ -3861,6 +4789,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-11-02",
    "time": "19:30",
@@ -3881,6 +4810,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-11-02",
    "time": "18:00",
@@ -3901,6 +4831,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Denmark Superliga",
+   "date": "2026-11-02",
+   "time": "18:00",
+   "match": "Sonderjyske v FC Copenhagen",
+   "team": "FC Copenhagen",
+   "opponent": "Sonderjyske",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 12,
+   "pos_then": 2,
+   "opp_pos_then": 12,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.39,
+   "score": "0-2",
+   "result": "W",
+   "profit": 0.39,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-11-01",
    "time": "18:30",
@@ -3921,6 +4873,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Italy Serie B",
+   "date": "2026-11-01",
+   "time": "18:30",
+   "match": "Palermo v Vicenza",
+   "team": "Palermo",
+   "opponent": "Vicenza",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 19,
+   "pos_then": 1,
+   "opp_pos_then": 17,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.45,
+   "score": "3-1",
+   "result": "W",
+   "profit": 0.45,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-11-01",
    "time": "18:15",
@@ -3941,6 +4915,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-11-01",
    "time": "18:00",
@@ -3961,6 +4936,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-11-01",
    "time": "17:00",
@@ -3981,6 +4957,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-11-01",
    "time": "16:15",
@@ -4001,6 +4978,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-11-01",
    "time": "16:00",
@@ -4021,6 +4999,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Austria Bundesliga",
+   "date": "2026-11-01",
+   "time": "16:00",
+   "match": "Austria Vienna v SK Rapid",
+   "team": "SK Rapid",
+   "opponent": "Austria Vienna",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 9,
+   "pos_then": 1,
+   "opp_pos_then": 11,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.7,
+   "score": "0-2",
+   "result": "W",
+   "profit": 0.7,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-11-01",
    "time": "15:30",
@@ -4041,6 +5041,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-11-01",
    "time": "15:30",
@@ -4061,6 +5062,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-11-01",
    "time": "15:00",
@@ -4081,6 +5083,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-11-01",
    "time": "14:00",
@@ -4101,6 +5104,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-11-01",
    "time": "13:30",
@@ -4121,6 +5125,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-11-01",
    "time": "13:00",
@@ -4141,6 +5146,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Turkey Super Lig",
+   "date": "2026-11-01",
+   "time": "13:00",
+   "match": "Trabzonspor v Gaziantep",
+   "team": "Trabzonspor",
+   "opponent": "Gaziantep",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 17,
+   "pos_then": 3,
+   "opp_pos_then": 14,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.23,
+   "score": "2-0",
+   "result": "W",
+   "profit": 0.23,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-11-01",
    "time": "13:00",
@@ -4161,6 +5188,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-11-01",
    "time": "11:30",
@@ -4181,6 +5209,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-11-01",
    "time": "10:30",
@@ -4201,6 +5230,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Turkey Super Lig",
+   "date": "2026-11-01",
+   "time": "10:30",
+   "match": "Amedspor v Eyupspor",
+   "team": "Amedspor",
+   "opponent": "Eyupspor",
+   "side": "H",
+   "pos_now": 4,
+   "opp_pos_now": 18,
+   "pos_then": 2,
+   "opp_pos_then": 18,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.28,
+   "score": "5-1",
+   "result": "W",
+   "profit": 0.28,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-10-31",
    "time": "20:30",
@@ -4221,6 +5272,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Portugal Primeira Liga",
+   "date": "2026-10-31",
+   "time": "20:30",
+   "match": "Porto v Estoril",
+   "team": "Porto",
+   "opponent": "Estoril",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 18,
+   "pos_then": 1,
+   "opp_pos_then": 18,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.13,
+   "score": "4-0",
+   "result": "W",
+   "profit": 0.13,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-10-31",
    "time": "17:45",
@@ -4241,6 +5314,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Netherlands Eredivisie",
+   "date": "2026-10-31",
+   "time": "17:45",
+   "match": "PSV Eindhoven v Willem II",
+   "team": "PSV Eindhoven",
+   "opponent": "Willem II",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 18,
+   "pos_then": 3,
+   "opp_pos_then": 18,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.06,
+   "score": "7-0",
+   "result": "W",
+   "profit": 0.06,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-10-31",
    "time": "17:30",
@@ -4261,6 +5356,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-10-31",
    "time": "17:00",
@@ -4281,6 +5377,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-10-31",
    "time": "15:00",
@@ -4301,6 +5398,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-10-31",
    "time": "15:00",
@@ -4321,6 +5419,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Championship",
+   "date": "2026-10-31",
+   "time": "15:00",
+   "match": "Partick v Morton",
+   "team": "Partick",
+   "opponent": "Morton",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 9,
+   "pos_then": 1,
+   "opp_pos_then": 9,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.2,
+   "score": "2-3",
+   "result": "L",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-10-31",
    "time": "15:00",
@@ -4341,6 +5461,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-10-31",
    "time": "15:00",
@@ -4361,6 +5482,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-10-31",
    "time": "15:00",
@@ -4381,6 +5503,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-10-31",
    "time": "14:30",
@@ -4401,6 +5524,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-10-31",
    "time": "14:00",
@@ -4421,6 +5545,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-10-31",
    "time": "14:00",
@@ -4441,6 +5566,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-10-31",
    "time": "13:00",
@@ -4461,6 +5587,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-10-31",
    "time": "13:00",
@@ -4481,6 +5608,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-10-31",
    "time": "12:30",
@@ -4501,6 +5629,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-10-31",
    "time": "12:30",
@@ -4521,6 +5650,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-10-31",
    "time": "12:00",
@@ -4541,6 +5671,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-10-31",
    "time": "12:00",
@@ -4561,6 +5692,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-10-31",
    "time": "11:15",
@@ -4581,6 +5713,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-10-30",
    "time": "20:15",
@@ -4601,6 +5734,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-10-30",
    "time": "18:30",
@@ -4621,6 +5755,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Romania Liga 1",
+   "date": "2026-10-30",
+   "time": "18:30",
+   "match": "FC Rapid Bucuresti v Csikszereda M. Ciuc",
+   "team": "FC Rapid Bucuresti",
+   "opponent": "Csikszereda M. Ciuc",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 16,
+   "pos_then": 3,
+   "opp_pos_then": 16,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.23,
+   "score": "2-0",
+   "result": "W",
+   "profit": 0.23,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-10-30",
    "time": "18:00",
@@ -4641,6 +5797,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "France Ligue 1",
+   "date": "2026-10-30",
+   "time": "18:00",
+   "match": "Le Havre v Paris SG",
+   "team": "Paris SG",
+   "opponent": "Le Havre",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 18,
+   "pos_then": 1,
+   "opp_pos_then": 18,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.28,
+   "score": "1-5",
+   "result": "W",
+   "profit": 0.28,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-10-30",
    "time": "17:00",
@@ -4661,6 +5839,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-10-28",
    "time": "19:00",
@@ -4681,6 +5860,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-10-28",
    "time": "17:30",
@@ -4701,6 +5881,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Italy Serie A",
+   "date": "2026-10-28",
+   "time": "17:30",
+   "match": "Venezia v Inter",
+   "team": "Inter",
+   "opponent": "Venezia",
+   "side": "A",
+   "pos_now": 3,
+   "opp_pos_now": 17,
+   "pos_then": 2,
+   "opp_pos_then": 20,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.38,
+   "score": "0-2",
+   "result": "W",
+   "profit": 0.38,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-10-27",
    "time": "19:45",
@@ -4721,6 +5923,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-10-27",
    "time": "19:00",
@@ -4741,6 +5944,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-10-27",
    "time": "19:00",
@@ -4761,6 +5965,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-10-27",
    "time": "19:00",
@@ -4781,6 +5986,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Italy Serie B",
+   "date": "2026-10-27",
+   "time": "19:00",
+   "match": "Vicenza v Modena",
+   "team": "Modena",
+   "opponent": "Vicenza",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 19,
+   "pos_then": 3,
+   "opp_pos_then": 14,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.99,
+   "score": "1-2",
+   "result": "W",
+   "profit": 0.99,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-10-27",
    "time": "18:00",
@@ -4801,6 +6028,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-10-27",
    "time": "17:30",
@@ -4821,6 +6049,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Italy Serie A",
+   "date": "2026-10-27",
+   "time": "17:30",
+   "match": "Sassuolo v Lazio",
+   "team": "Lazio",
+   "opponent": "Sassuolo",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 19,
+   "pos_then": 2,
+   "opp_pos_then": 14,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.96,
+   "score": "2-6",
+   "result": "W",
+   "profit": 0.96,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-10-26",
    "time": "19:45",
@@ -4841,6 +6091,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-10-26",
    "time": "19:30",
@@ -4861,6 +6112,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-10-26",
    "time": "18:00",
@@ -4881,6 +6133,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-10-25",
    "time": "19:45",
@@ -4901,6 +6154,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-10-25",
    "time": "18:15",
@@ -4921,6 +6175,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-10-25",
    "time": "17:00",
@@ -4941,6 +6196,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-10-25",
    "time": "16:30",
@@ -4961,6 +6217,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-10-25",
    "time": "16:15",
@@ -4981,6 +6238,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "France Ligue 1",
+   "date": "2026-10-25",
+   "time": "16:15",
+   "match": "Marseille v Le Havre",
+   "team": "Marseille",
+   "opponent": "Le Havre",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 18,
+   "pos_then": 10,
+   "opp_pos_then": 18,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.43,
+   "score": "4-3",
+   "result": "W",
+   "profit": 0.43,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-10-25",
    "time": "16:00",
@@ -5001,6 +6280,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Greece Super League",
+   "date": "2026-10-25",
+   "time": "16:00",
+   "match": "Volos NFC v Panathinaikos",
+   "team": "Panathinaikos",
+   "opponent": "Volos NFC",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 14,
+   "pos_then": 1,
+   "opp_pos_then": 12,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.27,
+   "score": "0-1",
+   "result": "W",
+   "profit": 0.27,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-10-25",
    "time": "15:45",
@@ -5021,6 +6322,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Switzerland Super League",
    "date": "2026-10-25",
    "time": "15:30",
@@ -5041,6 +6343,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-10-25",
    "time": "15:15",
@@ -5061,6 +6364,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-10-25",
    "time": "14:30",
@@ -5081,6 +6385,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-10-25",
    "time": "14:00",
@@ -5101,6 +6406,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-10-25",
    "time": "13:00",
@@ -5121,6 +6427,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Denmark Superliga",
+   "date": "2026-10-25",
+   "time": "13:00",
+   "match": "Midtjylland v Lyngby",
+   "team": "Midtjylland",
+   "opponent": "Lyngby",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 11,
+   "pos_then": 2,
+   "opp_pos_then": 12,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.39,
+   "score": "3-2",
+   "result": "W",
+   "profit": 0.39,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-10-25",
    "time": "12:00",
@@ -5141,6 +6469,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Premiership",
+   "date": "2026-10-25",
+   "time": "12:00",
+   "match": "Hibernian v Celtic",
+   "team": "Celtic",
+   "opponent": "Hibernian",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 10,
+   "pos_then": 1,
+   "opp_pos_then": 12,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.62,
+   "score": "1-2",
+   "result": "W",
+   "profit": 0.62,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-10-25",
    "time": "11:30",
@@ -5161,6 +6511,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-10-24",
    "time": "20:00",
@@ -5181,6 +6532,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-10-24",
    "time": "19:45",
@@ -5201,6 +6553,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Italy Serie A",
+   "date": "2026-10-24",
+   "time": "19:45",
+   "match": "Lazio v Parma",
+   "team": "Lazio",
+   "opponent": "Parma",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 20,
+   "pos_then": 2,
+   "opp_pos_then": 18,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.42,
+   "score": "2-1",
+   "result": "W",
+   "profit": 0.42,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-10-24",
    "time": "19:45",
@@ -5221,6 +6595,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-10-24",
    "time": "18:30",
@@ -5241,6 +6616,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-10-24",
    "time": "17:30",
@@ -5261,6 +6637,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-10-24",
    "time": "17:00",
@@ -5281,6 +6658,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Turkey Super Lig",
+   "date": "2026-10-24",
+   "time": "17:00",
+   "match": "Samsunspor v Amedspor",
+   "team": "Amedspor",
+   "opponent": "Samsunspor",
+   "side": "A",
+   "pos_now": 4,
+   "opp_pos_now": 16,
+   "pos_then": 2,
+   "opp_pos_then": 17,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 2.25,
+   "score": "1-2",
+   "result": "W",
+   "profit": 1.25,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-10-24",
    "time": "16:30",
@@ -5301,6 +6700,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-10-24",
    "time": "15:00",
@@ -5321,6 +6721,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League One",
+   "date": "2026-10-24",
+   "time": "15:00",
+   "match": "Hamilton v East Fife",
+   "team": "Hamilton",
+   "opponent": "East Fife",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 7,
+   "pos_then": 2,
+   "opp_pos_then": 9,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.29,
+   "score": "2-1",
+   "result": "W",
+   "profit": 0.29,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-10-24",
    "time": "15:00",
@@ -5341,6 +6763,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-10-24",
    "time": "15:00",
@@ -5361,6 +6784,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-10-24",
    "time": "15:00",
@@ -5381,6 +6805,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-10-24",
    "time": "15:00",
@@ -5401,6 +6826,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England League Two",
+   "date": "2026-10-24",
+   "time": "15:00",
+   "match": "Barnet v Oldham",
+   "team": "Barnet",
+   "opponent": "Oldham",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 23,
+   "pos_then": 2,
+   "opp_pos_then": 21,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.78,
+   "score": "1-1",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-10-24",
    "time": "15:00",
@@ -5421,6 +6868,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-10-24",
    "time": "15:00",
@@ -5441,6 +6889,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-10-24",
    "time": "15:00",
@@ -5461,6 +6910,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-10-24",
    "time": "15:00",
@@ -5481,6 +6931,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-10-24",
    "time": "14:00",
@@ -5501,6 +6952,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-10-24",
    "time": "14:00",
@@ -5521,6 +6973,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-10-24",
    "time": "12:30",
@@ -5541,6 +6994,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England League One",
+   "date": "2026-10-24",
+   "time": "12:30",
+   "match": "Huddersfield v Wigan",
+   "team": "Huddersfield",
+   "opponent": "Wigan",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 18,
+   "pos_then": 1,
+   "opp_pos_then": 24,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.36,
+   "score": "2-1",
+   "result": "W",
+   "profit": 0.36,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-10-24",
    "time": "12:00",
@@ -5561,6 +7036,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Germany 2. Bundesliga",
+   "date": "2026-10-24",
+   "time": "12:00",
+   "match": "Magdeburg v Karlsruhe",
+   "team": "Magdeburg",
+   "opponent": "Karlsruhe",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 18,
+   "pos_then": 6,
+   "opp_pos_then": 13,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.76,
+   "score": "6-1",
+   "result": "W",
+   "profit": 0.76,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-10-23",
    "time": "19:30",
@@ -5581,6 +7078,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-10-23",
    "time": "19:00",
@@ -5601,6 +7099,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-10-23",
    "time": "17:30",
@@ -5621,6 +7120,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-10-20",
    "time": "19:45",
@@ -5641,6 +7141,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-10-20",
    "time": "19:45",
@@ -5661,6 +7162,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-10-20",
    "time": "19:45",
@@ -5681,6 +7183,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-10-20",
    "time": "19:45",
@@ -5701,6 +7204,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-10-20",
    "time": "19:45",
@@ -5721,6 +7225,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-10-19",
    "time": "19:45",
@@ -5741,6 +7246,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-10-19",
    "time": "16:00",
@@ -5761,6 +7267,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-10-18",
    "time": "19:00",
@@ -5781,6 +7288,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-10-18",
    "time": "19:00",
@@ -5801,6 +7309,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-10-18",
    "time": "17:30",
@@ -5821,6 +7330,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-10-18",
    "time": "17:00",
@@ -5841,6 +7351,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-10-18",
    "time": "15:30",
@@ -5861,6 +7372,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-10-18",
    "time": "15:15",
@@ -5881,6 +7393,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-10-18",
    "time": "14:00",
@@ -5901,6 +7414,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-10-18",
    "time": "14:00",
@@ -5921,6 +7435,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "France Ligue 1",
+   "date": "2026-10-18",
+   "time": "14:00",
+   "match": "Angers v Marseille",
+   "team": "Marseille",
+   "opponent": "Angers",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 17,
+   "pos_then": 14,
+   "opp_pos_then": 13,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.83,
+   "score": "2-5",
+   "result": "W",
+   "profit": 0.83,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-10-18",
    "time": "14:00",
@@ -5941,6 +7477,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-10-18",
    "time": "14:00",
@@ -5961,6 +7498,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-10-18",
    "time": "13:30",
@@ -5981,6 +7519,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-10-17",
    "time": "19:00",
@@ -6001,6 +7540,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-10-17",
    "time": "17:00",
@@ -6021,6 +7561,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-10-17",
    "time": "16:15",
@@ -6041,6 +7582,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-10-17",
    "time": "16:00",
@@ -6061,6 +7603,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-10-17",
    "time": "15:30",
@@ -6081,6 +7624,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Netherlands Eredivisie",
+   "date": "2026-10-17",
+   "time": "15:30",
+   "match": "Den Haag v PSV Eindhoven",
+   "team": "PSV Eindhoven",
+   "opponent": "Den Haag",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 17,
+   "pos_then": 2,
+   "opp_pos_then": 17,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.29,
+   "score": "2-1",
+   "result": "L",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-10-17",
    "time": "15:00",
@@ -6101,6 +7666,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League Two",
+   "date": "2026-10-17",
+   "time": "15:00",
+   "match": "Clyde v Annan Athletic",
+   "team": "Clyde",
+   "opponent": "Annan Athletic",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 10,
+   "pos_then": 2,
+   "opp_pos_then": 10,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.48,
+   "score": "4-1",
+   "result": "W",
+   "profit": 0.48,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-10-17",
    "time": "15:00",
@@ -6121,6 +7708,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League One",
+   "date": "2026-10-17",
+   "time": "15:00",
+   "match": "Queen of Sth v Ross County",
+   "team": "Ross County",
+   "opponent": "Queen of Sth",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 9,
+   "pos_then": 1,
+   "opp_pos_then": 6,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.24,
+   "score": "1-7",
+   "result": "W",
+   "profit": 0.24,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-10-17",
    "time": "15:00",
@@ -6141,6 +7750,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-10-17",
    "time": "15:00",
@@ -6161,6 +7771,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England League Two",
+   "date": "2026-10-17",
+   "time": "15:00",
+   "match": "Salford v Crawley Town",
+   "team": "Salford",
+   "opponent": "Crawley Town",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 22,
+   "pos_then": 1,
+   "opp_pos_then": 24,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.37,
+   "score": "2-1",
+   "result": "W",
+   "profit": 0.37,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-10-17",
    "time": "15:00",
@@ -6181,6 +7813,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England League One",
+   "date": "2026-10-17",
+   "time": "15:00",
+   "match": "Stockport v Bromley",
+   "team": "Stockport",
+   "opponent": "Bromley",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 23,
+   "pos_then": 3,
+   "opp_pos_then": 21,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.26,
+   "score": "1-0",
+   "result": "W",
+   "profit": 0.26,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-10-17",
    "time": "15:00",
@@ -6201,6 +7855,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-10-17",
    "time": "14:30",
@@ -6221,6 +7876,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Germany Bundesliga",
+   "date": "2026-10-17",
+   "time": "14:30",
+   "match": "Union Berlin v Dortmund",
+   "team": "Dortmund",
+   "opponent": "Union Berlin",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 17,
+   "pos_then": 2,
+   "opp_pos_then": 16,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.49,
+   "score": "0-0",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-10-17",
    "time": "14:00",
@@ -6241,6 +7918,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-10-17",
    "time": "14:00",
@@ -6261,6 +7939,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-10-17",
    "time": "13:00",
@@ -6281,6 +7960,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-10-17",
    "time": "13:00",
@@ -6301,6 +7981,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-10-16",
    "time": "20:00",
@@ -6321,6 +8002,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-10-16",
    "time": "19:30",
@@ -6341,6 +8023,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-10-16",
    "time": "19:00",
@@ -6361,6 +8044,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-10-16",
    "time": "17:30",
@@ -6381,6 +8065,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-10-16",
    "time": "17:30",
@@ -6401,6 +8086,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-10-12",
    "time": "20:00",
@@ -6421,6 +8107,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-10-11",
    "time": "19:45",
@@ -6441,6 +8128,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-10-11",
    "time": "18:00",
@@ -6461,6 +8149,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-10-11",
    "time": "17:00",
@@ -6481,6 +8170,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-10-11",
    "time": "16:30",
@@ -6501,6 +8191,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-10-11",
    "time": "16:15",
@@ -6521,6 +8212,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-10-11",
    "time": "16:00",
@@ -6541,6 +8233,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Romania Liga 1",
+   "date": "2026-10-11",
+   "time": "16:00",
+   "match": "Csikszereda M. Ciuc v Univ. Craiova",
+   "team": "Univ. Craiova",
+   "opponent": "Csikszereda M. Ciuc",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 16,
+   "pos_then": 3,
+   "opp_pos_then": 16,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.22,
+   "score": "0-1",
+   "result": "W",
+   "profit": 0.22,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-10-11",
    "time": "15:00",
@@ -6561,6 +8275,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-10-11",
    "time": "13:45",
@@ -6581,6 +8296,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Switzerland Super League",
    "date": "2026-10-11",
    "time": "13:00",
@@ -6601,6 +8317,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-10-11",
    "time": "13:00",
@@ -6621,6 +8338,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-10-11",
    "time": "12:30",
@@ -6641,6 +8359,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-10-10",
    "time": "20:30",
@@ -6661,6 +8380,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-10-10",
    "time": "19:00",
@@ -6681,6 +8401,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-10-10",
    "time": "18:00",
@@ -6701,6 +8422,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Portugal Primeira Liga",
+   "date": "2026-10-10",
+   "time": "18:00",
+   "match": "Maritimo v Porto",
+   "team": "Porto",
+   "opponent": "Maritimo",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 17,
+   "pos_then": 1,
+   "opp_pos_then": 11,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.3,
+   "score": "1-2",
+   "result": "W",
+   "profit": 0.3,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-10-10",
    "time": "17:30",
@@ -6721,6 +8464,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-10-10",
    "time": "17:15",
@@ -6741,6 +8485,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Belgium Pro League",
+   "date": "2026-10-10",
+   "time": "17:15",
+   "match": "RAAL La Louviere v Club Brugge",
+   "team": "Club Brugge",
+   "opponent": "RAAL La Louviere",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 17,
+   "pos_then": 3,
+   "opp_pos_then": 14,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.32,
+   "score": "1-4",
+   "result": "W",
+   "profit": 0.32,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-10-10",
    "time": "17:00",
@@ -6761,6 +8527,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-10-10",
    "time": "16:30",
@@ -6781,6 +8548,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Poland Ekstraklasa",
+   "date": "2026-10-10",
+   "time": "16:30",
+   "match": "Slask Wroclaw v Lech Poznan",
+   "team": "Lech Poznan",
+   "opponent": "Slask Wroclaw",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 17,
+   "pos_then": 3,
+   "opp_pos_then": 16,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.66,
+   "score": "1-4",
+   "result": "W",
+   "profit": 0.66,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-10-10",
    "time": "16:00",
@@ -6801,6 +8590,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Austria Bundesliga",
+   "date": "2026-10-10",
+   "time": "16:00",
+   "match": "Grazer AK v Salzburg",
+   "team": "Salzburg",
+   "opponent": "Grazer AK",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 11,
+   "pos_then": 2,
+   "opp_pos_then": 9,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.6,
+   "score": "0-0",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-10-10",
    "time": "15:00",
@@ -6821,6 +8632,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-10-10",
    "time": "15:00",
@@ -6841,6 +8653,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Premiership",
+   "date": "2026-10-10",
+   "time": "15:00",
+   "match": "Rangers v Kilmarnock",
+   "team": "Rangers",
+   "opponent": "Kilmarnock",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 12,
+   "pos_then": 2,
+   "opp_pos_then": 12,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.12,
+   "score": "3-1",
+   "result": "W",
+   "profit": 0.12,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-10-10",
    "time": "15:00",
@@ -6861,6 +8695,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-10-10",
    "time": "15:00",
@@ -6881,6 +8716,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-10-10",
    "time": "15:00",
@@ -6901,6 +8737,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League Two",
+   "date": "2026-10-10",
+   "time": "15:00",
+   "match": "Annan Athletic v Stranraer",
+   "team": "Stranraer",
+   "opponent": "Annan Athletic",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 10,
+   "pos_then": 1,
+   "opp_pos_then": 9,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 2.36,
+   "score": "1-6",
+   "result": "W",
+   "profit": 1.36,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-10-10",
    "time": "15:00",
@@ -6921,6 +8779,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League One",
+   "date": "2026-10-10",
+   "time": "15:00",
+   "match": "Alloa v Hamilton",
+   "team": "Hamilton",
+   "opponent": "Alloa",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 10,
+   "pos_then": 2,
+   "opp_pos_then": 6,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.62,
+   "score": "0-3",
+   "result": "W",
+   "profit": 0.62,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-10-10",
    "time": "15:00",
@@ -6941,6 +8821,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-10-10",
    "time": "15:00",
@@ -6961,6 +8842,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-10-10",
    "time": "15:00",
@@ -6981,6 +8863,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Championship",
+   "date": "2026-10-10",
+   "time": "15:00",
+   "match": "Raith Rvs v Queens Park",
+   "team": "Raith Rvs",
+   "opponent": "Queens Park",
+   "side": "H",
+   "pos_now": 5,
+   "opp_pos_now": 10,
+   "pos_then": 2,
+   "opp_pos_then": 9,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.5,
+   "score": "2-0",
+   "result": "W",
+   "profit": 0.5,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-10-10",
    "time": "15:00",
@@ -7001,6 +8905,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-10-10",
    "time": "15:00",
@@ -7021,6 +8926,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-10-10",
    "time": "15:00",
@@ -7041,6 +8947,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-10-10",
    "time": "15:00",
@@ -7061,6 +8968,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-10-10",
    "time": "15:00",
@@ -7081,6 +8989,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-10-10",
    "time": "15:00",
@@ -7101,6 +9010,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England League One",
+   "date": "2026-10-10",
+   "time": "15:00",
+   "match": "Stockport v Barnsley",
+   "team": "Stockport",
+   "opponent": "Barnsley",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 24,
+   "pos_then": 5,
+   "opp_pos_then": 18,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.34,
+   "score": "3-1",
+   "result": "W",
+   "profit": 0.34,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-10-10",
    "time": "14:00",
@@ -7121,6 +9052,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-10-10",
    "time": "14:00",
@@ -7141,6 +9073,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Italy Serie B",
+   "date": "2026-10-10",
+   "time": "14:00",
+   "match": "Empoli v Palermo",
+   "team": "Palermo",
+   "opponent": "Empoli",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 20,
+   "pos_then": 1,
+   "opp_pos_then": 12,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.89,
+   "score": "2-4",
+   "result": "W",
+   "profit": 0.89,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-10-09",
    "time": "19:00",
@@ -7161,6 +9115,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-10-09",
    "time": "16:00",
@@ -7181,6 +9136,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-10-04",
    "time": "17:30",
@@ -7201,6 +9157,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Spain Segunda",
+   "date": "2026-10-04",
+   "time": "17:30",
+   "match": "Castellon v Ceuta",
+   "team": "Castellon",
+   "opponent": "Ceuta",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 22,
+   "pos_then": 2,
+   "opp_pos_then": 21,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.23,
+   "score": "1-1",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-10-04",
    "time": "13:00",
@@ -7221,6 +9199,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-10-03",
    "time": "17:30",
@@ -7241,6 +9220,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-10-03",
    "time": "15:00",
@@ -7261,6 +9241,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League One",
+   "date": "2026-10-03",
+   "time": "15:00",
+   "match": "Ross County v Alloa",
+   "team": "Ross County",
+   "opponent": "Alloa",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 10,
+   "pos_then": 1,
+   "opp_pos_then": 5,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.22,
+   "score": "4-1",
+   "result": "W",
+   "profit": 0.22,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-10-03",
    "time": "15:00",
@@ -7281,6 +9283,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-10-03",
    "time": "15:00",
@@ -7301,6 +9304,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Championship",
+   "date": "2026-10-03",
+   "time": "15:00",
+   "match": "Morton v Raith Rvs",
+   "team": "Raith Rvs",
+   "opponent": "Morton",
+   "side": "A",
+   "pos_now": 5,
+   "opp_pos_now": 9,
+   "pos_then": 2,
+   "opp_pos_then": 10,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.55,
+   "score": "1-2",
+   "result": "W",
+   "profit": 0.55,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-09-29",
    "time": "19:45",
@@ -7321,6 +9346,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-09-29",
    "time": "19:45",
@@ -7341,6 +9367,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-09-26",
    "time": "17:30",
@@ -7361,6 +9388,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England League Two",
+   "date": "2026-09-26",
+   "time": "17:30",
+   "match": "Oldham v Salford",
+   "team": "Salford",
+   "opponent": "Oldham",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 23,
+   "pos_then": 12,
+   "opp_pos_then": 16,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 2.48,
+   "score": "1-4",
+   "result": "W",
+   "profit": 1.48,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-09-26",
    "time": "15:15",
@@ -7381,6 +9430,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-09-26",
    "time": "15:00",
@@ -7401,6 +9451,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England National League",
+   "date": "2026-09-26",
+   "time": "15:00",
+   "match": "Solihull v Boreham Wood",
+   "team": "Boreham Wood",
+   "opponent": "Solihull",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 20,
+   "pos_then": 1,
+   "opp_pos_then": 24,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.73,
+   "score": "0-3",
+   "result": "W",
+   "profit": 0.73,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-09-26",
    "time": "15:00",
@@ -7421,6 +9493,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-09-21",
    "time": "19:00",
@@ -7441,6 +9514,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-09-21",
    "time": "16:00",
@@ -7461,6 +9535,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-09-20",
    "time": "19:15",
@@ -7481,6 +9556,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-09-20",
    "time": "18:30",
@@ -7501,6 +9577,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Italy Serie B",
+   "date": "2026-09-20",
+   "time": "18:30",
+   "match": "Modena v Empoli",
+   "team": "Modena",
+   "opponent": "Empoli",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 20,
+   "pos_then": 5,
+   "opp_pos_then": 11,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.43,
+   "score": "2-1",
+   "result": "W",
+   "profit": 0.43,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-09-20",
    "time": "17:30",
@@ -7521,6 +9619,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-09-20",
    "time": "17:00",
@@ -7541,6 +9640,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-09-20",
    "time": "16:00",
@@ -7561,6 +9661,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Switzerland Super League",
    "date": "2026-09-20",
    "time": "15:30",
@@ -7581,6 +9682,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Switzerland Super League",
+   "date": "2026-09-20",
+   "time": "15:30",
+   "match": "Lausanne v Lugano",
+   "team": "Lugano",
+   "opponent": "Lausanne",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 12,
+   "pos_then": 1,
+   "opp_pos_then": 12,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.92,
+   "score": "0-4",
+   "result": "W",
+   "profit": 0.92,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-09-20",
    "time": "15:00",
@@ -7601,6 +9724,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-09-20",
    "time": "15:00",
@@ -7621,6 +9745,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Greece Super League",
+   "date": "2026-09-20",
+   "time": "15:00",
+   "match": "Levadeiakos v Olympiakos",
+   "team": "Olympiakos",
+   "opponent": "Levadeiakos",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 13,
+   "pos_then": 6,
+   "opp_pos_then": 14,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.34,
+   "score": "0-1",
+   "result": "W",
+   "profit": 0.34,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-09-20",
    "time": "14:00",
@@ -7641,6 +9787,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-09-20",
    "time": "14:00",
@@ -7661,6 +9808,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-09-20",
    "time": "13:45",
@@ -7681,6 +9829,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-09-20",
    "time": "13:30",
@@ -7701,6 +9850,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-09-20",
    "time": "12:30",
@@ -7721,6 +9871,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-09-20",
    "time": "12:00",
@@ -7741,6 +9892,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-09-19",
    "time": "20:00",
@@ -7761,6 +9913,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-09-19",
    "time": "19:45",
@@ -7781,6 +9934,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-09-19",
    "time": "19:15",
@@ -7801,6 +9955,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Poland Ekstraklasa",
+   "date": "2026-09-19",
+   "time": "19:15",
+   "match": "Motor Lublin v Gornik Zabrze",
+   "team": "Gornik Zabrze",
+   "opponent": "Motor Lublin",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 11,
+   "pos_then": 1,
+   "opp_pos_then": 17,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 2.16,
+   "score": "0-0",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-09-19",
    "time": "17:45",
@@ -7821,6 +9997,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-09-19",
    "time": "17:45",
@@ -7841,6 +10018,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-09-19",
    "time": "16:15",
@@ -7861,6 +10039,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-09-19",
    "time": "15:00",
@@ -7881,6 +10060,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-09-19",
    "time": "15:00",
@@ -7901,6 +10081,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League One",
+   "date": "2026-09-19",
+   "time": "15:00",
+   "match": "Hamilton v Queen of Sth",
+   "team": "Hamilton",
+   "opponent": "Queen of Sth",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 9,
+   "pos_then": 2,
+   "opp_pos_then": 10,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.31,
+   "score": "4-1",
+   "result": "W",
+   "profit": 0.31,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-09-19",
    "time": "15:00",
@@ -7921,6 +10123,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-09-19",
    "time": "15:00",
@@ -7941,6 +10144,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England National League",
+   "date": "2026-09-19",
+   "time": "15:00",
+   "match": "Gateshead v Southend",
+   "team": "Southend",
+   "opponent": "Gateshead",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 24,
+   "pos_then": 3,
+   "opp_pos_then": 23,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.49,
+   "score": "1-6",
+   "result": "W",
+   "profit": 0.49,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-09-19",
    "time": "15:00",
@@ -7961,6 +10186,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-09-19",
    "time": "15:00",
@@ -7981,6 +10207,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-09-19",
    "time": "15:00",
@@ -8001,6 +10228,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England League One",
+   "date": "2026-09-19",
+   "time": "15:00",
+   "match": "Bromley v Huddersfield",
+   "team": "Huddersfield",
+   "opponent": "Bromley",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 23,
+   "pos_then": 2,
+   "opp_pos_then": 22,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.71,
+   "score": "2-1",
+   "result": "L",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-09-19",
    "time": "14:00",
@@ -8021,6 +10270,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-09-19",
    "time": "12:00",
@@ -8041,6 +10291,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-09-18",
    "time": "19:30",
@@ -8061,6 +10312,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-09-18",
    "time": "19:30",
@@ -8081,6 +10333,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Germany Bundesliga",
+   "date": "2026-09-18",
+   "time": "19:30",
+   "match": "Bayern Munich v Union Berlin",
+   "team": "Bayern Munich",
+   "opponent": "Union Berlin",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 17,
+   "pos_then": 4,
+   "opp_pos_then": 16,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.03,
+   "score": "7-0",
+   "result": "W",
+   "profit": 0.03,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-09-18",
    "time": "19:00",
@@ -8101,6 +10375,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-09-18",
    "time": "19:00",
@@ -8121,6 +10396,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-09-18",
    "time": "17:30",
@@ -8141,6 +10417,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-09-17",
    "time": "18:00",
@@ -8161,6 +10438,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-09-16",
    "time": "19:45",
@@ -8181,6 +10459,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England National League",
+   "date": "2026-09-16",
+   "time": "19:45",
+   "match": "Scunthorpe v Boreham Wood",
+   "team": "Boreham Wood",
+   "opponent": "Scunthorpe",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 23,
+   "pos_then": 1,
+   "opp_pos_then": 20,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.65,
+   "score": "1-2",
+   "result": "W",
+   "profit": 0.65,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-09-15",
    "time": "20:30",
@@ -8201,6 +10501,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Spain La Liga",
+   "date": "2026-09-15",
+   "time": "20:30",
+   "match": "Elche v Real Madrid",
+   "team": "Real Madrid",
+   "opponent": "Elche",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 19,
+   "pos_then": 2,
+   "opp_pos_then": 19,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.19,
+   "score": "2-3",
+   "result": "W",
+   "profit": 0.19,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-09-15",
    "time": "19:45",
@@ -8221,6 +10543,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League One",
+   "date": "2026-09-15",
+   "time": "19:45",
+   "match": "Ross County v Queen of Sth",
+   "team": "Ross County",
+   "opponent": "Queen of Sth",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 9,
+   "pos_then": 2,
+   "opp_pos_then": 10,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.21,
+   "score": "8-0",
+   "result": "W",
+   "profit": 0.21,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-09-15",
    "time": "19:45",
@@ -8241,6 +10585,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-09-15",
    "time": "19:45",
@@ -8261,6 +10606,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-09-15",
    "time": "19:00",
@@ -8281,6 +10627,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Netherlands Eredivisie",
+   "date": "2026-09-15",
+   "time": "19:00",
+   "match": "Ajax v Willem II",
+   "team": "Ajax",
+   "opponent": "Willem II",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 18,
+   "pos_then": 5,
+   "opp_pos_then": 17,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.1,
+   "score": "5-1",
+   "result": "W",
+   "profit": 0.1,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Switzerland Super League",
    "date": "2026-09-15",
    "time": "18:00",
@@ -8301,6 +10669,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-09-14",
    "time": "19:45",
@@ -8321,6 +10690,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-09-14",
    "time": "18:00",
@@ -8341,6 +10711,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-09-14",
    "time": "18:00",
@@ -8361,6 +10732,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-09-14",
    "time": "17:30",
@@ -8381,6 +10753,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-09-14",
    "time": "16:00",
@@ -8401,6 +10774,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-09-13",
    "time": "19:00",
@@ -8421,6 +10795,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-09-13",
    "time": "17:00",
@@ -8441,6 +10816,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-09-13",
    "time": "16:30",
@@ -8461,6 +10837,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-09-13",
    "time": "16:30",
@@ -8481,6 +10858,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England Premier League",
+   "date": "2026-09-13",
+   "time": "16:30",
+   "match": "Man United v Man City",
+   "team": "Man City",
+   "opponent": "Man United",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 19,
+   "pos_then": 2,
+   "opp_pos_then": 13,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 2.2,
+   "score": "0-1",
+   "result": "W",
+   "profit": 1.2,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-09-13",
    "time": "15:15",
@@ -8501,6 +10900,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-09-13",
    "time": "13:30",
@@ -8521,6 +10921,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-09-13",
    "time": "13:00",
@@ -8541,6 +10942,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-09-13",
    "time": "12:30",
@@ -8561,6 +10963,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Germany 2. Bundesliga",
+   "date": "2026-09-13",
+   "time": "12:30",
+   "match": "Osnabruck v Hertha",
+   "team": "Hertha",
+   "opponent": "Osnabruck",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 17,
+   "pos_then": 2,
+   "opp_pos_then": 9,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 2.09,
+   "score": "1-3",
+   "result": "W",
+   "profit": 1.09,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-09-13",
    "time": "12:30",
@@ -8581,6 +11005,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-09-12",
    "time": "20:00",
@@ -8601,6 +11026,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-09-12",
    "time": "19:30",
@@ -8621,6 +11047,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Romania Liga 1",
+   "date": "2026-09-12",
+   "time": "19:30",
+   "match": "FC Rapid Bucuresti v FC Voluntari",
+   "team": "FC Rapid Bucuresti",
+   "opponent": "FC Voluntari",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 15,
+   "pos_then": 2,
+   "opp_pos_then": 15,
+   "today_table": true,
+   "match_day_table": true,
+   "odds": 1.39,
+   "score": "2-1",
+   "result": "W",
+   "profit": 0.39,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-09-12",
    "time": "18:30",
@@ -8641,6 +11089,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Austria Bundesliga",
+   "date": "2026-09-12",
+   "time": "18:30",
+   "match": "Wolfsberger AC v SK Rapid",
+   "team": "SK Rapid",
+   "opponent": "Wolfsberger AC",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 12,
+   "pos_then": 3,
+   "opp_pos_then": 7,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.52,
+   "score": "0-3",
+   "result": "W",
+   "profit": 0.52,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-09-12",
    "time": "18:00",
@@ -8661,6 +11131,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-09-12",
    "time": "18:00",
@@ -8681,6 +11152,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-09-12",
    "time": "16:15",
@@ -8701,6 +11173,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-09-12",
    "time": "15:30",
@@ -8721,6 +11194,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-09-12",
    "time": "15:00",
@@ -8741,6 +11215,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-09-12",
    "time": "15:00",
@@ -8761,6 +11236,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-09-12",
    "time": "15:00",
@@ -8781,6 +11257,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-09-12",
    "time": "15:00",
@@ -8801,6 +11278,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-09-12",
    "time": "15:00",
@@ -8821,6 +11299,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-09-12",
    "time": "15:00",
@@ -8841,6 +11320,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-09-12",
    "time": "15:00",
@@ -8861,6 +11341,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England League Two",
+   "date": "2026-09-12",
+   "time": "15:00",
+   "match": "Rotherham v Salford",
+   "team": "Salford",
+   "opponent": "Rotherham",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 24,
+   "pos_then": 15,
+   "opp_pos_then": 17,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 2.07,
+   "score": "3-3",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-09-12",
    "time": "15:00",
@@ -8881,6 +11383,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-09-12",
    "time": "15:00",
@@ -8901,6 +11404,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-09-12",
    "time": "14:30",
@@ -8921,6 +11425,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-09-12",
    "time": "14:30",
@@ -8941,6 +11446,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-09-12",
    "time": "14:00",
@@ -8961,6 +11467,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-09-12",
    "time": "12:30",
@@ -8981,6 +11488,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-09-11",
    "time": "19:45",
@@ -9001,6 +11509,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-09-11",
    "time": "19:30",
@@ -9021,6 +11530,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-09-11",
    "time": "19:30",
@@ -9041,6 +11551,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Championship",
+   "date": "2026-09-11",
+   "time": "19:30",
+   "match": "Morton v Livingston",
+   "team": "Livingston",
+   "opponent": "Morton",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 9,
+   "pos_then": 5,
+   "opp_pos_then": 10,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.48,
+   "score": "1-4",
+   "result": "W",
+   "profit": 0.48,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-09-11",
    "time": "19:00",
@@ -9061,6 +11593,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Romania Liga 1",
+   "date": "2026-09-11",
+   "time": "19:00",
+   "match": "Csikszereda M. Ciuc v Dinamo Bucuresti",
+   "team": "Dinamo Bucuresti",
+   "opponent": "Csikszereda M. Ciuc",
+   "side": "A",
+   "pos_now": 3,
+   "opp_pos_now": 16,
+   "pos_then": 1,
+   "opp_pos_then": 16,
+   "today_table": false,
+   "match_day_table": true,
+   "odds": 1.47,
+   "score": "1-3",
+   "result": "W",
+   "profit": 0.47,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-09-11",
    "time": "19:00",
@@ -9081,6 +11635,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-09-11",
    "time": "16:00",
@@ -9101,6 +11656,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-09-09",
    "time": "19:45",
@@ -9121,6 +11677,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Premiership",
+   "date": "2026-09-09",
+   "time": "19:45",
+   "match": "Rangers v St Mirren",
+   "team": "Rangers",
+   "opponent": "St Mirren",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 11,
+   "pos_then": 4,
+   "opp_pos_then": 3,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.21,
+   "score": "1-0",
+   "result": "W",
+   "profit": 0.21,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-09-09",
    "time": "19:45",
@@ -9141,6 +11719,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-09-09",
    "time": "17:45",
@@ -9161,6 +11740,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-09-07",
    "time": "20:15",
@@ -9181,6 +11761,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-09-07",
    "time": "19:45",
@@ -9201,6 +11782,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-09-07",
    "time": "17:00",
@@ -9221,6 +11803,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-09-06",
    "time": "20:00",
@@ -9241,6 +11824,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Spain Segunda",
+   "date": "2026-09-06",
+   "time": "20:00",
+   "match": "Almeria v Cadiz",
+   "team": "Almeria",
+   "opponent": "Cadiz",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 21,
+   "pos_then": 16,
+   "opp_pos_then": 18,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.49,
+   "score": "3-2",
+   "result": "W",
+   "profit": 0.49,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-09-06",
    "time": "18:30",
@@ -9261,6 +11866,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-09-06",
    "time": "15:30",
@@ -9281,6 +11887,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-09-05",
    "time": "20:00",
@@ -9301,6 +11908,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Premiership",
+   "date": "2026-09-05",
+   "time": "20:00",
+   "match": "St Mirren v Celtic",
+   "team": "Celtic",
+   "opponent": "St Mirren",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 11,
+   "pos_then": 1,
+   "opp_pos_then": 2,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.39,
+   "score": "1-2",
+   "result": "W",
+   "profit": 0.39,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-09-05",
    "time": "18:30",
@@ -9321,6 +11950,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-09-05",
    "time": "18:00",
@@ -9341,6 +11971,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Portugal Primeira Liga",
+   "date": "2026-09-05",
+   "time": "18:00",
+   "match": "Maritimo v Benfica",
+   "team": "Benfica",
+   "opponent": "Maritimo",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 17,
+   "pos_then": 5,
+   "opp_pos_then": 7,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.17,
+   "score": "0-3",
+   "result": "W",
+   "profit": 0.17,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-09-05",
    "time": "17:30",
@@ -9361,6 +12013,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-09-05",
    "time": "17:00",
@@ -9381,6 +12034,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Greece Super League",
+   "date": "2026-09-05",
+   "time": "17:00",
+   "match": "Volos NFC v Olympiakos",
+   "team": "Olympiakos",
+   "opponent": "Volos NFC",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 14,
+   "pos_then": 4,
+   "opp_pos_then": 9,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.26,
+   "score": "1-1",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-09-05",
    "time": "15:00",
@@ -9401,6 +12076,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-09-05",
    "time": "15:00",
@@ -9421,6 +12097,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League Two",
+   "date": "2026-09-05",
+   "time": "15:00",
+   "match": "Forfar v Stranraer",
+   "team": "Stranraer",
+   "opponent": "Forfar",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 9,
+   "pos_then": 5,
+   "opp_pos_then": 3,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 2.3,
+   "score": "0-3",
+   "result": "W",
+   "profit": 1.3,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-09-05",
    "time": "15:00",
@@ -9441,6 +12139,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-09-05",
    "time": "15:00",
@@ -9461,6 +12160,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-09-05",
    "time": "15:00",
@@ -9481,6 +12181,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-09-05",
    "time": "15:00",
@@ -9501,6 +12202,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-09-05",
    "time": "14:30",
@@ -9521,6 +12223,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-09-05",
    "time": "14:30",
@@ -9541,6 +12244,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-09-05",
    "time": "14:30",
@@ -9561,6 +12265,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-09-05",
    "time": "13:00",
@@ -9581,6 +12286,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-09-05",
    "time": "12:00",
@@ -9601,6 +12307,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-09-05",
    "time": "12:00",
@@ -9621,6 +12328,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-09-04",
    "time": "20:00",
@@ -9641,6 +12349,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-09-04",
    "time": "18:00",
@@ -9661,6 +12370,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-09-04",
    "time": "18:00",
@@ -9681,6 +12391,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-09-03",
    "time": "19:45",
@@ -9701,6 +12412,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-09-03",
    "time": "19:30",
@@ -9721,6 +12433,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-09-03",
    "time": "19:30",
@@ -9741,6 +12454,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-09-02",
    "time": "20:00",
@@ -9761,6 +12475,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-09-01",
    "time": "19:45",
@@ -9781,6 +12496,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-09-01",
    "time": "18:30",
@@ -9801,6 +12517,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-08-31",
    "time": "20:30",
@@ -9821,6 +12538,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-08-31",
    "time": "20:15",
@@ -9841,6 +12559,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Portugal Primeira Liga",
+   "date": "2026-08-31",
+   "time": "20:15",
+   "match": "Benfica v Estoril",
+   "team": "Benfica",
+   "opponent": "Estoril",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 18,
+   "pos_then": 8,
+   "opp_pos_then": 17,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.09,
+   "score": "2-1",
+   "result": "W",
+   "profit": 0.09,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-08-31",
    "time": "18:00",
@@ -9861,6 +12601,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-08-31",
    "time": "18:00",
@@ -9881,6 +12622,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Denmark Superliga",
+   "date": "2026-08-31",
+   "time": "18:00",
+   "match": "FC Copenhagen v Sonderjyske",
+   "team": "FC Copenhagen",
+   "opponent": "Sonderjyske",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 12,
+   "pos_then": 5,
+   "opp_pos_then": 12,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.23,
+   "score": "3-1",
+   "result": "W",
+   "profit": 0.23,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-08-31",
    "time": "17:30",
@@ -9901,6 +12664,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Greece Super League",
+   "date": "2026-08-31",
+   "time": "17:30",
+   "match": "Levadeiakos v Panathinaikos",
+   "team": "Panathinaikos",
+   "opponent": "Levadeiakos",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 13,
+   "pos_then": null,
+   "opp_pos_then": 13,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.51,
+   "score": "0-2",
+   "result": "W",
+   "profit": 0.51,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-08-31",
    "time": "15:00",
@@ -9921,6 +12706,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-08-31",
    "time": "15:00",
@@ -9941,6 +12727,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-08-30",
    "time": "19:30",
@@ -9961,6 +12748,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-08-30",
    "time": "19:15",
@@ -9981,6 +12769,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-08-30",
    "time": "19:00",
@@ -10001,6 +12790,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-08-30",
    "time": "18:15",
@@ -10021,6 +12811,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-08-30",
    "time": "18:00",
@@ -10041,6 +12832,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie B",
    "date": "2026-08-30",
    "time": "18:00",
@@ -10061,6 +12853,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-08-30",
    "time": "16:00",
@@ -10081,6 +12874,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Spain La Liga",
+   "date": "2026-08-30",
+   "time": "16:00",
+   "match": "Real Madrid v Malaga",
+   "team": "Real Madrid",
+   "opponent": "Malaga",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 20,
+   "pos_then": 4,
+   "opp_pos_then": 18,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.09,
+   "score": "4-0",
+   "result": "W",
+   "profit": 0.09,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-08-30",
    "time": "15:45",
@@ -10101,6 +12916,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-08-30",
    "time": "13:30",
@@ -10121,6 +12937,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-08-30",
    "time": "13:00",
@@ -10141,6 +12958,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-08-30",
    "time": "12:30",
@@ -10161,6 +12979,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-08-30",
    "time": "11:15",
@@ -10181,6 +13000,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-08-29",
    "time": "19:45",
@@ -10201,6 +13021,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-08-29",
    "time": "17:15",
@@ -10221,6 +13042,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-08-29",
    "time": "16:00",
@@ -10241,6 +13063,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-08-29",
    "time": "15:30",
@@ -10261,6 +13084,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-08-29",
    "time": "15:00",
@@ -10281,6 +13105,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Championship",
+   "date": "2026-08-29",
+   "time": "15:00",
+   "match": "Partick v Queens Park",
+   "team": "Partick",
+   "opponent": "Queens Park",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 10,
+   "pos_then": 2,
+   "opp_pos_then": 10,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.28,
+   "score": "0-0",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Germany Bundesliga",
    "date": "2026-08-29",
    "time": "14:30",
@@ -10301,6 +13147,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England League Two",
    "date": "2026-08-29",
    "time": "13:00",
@@ -10321,6 +13168,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-08-29",
    "time": "12:00",
@@ -10341,6 +13189,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-08-28",
    "time": "20:15",
@@ -10361,6 +13210,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Premier League",
    "date": "2026-08-28",
    "time": "20:00",
@@ -10381,6 +13231,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England Premier League",
+   "date": "2026-08-28",
+   "time": "20:00",
+   "match": "Crystal Palace v Man City",
+   "team": "Man City",
+   "opponent": "Crystal Palace",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 20,
+   "pos_then": 8,
+   "opp_pos_then": 17,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.62,
+   "score": "1-4",
+   "result": "W",
+   "profit": 0.62,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-08-28",
    "time": "19:45",
@@ -10401,6 +13273,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-08-28",
    "time": "19:30",
@@ -10421,6 +13294,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-08-27",
    "time": "19:45",
@@ -10441,6 +13315,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-08-24",
    "time": "19:45",
@@ -10461,6 +13336,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-08-23",
    "time": "20:30",
@@ -10481,6 +13357,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Spain La Liga",
+   "date": "2026-08-23",
+   "time": "20:30",
+   "match": "Elche v Barcelona",
+   "team": "Barcelona",
+   "opponent": "Elche",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 19,
+   "pos_then": null,
+   "opp_pos_then": 10,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.32,
+   "score": "0-5",
+   "result": "W",
+   "profit": 0.32,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-08-23",
    "time": "19:30",
@@ -10501,6 +13399,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-08-23",
    "time": "19:00",
@@ -10521,6 +13420,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-08-23",
    "time": "17:30",
@@ -10541,6 +13441,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-08-23",
    "time": "16:30",
@@ -10561,6 +13462,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Romania Liga 1",
+   "date": "2026-08-23",
+   "time": "16:30",
+   "match": "Univ. Craiova v FC Voluntari",
+   "team": "Univ. Craiova",
+   "opponent": "FC Voluntari",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 15,
+   "pos_then": 9,
+   "opp_pos_then": 12,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.4,
+   "score": "3-1",
+   "result": "W",
+   "profit": 0.4,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-08-23",
    "time": "16:15",
@@ -10581,6 +13504,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-08-23",
    "time": "13:45",
@@ -10601,6 +13525,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Switzerland Super League",
    "date": "2026-08-23",
    "time": "13:00",
@@ -10621,6 +13546,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Switzerland Super League",
+   "date": "2026-08-23",
+   "time": "13:00",
+   "match": "Young Boys v Vaduz",
+   "team": "Young Boys",
+   "opponent": "Vaduz",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 11,
+   "pos_then": 3,
+   "opp_pos_then": 12,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.27,
+   "score": "4-2",
+   "result": "W",
+   "profit": 0.27,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-08-23",
    "time": "12:00",
@@ -10641,6 +13588,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-08-22",
    "time": "19:45",
@@ -10661,6 +13609,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-08-22",
    "time": "19:30",
@@ -10681,6 +13630,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-08-22",
    "time": "19:30",
@@ -10701,6 +13651,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-08-22",
    "time": "19:00",
@@ -10721,6 +13672,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "France Ligue 2",
+   "date": "2026-08-22",
+   "time": "19:00",
+   "match": "St Etienne v Grenoble",
+   "team": "St Etienne",
+   "opponent": "Grenoble",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 18,
+   "pos_then": 2,
+   "opp_pos_then": 17,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.32,
+   "score": "4-0",
+   "result": "W",
+   "profit": 0.32,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Greece Super League",
    "date": "2026-08-22",
    "time": "18:00",
@@ -10741,6 +13714,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Italy Serie A",
    "date": "2026-08-22",
    "time": "17:30",
@@ -10761,6 +13735,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-08-22",
    "time": "17:15",
@@ -10781,6 +13756,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-08-22",
    "time": "15:00",
@@ -10801,6 +13777,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League Two",
+   "date": "2026-08-22",
+   "time": "15:00",
+   "match": "Clyde v Forfar",
+   "team": "Clyde",
+   "opponent": "Forfar",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 9,
+   "pos_then": 3,
+   "opp_pos_then": 2,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.61,
+   "score": "3-0",
+   "result": "W",
+   "profit": 0.61,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-08-22",
    "time": "15:00",
@@ -10821,6 +13819,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-08-22",
    "time": "15:00",
@@ -10841,6 +13840,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England Championship",
+   "date": "2026-08-22",
+   "time": "15:00",
+   "match": "Preston v Wolves",
+   "team": "Wolves",
+   "opponent": "Preston",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 24,
+   "pos_then": 9,
+   "opp_pos_then": 17,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 2.02,
+   "score": "1-3",
+   "result": "W",
+   "profit": 1.02,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-08-22",
    "time": "13:00",
@@ -10861,6 +13882,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-08-22",
    "time": "12:30",
@@ -10881,6 +13903,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 1",
    "date": "2026-08-21",
    "time": "19:45",
@@ -10901,6 +13924,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Spain La Liga",
    "date": "2026-08-19",
    "time": "20:00",
@@ -10921,6 +13945,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-08-17",
    "time": "20:15",
@@ -10941,6 +13966,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Turkey Super Lig",
    "date": "2026-08-16",
    "time": "19:30",
@@ -10961,6 +13987,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-08-16",
    "time": "18:00",
@@ -10981,6 +14008,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Austria Bundesliga",
+   "date": "2026-08-16",
+   "time": "18:00",
+   "match": "SK Rapid v Grazer AK",
+   "team": "SK Rapid",
+   "opponent": "Grazer AK",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 11,
+   "pos_then": 3,
+   "opp_pos_then": 8,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.48,
+   "score": "8-0",
+   "result": "W",
+   "profit": 0.48,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-08-16",
    "time": "16:30",
@@ -11001,6 +14050,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-08-16",
    "time": "15:00",
@@ -11021,6 +14071,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Denmark Superliga",
+   "date": "2026-08-16",
+   "time": "15:00",
+   "match": "Lyngby v Midtjylland",
+   "team": "Midtjylland",
+   "opponent": "Lyngby",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 11,
+   "pos_then": 4,
+   "opp_pos_then": 11,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.82,
+   "score": "1-1",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-08-16",
    "time": "15:00",
@@ -11041,6 +14113,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England Championship",
    "date": "2026-08-16",
    "time": "13:30",
@@ -11061,6 +14134,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-08-15",
    "time": "20:30",
@@ -11081,6 +14155,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-08-15",
    "time": "19:45",
@@ -11101,6 +14176,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-08-15",
    "time": "19:30",
@@ -11121,6 +14197,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-08-15",
    "time": "17:45",
@@ -11141,6 +14218,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-08-15",
    "time": "16:30",
@@ -11161,6 +14239,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-08-15",
    "time": "15:00",
@@ -11181,6 +14260,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League Two",
+   "date": "2026-08-15",
+   "time": "15:00",
+   "match": "Annan Athletic v Clyde",
+   "team": "Clyde",
+   "opponent": "Annan Athletic",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 10,
+   "pos_then": 4,
+   "opp_pos_then": 7,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 2.24,
+   "score": "1-2",
+   "result": "W",
+   "profit": 1.24,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-08-15",
    "time": "15:00",
@@ -11201,6 +14302,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "England National League",
+   "date": "2026-08-15",
+   "time": "15:00",
+   "match": "Southend v Scunthorpe",
+   "team": "Southend",
+   "opponent": "Scunthorpe",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 23,
+   "pos_then": 4,
+   "opp_pos_then": 14,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.89,
+   "score": "1-0",
+   "result": "W",
+   "profit": 0.89,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "England League One",
    "date": "2026-08-15",
    "time": "15:00",
@@ -11221,6 +14344,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-08-15",
    "time": "13:45",
@@ -11241,6 +14365,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-08-15",
    "time": "12:00",
@@ -11261,6 +14386,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Germany 2. Bundesliga",
    "date": "2026-08-15",
    "time": "12:00",
@@ -11281,6 +14407,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Germany 2. Bundesliga",
+   "date": "2026-08-15",
+   "time": "12:00",
+   "match": "Osnabruck v Magdeburg",
+   "team": "Magdeburg",
+   "opponent": "Osnabruck",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 17,
+   "pos_then": 18,
+   "opp_pos_then": 14,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 2.57,
+   "score": "0-3",
+   "result": "W",
+   "profit": 1.57,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-08-14",
    "time": "20:15",
@@ -11301,6 +14449,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-08-14",
    "time": "19:45",
@@ -11321,6 +14470,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-08-14",
    "time": "19:45",
@@ -11341,6 +14491,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "France Ligue 2",
+   "date": "2026-08-14",
+   "time": "19:45",
+   "match": "St Etienne v Clermont",
+   "team": "St Etienne",
+   "opponent": "Clermont",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 17,
+   "pos_then": 1,
+   "opp_pos_then": 9,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.4,
+   "score": "3-1",
+   "result": "W",
+   "profit": 0.4,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Spain Segunda",
    "date": "2026-08-14",
    "time": "19:30",
@@ -11361,6 +14533,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-08-14",
    "time": "19:30",
@@ -11381,6 +14554,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-08-10",
    "time": "16:30",
@@ -11401,6 +14575,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-08-09",
    "time": "19:30",
@@ -11421,6 +14596,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-08-09",
    "time": "17:30",
@@ -11441,6 +14617,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-08-09",
    "time": "16:00",
@@ -11461,6 +14638,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-08-09",
    "time": "16:00",
@@ -11481,6 +14659,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Austria Bundesliga",
+   "date": "2026-08-09",
+   "time": "16:00",
+   "match": "Wolfsberger AC v Salzburg",
+   "team": "Salzburg",
+   "opponent": "Wolfsberger AC",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 12,
+   "pos_then": 4,
+   "opp_pos_then": 3,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 2.01,
+   "score": "1-1",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Switzerland Super League",
    "date": "2026-08-09",
    "time": "15:30",
@@ -11501,6 +14701,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-08-09",
    "time": "15:00",
@@ -11521,6 +14722,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Premiership",
    "date": "2026-08-09",
    "time": "13:30",
@@ -11541,6 +14743,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Premiership",
+   "date": "2026-08-09",
+   "time": "13:30",
+   "match": "Kilmarnock v Celtic",
+   "team": "Celtic",
+   "opponent": "Kilmarnock",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 12,
+   "pos_then": 3,
+   "opp_pos_then": 10,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.35,
+   "score": "1-5",
+   "result": "W",
+   "profit": 0.35,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-08-09",
    "time": "12:30",
@@ -11561,6 +14785,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Netherlands Eredivisie",
    "date": "2026-08-08",
    "time": "20:00",
@@ -11581,6 +14806,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-08-08",
    "time": "19:45",
@@ -11601,6 +14827,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "France Ligue 2",
    "date": "2026-08-08",
    "time": "19:45",
@@ -11621,6 +14848,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-08-08",
    "time": "19:30",
@@ -11641,6 +14869,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Portugal Primeira Liga",
    "date": "2026-08-08",
    "time": "18:00",
@@ -11661,6 +14890,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Switzerland Super League",
    "date": "2026-08-08",
    "time": "17:00",
@@ -11681,6 +14911,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Switzerland Super League",
+   "date": "2026-08-08",
+   "time": "17:00",
+   "match": "Lausanne v Young Boys",
+   "team": "Young Boys",
+   "opponent": "Lausanne",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 12,
+   "pos_then": 1,
+   "opp_pos_then": 4,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.65,
+   "score": "2-2",
+   "result": "D",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-08-08",
    "time": "15:00",
@@ -11701,6 +14953,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-08-08",
    "time": "15:00",
@@ -11721,6 +14974,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League Two",
    "date": "2026-08-08",
    "time": "15:00",
@@ -11741,6 +14995,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League Two",
+   "date": "2026-08-08",
+   "time": "15:00",
+   "match": "Stranraer v Annan Athletic",
+   "team": "Stranraer",
+   "opponent": "Annan Athletic",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 10,
+   "pos_then": 8,
+   "opp_pos_then": 7,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.83,
+   "score": "0-1",
+   "result": "L",
+   "profit": -1.0,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-08-08",
    "time": "15:00",
@@ -11761,6 +15037,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland League One",
+   "date": "2026-08-08",
+   "time": "15:00",
+   "match": "Hamilton v Alloa",
+   "team": "Hamilton",
+   "opponent": "Alloa",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 10,
+   "pos_then": 1,
+   "opp_pos_then": 4,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.59,
+   "score": "1-0",
+   "result": "W",
+   "profit": 0.59,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-08-08",
    "time": "15:00",
@@ -11781,6 +15079,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-08-08",
    "time": "15:00",
@@ -11801,6 +15100,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "England National League",
    "date": "2026-08-08",
    "time": "15:00",
@@ -11821,6 +15121,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-08-08",
    "time": "13:45",
@@ -11841,6 +15142,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Belgium Pro League",
    "date": "2026-08-07",
    "time": "19:45",
@@ -11861,6 +15163,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Belgium Pro League",
+   "date": "2026-08-07",
+   "time": "19:45",
+   "match": "Club Brugge v Kortrijk",
+   "team": "Club Brugge",
+   "opponent": "Kortrijk",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 18,
+   "pos_then": null,
+   "opp_pos_then": null,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.19,
+   "score": "3-0",
+   "result": "W",
+   "profit": 0.19,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-08-07",
    "time": "18:00",
@@ -11881,6 +15205,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-08-03",
    "time": "16:30",
@@ -11901,6 +15226,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-08-02",
    "time": "17:00",
@@ -11921,6 +15247,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Switzerland Super League",
    "date": "2026-08-02",
    "time": "15:30",
@@ -11941,6 +15268,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-08-01",
    "time": "16:30",
@@ -11961,6 +15289,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Poland Ekstraklasa",
+   "date": "2026-08-01",
+   "time": "16:30",
+   "match": "Wieczysta Krakow v Lech Poznan",
+   "team": "Lech Poznan",
+   "opponent": "Wieczysta Krakow",
+   "side": "A",
+   "pos_now": 2,
+   "opp_pos_now": 18,
+   "pos_then": 9,
+   "opp_pos_then": 12,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.99,
+   "score": "1-2",
+   "result": "W",
+   "profit": 0.99,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-08-01",
    "time": "15:00",
@@ -11981,6 +15331,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland League One",
    "date": "2026-08-01",
    "time": "15:00",
@@ -12001,6 +15352,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-08-01",
    "time": "15:00",
@@ -12021,6 +15373,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Scotland Championship",
    "date": "2026-08-01",
    "time": "15:00",
@@ -12041,6 +15394,49 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Scotland Championship",
+   "date": "2026-08-01",
+   "time": "15:00",
+   "match": "Livingston v Queens Park",
+   "team": "Livingston",
+   "opponent": "Queens Park",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 10,
+   "pos_then": null,
+   "opp_pos_then": null,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.44,
+   "score": "2-0",
+   "result": "W",
+   "profit": 0.44,
+   "status": "played"
+  },
+  {
+   "group": "top2",
+   "league": "Scotland Championship",
+   "date": "2026-08-01",
+   "time": "15:00",
+   "match": "Morton v Partick",
+   "team": "Partick",
+   "opponent": "Morton",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 9,
+   "pos_then": null,
+   "opp_pos_then": null,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.57,
+   "score": "0-1",
+   "result": "W",
+   "profit": 0.57,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-07-31",
    "time": "19:30",
@@ -12061,6 +15457,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Austria Bundesliga",
    "date": "2026-07-31",
    "time": "18:30",
@@ -12081,6 +15478,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-07-27",
    "time": "19:30",
@@ -12101,6 +15499,7 @@
    "status": "played"
   },
   {
+   "group": "top5",
    "league": "Switzerland Super League",
    "date": "2026-07-26",
    "time": "15:30",
@@ -12121,6 +15520,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Switzerland Super League",
+   "date": "2026-07-26",
+   "time": "15:30",
+   "match": "Lugano v Vaduz",
+   "team": "Lugano",
+   "opponent": "Vaduz",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 11,
+   "pos_then": null,
+   "opp_pos_then": null,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.55,
+   "score": "2-1",
+   "result": "W",
+   "profit": 0.55,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-07-26",
    "time": "15:00",
@@ -12141,6 +15562,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Denmark Superliga",
+   "date": "2026-07-26",
+   "time": "15:00",
+   "match": "FC Copenhagen v Lyngby",
+   "team": "FC Copenhagen",
+   "opponent": "Lyngby",
+   "side": "H",
+   "pos_now": 2,
+   "opp_pos_now": 11,
+   "pos_then": null,
+   "opp_pos_then": null,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.38,
+   "score": "3-2",
+   "result": "W",
+   "profit": 0.38,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Denmark Superliga",
    "date": "2026-07-26",
    "time": "13:00",
@@ -12161,6 +15604,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Denmark Superliga",
+   "date": "2026-07-26",
+   "time": "13:00",
+   "match": "Sonderjyske v Midtjylland",
+   "team": "Midtjylland",
+   "opponent": "Sonderjyske",
+   "side": "A",
+   "pos_now": 1,
+   "opp_pos_now": 12,
+   "pos_then": null,
+   "opp_pos_then": null,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.5,
+   "score": "2-3",
+   "result": "W",
+   "profit": 0.5,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Poland Ekstraklasa",
    "date": "2026-07-25",
    "time": "16:30",
@@ -12181,6 +15646,28 @@
    "status": "played"
   },
   {
+   "group": "top2",
+   "league": "Poland Ekstraklasa",
+   "date": "2026-07-25",
+   "time": "16:30",
+   "match": "Gornik Zabrze v Slask Wroclaw",
+   "team": "Gornik Zabrze",
+   "opponent": "Slask Wroclaw",
+   "side": "H",
+   "pos_now": 1,
+   "opp_pos_now": 17,
+   "pos_then": null,
+   "opp_pos_then": null,
+   "today_table": true,
+   "match_day_table": false,
+   "odds": 1.73,
+   "score": "2-1",
+   "result": "W",
+   "profit": 0.73,
+   "status": "played"
+  },
+  {
+   "group": "top5",
    "league": "Romania Liga 1",
    "date": "2026-07-20",
    "time": "16:30",
@@ -12208,7 +15695,7 @@
   },
   {
    "label": "topbottom_page.py",
-   "value": "\"\"\"Top 5 v bottom 5, this season, in every league football-data.co.uk covers (its own page).\n\nFor every game this season between a top-5 and a bottom-5 team, from the top team's (\"our team's\") side:\nday, kick-off time (UK), home or away, the odds for our team to win (average closing odds, else the\naverage pre-match odds), the score and the profit of a 1-unit bet: win = odds - 1, draw or loss = -1.\nLeagues with SMALL teams or fewer use the top 3 and bottom 3 instead, so mid-table teams don't count.\nTwo ways of choosing the top and bottom 5, both kept on every game:\n  - today's table (what the table says now; flatters the top teams, who are top partly by beating these teams);\n  - the table on the morning of the game, once both teams have played MIN_PLAYED games (bettable at the time).\nUpcoming qualifying games come from fixtures.csv (by today's table).\nWrites output/dashboard/tb_games.json and tb_leagues.json.\n\"\"\"\nimport json, os\nimport numpy as np, pandas as pd\n\nHERE = os.path.dirname(os.path.abspath(__file__))\nRAW = os.path.join(HERE, \"data\", \"raw\", \"tb\")\nOUTD = os.path.join(HERE, \"output\", \"dashboard\")\nN, N_SMALL, SMALL, MIN_PLAYED = 5, 3, 12, 8\nMAIN = {\"E0\": \"England Premier League\", \"E1\": \"England Championship\", \"E2\": \"England League One\", \"E3\": \"England League Two\",\n        \"EC\": \"England National League\", \"SC0\": \"Scotland Premiership\", \"SC1\": \"Scotland Championship\",\n        \"SC2\": \"Scotland League One\", \"SC3\": \"Scotland League Two\", \"D1\": \"Germany Bundesliga\", \"D2\": \"Germany 2. Bundesliga\",\n        \"I1\": \"Italy Serie A\", \"I2\": \"Italy Serie B\", \"SP1\": \"Spain La Liga\", \"SP2\": \"Spain Segunda\", \"F1\": \"France Ligue 1\",\n        \"F2\": \"France Ligue 2\", \"N1\": \"Netherlands Eredivisie\", \"B1\": \"Belgium Pro League\", \"P1\": \"Portugal Primeira Liga\",\n        \"T1\": \"Turkey Super Lig\", \"G1\": \"Greece Super League\"}\nEXTRA = {\"AUT\": \"Austria Bundesliga\", \"SWZ\": \"Switzerland Super League\", \"DNK\": \"Denmark Superliga\",\n         \"POL\": \"Poland Ekstraklasa\", \"ROU\": \"Romania Liga 1\"}\nSEASON_EXTRA = \"2026/2027\"\n\n\ndef num(s):\n    return pd.to_numeric(s, errors=\"coerce\")\n\n\ndef first(d, *cols):\n    out = pd.Series(np.nan, index=d.index)\n    for c in cols:\n        if c in d:\n            out = out.fillna(num(d[c]))\n    return out\n\n\ndef load(code):\n    if code in MAIN:\n        p = os.path.join(RAW, code + \".csv\")\n        if not os.path.exists(p):\n            return None\n        d = pd.read_csv(p, encoding=\"latin-1\", on_bad_lines=\"skip\")\n        d.columns = [c.lstrip(\"\ufeff\u00ef\u00bb\u00bf\") for c in d.columns]\n        d = d.rename(columns={\"HomeTeam\": \"Home\", \"AwayTeam\": \"Away\", \"FTHG\": \"HG\", \"FTAG\": \"AG\"})\n    else:\n        p = os.path.join(RAW, code + \".csv\")\n        if not os.path.exists(p):\n            return None\n        d = pd.read_csv(p, encoding=\"utf-8-sig\", on_bad_lines=\"skip\")\n        d = d[d[\"Season\"].astype(str) == SEASON_EXTRA]\n    d = d.dropna(subset=[\"Home\", \"Away\", \"Date\"])\n    if d.empty:\n        return None\n    return pd.DataFrame({\"date\": pd.to_datetime(d[\"Date\"], dayfirst=True, errors=\"coerce\"),\n                         \"time\": d[\"Time\"].astype(str) if \"Time\" in d else \"\",\n                         \"home\": d[\"Home\"].str.strip(), \"away\": d[\"Away\"].str.strip(),\n                         \"hg\": num(d[\"HG\"]), \"ag\": num(d[\"AG\"]),\n                         \"oh\": first(d, \"AvgCH\", \"AvgH\", \"PSCH\", \"B365CH\", \"B365H\"),\n                         \"oa\": first(d, \"AvgCA\", \"AvgA\", \"PSCA\", \"B365CA\", \"B365A\")}).dropna(subset=[\"date\"]).sort_values([\"date\", \"time\"])\n\n\ndef table(games):\n    pts, gd, pl = {}, {}, {}\n    for r in games.itertuples():\n        for t, f, a in ((r.home, r.hg, r.ag), (r.away, r.ag, r.hg)):\n            pts[t] = pts.get(t, 0) + (3 if f > a else 1 if f == a else 0)\n            gd[t] = gd.get(t, 0) + f - a\n            pl[t] = pl.get(t, 0) + 1\n    return sorted(pts, key=lambda t: (-pts[t], -gd[t])), pl\n\n\ndef pos(order, t):\n    return order.index(t) + 1 if t in order else None\n\n\nfx = pd.read_csv(os.path.join(HERE, \"data\", \"raw\", \"fixtures.csv\"), encoding=\"latin-1\", on_bad_lines=\"skip\")\nfx.columns = [c.lstrip(\"\ufeff\u00ef\u00bb\u00bf\") for c in fx.columns]\ngames, leagues = [], []\nfor code, name in {**MAIN, **EXTRA}.items():\n    d = load(code)\n    if d is None:\n        continue\n    played = d[d.hg.notna() & d.ag.notna()].reset_index(drop=True)\n    if len(played) < 20:\n        continue\n    order, pl = table(played)\n    nteams = len(order)\n    n = N_SMALL if nteams <= SMALL else N\n    top, bot = order[:n], order[-n:]\n    for r in played.itertuples():\n        before = played[played.date < r.date]\n        o2, p2 = table(before) if len(before) else ([], {})\n        for us, them, home in ((r.home, r.away, True), (r.away, r.home, False)):\n            now = us in top and them in bot\n            ok_played = p2.get(us, 0) >= MIN_PLAYED and p2.get(them, 0) >= MIN_PLAYED\n            then = ok_played and us in o2[:n] and them in o2[-n:]\n            if not (now or then):\n                continue\n            gf, ga = (r.hg, r.ag) if home else (r.ag, r.hg)\n            odds = r.oh if home else r.oa\n            res = \"W\" if gf > ga else \"D\" if gf == ga else \"L\"\n            ok = pd.notna(odds) and odds > 1\n            games.append({\"league\": name, \"date\": f\"{r.date:%Y-%m-%d}\", \"time\": r.time if r.time not in (\"nan\", \"\") else None,\n                          \"match\": f\"{r.home} v {r.away}\", \"team\": us, \"opponent\": them, \"side\": \"H\" if home else \"A\",\n                          \"pos_now\": pos(order, us), \"opp_pos_now\": pos(order, them),\n                          \"pos_then\": pos(o2, us) if o2 else None, \"opp_pos_then\": pos(o2, them) if o2 else None,\n                          \"today_table\": bool(now), \"match_day_table\": bool(then),\n                          \"odds\": round(float(odds), 2) if ok else None, \"score\": f\"{int(r.hg)}-{int(r.ag)}\", \"result\": res,\n                          \"profit\": (round(float(odds) - 1, 2) if res == \"W\" else -1.0) if ok else None, \"status\": \"played\"})\n    # upcoming, by today's table\n    if code in MAIN:\n        f = fx[fx.Div == code]\n        for r in f.itertuples():\n            h, a = str(r.HomeTeam).strip(), str(r.AwayTeam).strip()\n            for us, them, home in ((h, a, True), (a, h, False)):\n                if us in top and them in bot:\n                    odds = getattr(r, \"AvgH\" if home else \"AvgA\", np.nan)\n                    odds = odds if pd.notna(odds) else getattr(r, \"B365H\" if home else \"B365A\", np.nan)\n                    games.append({\"league\": name, \"date\": f\"{pd.to_datetime(r.Date, dayfirst=True):%Y-%m-%d}\", \"time\": str(r.Time),\n                                  \"match\": f\"{h} v {a}\", \"team\": us, \"opponent\": them, \"side\": \"H\" if home else \"A\",\n                                  \"pos_now\": pos(order, us), \"opp_pos_now\": pos(order, them), \"pos_then\": None, \"opp_pos_then\": None,\n                                  \"today_table\": True, \"match_day_table\": False,\n                                  \"odds\": round(float(odds), 2) if pd.notna(odds) else None, \"score\": None, \"result\": None,\n                                  \"profit\": None, \"status\": \"upcoming\"})\n    leagues.append({\"league\": name, \"teams\": nteams, \"n\": n, \"played\": len(played), \"top5\": \", \".join(top), \"bottom5\": \", \".join(bot)})\n\ng = pd.DataFrame(games)\nfor L in leagues:\n    for key, col in ((\"now\", \"today_table\"), (\"then\", \"match_day_table\")):\n        x = g[(g.league == L[\"league\"]) & g[col] & (g.status == \"played\") & g.profit.notna()]\n        L[f\"{key}_bets\"] = len(x)\n        L[f\"{key}_wdl\"] = f\"{(x.result == 'W').sum()}-{(x.result == 'D').sum()}-{(x.result == 'L').sum()}\"\n        L[f\"{key}_profit\"] = round(float(x.profit.sum()), 2)\n        for s, nm in ((\"H\", \"home\"), (\"A\", \"away\")):\n            y = x[x.side == s]\n            L[f\"{key}_{nm}_bets\"] = len(y)\n            L[f\"{key}_{nm}_profit\"] = round(float(y.profit.sum()), 2)\nleagues.sort(key=lambda r: -r[\"now_profit\"])\ngames.sort(key=lambda r: (r[\"date\"], r[\"time\"] or \"\", r[\"league\"]), reverse=True)\nmeta = [{\"label\": \"Input\", \"value\": \"football-data.co.uk results, kick-off times (UK) and odds, 2026/27, all leagues it covers; upcoming games from its fixtures.csv\"},\n        {\"label\": \"topbottom_page.py\", \"value\": open(os.path.join(HERE, \"topbottom_page.py\")).read(), \"type\": \"code\", \"lang\": \"python\"}]\nos.makedirs(OUTD, exist_ok=True)\nfor nm, rows in ((\"tb_games\", games), (\"tb_leagues\", leagues)):\n    json.dump({\"rows\": rows, \"meta\": meta}, open(os.path.join(OUTD, nm + \".json\"), \"w\"), indent=1, default=float)\nlg = pd.DataFrame(leagues)\nprint(lg[[\"league\", \"teams\", \"played\", \"now_bets\", \"now_wdl\", \"now_profit\", \"now_home_profit\", \"now_away_profit\", \"then_bets\", \"then_wdl\", \"then_profit\"]].to_string(index=False))\nprint(\"TOTAL today's table:\", lg.now_bets.sum(), round(lg.now_profit.sum(), 2), \"| match-day table:\", lg.then_bets.sum(), round(lg.then_profit.sum(), 2))\nprint(\"upcoming:\", (g.status == \"upcoming\").sum())\n",
+   "value": "\"\"\"Top 5 v bottom 5, this season, in every league football-data.co.uk covers (its own page).\n\nFor every game this season between a top-5 and a bottom-5 team, from the top team's (\"our team's\") side:\nday, kick-off time (UK), home or away, the odds for our team to win (average closing odds, else the\naverage pre-match odds), the score and the profit of a 1-unit bet: win = odds - 1, draw or loss = -1.\nTwo groups, each its own tab on the page: \"top5\" = top 5 v bottom 5 (top 3 v bottom 3 in leagues of 12 teams or fewer,\nso mid-table teams don't count), and \"top2\" = top 2 v bottom 2 in every league.\nTwo ways of choosing the top and bottom 5, both kept on every game:\n  - today's table (what the table says now; flatters the top teams, who are top partly by beating these teams);\n  - the table on the morning of the game, once both teams have played MIN_PLAYED games (bettable at the time).\nUpcoming qualifying games come from fixtures.csv (by today's table).\nWrites output/dashboard/tb_games.json and tb_leagues.json.\n\"\"\"\nimport json, os\nimport numpy as np, pandas as pd\n\nHERE = os.path.dirname(os.path.abspath(__file__))\nRAW = os.path.join(HERE, \"data\", \"raw\", \"tb\")\nOUTD = os.path.join(HERE, \"output\", \"dashboard\")\nMIN_PLAYED = 8\nGROUPS = {\"top5\": lambda teams: 3 if teams <= 12 else 5, \"top2\": lambda teams: 2}\nMAIN = {\"E0\": \"England Premier League\", \"E1\": \"England Championship\", \"E2\": \"England League One\", \"E3\": \"England League Two\",\n        \"EC\": \"England National League\", \"SC0\": \"Scotland Premiership\", \"SC1\": \"Scotland Championship\",\n        \"SC2\": \"Scotland League One\", \"SC3\": \"Scotland League Two\", \"D1\": \"Germany Bundesliga\", \"D2\": \"Germany 2. Bundesliga\",\n        \"I1\": \"Italy Serie A\", \"I2\": \"Italy Serie B\", \"SP1\": \"Spain La Liga\", \"SP2\": \"Spain Segunda\", \"F1\": \"France Ligue 1\",\n        \"F2\": \"France Ligue 2\", \"N1\": \"Netherlands Eredivisie\", \"B1\": \"Belgium Pro League\", \"P1\": \"Portugal Primeira Liga\",\n        \"T1\": \"Turkey Super Lig\", \"G1\": \"Greece Super League\"}\nEXTRA = {\"AUT\": \"Austria Bundesliga\", \"SWZ\": \"Switzerland Super League\", \"DNK\": \"Denmark Superliga\",\n         \"POL\": \"Poland Ekstraklasa\", \"ROU\": \"Romania Liga 1\"}\nSEASON_EXTRA = \"2026/2027\"\n\n\ndef num(s):\n    return pd.to_numeric(s, errors=\"coerce\")\n\n\ndef first(d, *cols):\n    out = pd.Series(np.nan, index=d.index)\n    for c in cols:\n        if c in d:\n            out = out.fillna(num(d[c]))\n    return out\n\n\ndef load(code):\n    if code in MAIN:\n        p = os.path.join(RAW, code + \".csv\")\n        if not os.path.exists(p):\n            return None\n        d = pd.read_csv(p, encoding=\"latin-1\", on_bad_lines=\"skip\")\n        d.columns = [c.lstrip(\"\ufeff\u00ef\u00bb\u00bf\") for c in d.columns]\n        d = d.rename(columns={\"HomeTeam\": \"Home\", \"AwayTeam\": \"Away\", \"FTHG\": \"HG\", \"FTAG\": \"AG\"})\n    else:\n        p = os.path.join(RAW, code + \".csv\")\n        if not os.path.exists(p):\n            return None\n        d = pd.read_csv(p, encoding=\"utf-8-sig\", on_bad_lines=\"skip\")\n        d = d[d[\"Season\"].astype(str) == SEASON_EXTRA]\n    d = d.dropna(subset=[\"Home\", \"Away\", \"Date\"])\n    if d.empty:\n        return None\n    return pd.DataFrame({\"date\": pd.to_datetime(d[\"Date\"], dayfirst=True, errors=\"coerce\"),\n                         \"time\": d[\"Time\"].astype(str) if \"Time\" in d else \"\",\n                         \"home\": d[\"Home\"].str.strip(), \"away\": d[\"Away\"].str.strip(),\n                         \"hg\": num(d[\"HG\"]), \"ag\": num(d[\"AG\"]),\n                         \"oh\": first(d, \"AvgCH\", \"AvgH\", \"PSCH\", \"B365CH\", \"B365H\"),\n                         \"oa\": first(d, \"AvgCA\", \"AvgA\", \"PSCA\", \"B365CA\", \"B365A\")}).dropna(subset=[\"date\"]).sort_values([\"date\", \"time\"])\n\n\ndef table(games):\n    pts, gd, pl = {}, {}, {}\n    for r in games.itertuples():\n        for t, f, a in ((r.home, r.hg, r.ag), (r.away, r.ag, r.hg)):\n            pts[t] = pts.get(t, 0) + (3 if f > a else 1 if f == a else 0)\n            gd[t] = gd.get(t, 0) + f - a\n            pl[t] = pl.get(t, 0) + 1\n    return sorted(pts, key=lambda t: (-pts[t], -gd[t])), pl\n\n\ndef pos(order, t):\n    return order.index(t) + 1 if t in order else None\n\n\nfx = pd.read_csv(os.path.join(HERE, \"data\", \"raw\", \"fixtures.csv\"), encoding=\"latin-1\", on_bad_lines=\"skip\")\nfx.columns = [c.lstrip(\"\ufeff\u00ef\u00bb\u00bf\") for c in fx.columns]\ngames, leagues = [], []\nfor code, name in {**MAIN, **EXTRA}.items():\n    d = load(code)\n    if d is None:\n        continue\n    played = d[d.hg.notna() & d.ag.notna()].reset_index(drop=True)\n    if len(played) < 20:\n        continue\n    order, pl = table(played)\n    nteams = len(order)\n    tables_then = {}\n    for r in played.itertuples():\n        if r.date not in tables_then:\n            before = played[played.date < r.date]\n            tables_then[r.date] = table(before) if len(before) else ([], {})\n    for group, size in GROUPS.items():\n      n = size(nteams)\n      top, bot = order[:n], order[-n:]\n      for r in played.itertuples():\n        o2, p2 = tables_then[r.date]\n        for us, them, home in ((r.home, r.away, True), (r.away, r.home, False)):\n            now = us in top and them in bot\n            ok_played = p2.get(us, 0) >= MIN_PLAYED and p2.get(them, 0) >= MIN_PLAYED\n            then = ok_played and us in o2[:n] and them in o2[-n:]\n            if not (now or then):\n                continue\n            gf, ga = (r.hg, r.ag) if home else (r.ag, r.hg)\n            odds = r.oh if home else r.oa\n            res = \"W\" if gf > ga else \"D\" if gf == ga else \"L\"\n            ok = pd.notna(odds) and odds > 1\n            games.append({\"group\": group, \"league\": name, \"date\": f\"{r.date:%Y-%m-%d}\", \"time\": r.time if r.time not in (\"nan\", \"\") else None,\n                          \"match\": f\"{r.home} v {r.away}\", \"team\": us, \"opponent\": them, \"side\": \"H\" if home else \"A\",\n                          \"pos_now\": pos(order, us), \"opp_pos_now\": pos(order, them),\n                          \"pos_then\": pos(o2, us) if o2 else None, \"opp_pos_then\": pos(o2, them) if o2 else None,\n                          \"today_table\": bool(now), \"match_day_table\": bool(then),\n                          \"odds\": round(float(odds), 2) if ok else None, \"score\": f\"{int(r.hg)}-{int(r.ag)}\", \"result\": res,\n                          \"profit\": (round(float(odds) - 1, 2) if res == \"W\" else -1.0) if ok else None, \"status\": \"played\"})\n      # upcoming, by today's table\n      if code in MAIN:\n        f = fx[fx.Div == code]\n        for r in f.itertuples():\n            h, a = str(r.HomeTeam).strip(), str(r.AwayTeam).strip()\n            for us, them, home in ((h, a, True), (a, h, False)):\n                if us in top and them in bot:\n                    odds = getattr(r, \"AvgH\" if home else \"AvgA\", np.nan)\n                    odds = odds if pd.notna(odds) else getattr(r, \"B365H\" if home else \"B365A\", np.nan)\n                    games.append({\"group\": group, \"league\": name, \"date\": f\"{pd.to_datetime(r.Date, dayfirst=True):%Y-%m-%d}\", \"time\": str(r.Time),\n                                  \"match\": f\"{h} v {a}\", \"team\": us, \"opponent\": them, \"side\": \"H\" if home else \"A\",\n                                  \"pos_now\": pos(order, us), \"opp_pos_now\": pos(order, them), \"pos_then\": None, \"opp_pos_then\": None,\n                                  \"today_table\": True, \"match_day_table\": False,\n                                  \"odds\": round(float(odds), 2) if pd.notna(odds) else None, \"score\": None, \"result\": None,\n                                  \"profit\": None, \"status\": \"upcoming\"})\n      leagues.append({\"group\": group, \"league\": name, \"teams\": nteams, \"n\": n, \"played\": len(played), \"top5\": \", \".join(top), \"bottom5\": \", \".join(bot)})\n\ng = pd.DataFrame(games)\nfor L in leagues:\n    for key, col in ((\"now\", \"today_table\"), (\"then\", \"match_day_table\")):\n        x = g[(g.group == L[\"group\"]) & (g.league == L[\"league\"]) & g[col] & (g.status == \"played\") & g.profit.notna()]\n        L[f\"{key}_bets\"] = len(x)\n        L[f\"{key}_wdl\"] = f\"{(x.result == 'W').sum()}-{(x.result == 'D').sum()}-{(x.result == 'L').sum()}\"\n        L[f\"{key}_profit\"] = round(float(x.profit.sum()), 2)\n        for s, nm in ((\"H\", \"home\"), (\"A\", \"away\")):\n            y = x[x.side == s]\n            L[f\"{key}_{nm}_bets\"] = len(y)\n            L[f\"{key}_{nm}_profit\"] = round(float(y.profit.sum()), 2)\nleagues.sort(key=lambda r: -r[\"now_profit\"])\ngames.sort(key=lambda r: (r[\"date\"], r[\"time\"] or \"\", r[\"league\"]), reverse=True)\nmeta = [{\"label\": \"Input\", \"value\": \"football-data.co.uk results, kick-off times (UK) and odds, 2026/27, all leagues it covers; upcoming games from its fixtures.csv\"},\n        {\"label\": \"topbottom_page.py\", \"value\": open(os.path.join(HERE, \"topbottom_page.py\")).read(), \"type\": \"code\", \"lang\": \"python\"}]\nos.makedirs(OUTD, exist_ok=True)\nfor nm, rows in ((\"tb_games\", games), (\"tb_leagues\", leagues)):\n    json.dump({\"rows\": rows, \"meta\": meta}, open(os.path.join(OUTD, nm + \".json\"), \"w\"), indent=1, default=float)\nlg = pd.DataFrame(leagues)\nfor grp, lg in lg.groupby(\"group\"):\n  print(\"==\", grp)\n  print(lg[[\"league\", \"teams\", \"played\", \"now_bets\", \"now_wdl\", \"now_profit\", \"now_home_profit\", \"now_away_profit\", \"then_bets\", \"then_wdl\", \"then_profit\"]].to_string(index=False))\n  print(\"TOTAL today's table:\", lg.now_bets.sum(), round(lg.now_profit.sum(), 2), \"| match-day table:\", lg.then_bets.sum(), round(lg.then_profit.sum(), 2))\nprint(\"upcoming:\", g[g.status == \"upcoming\"].groupby(\"group\").size().to_dict())\n",
    "type": "code",
    "lang": "python"
   }
