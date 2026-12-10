@@ -8,3 +8,5 @@ done
 for c in AUT SWZ DNK POL ROU; do
   curl -sfL --max-time 180 -o $c.tmp https://www.football-data.co.uk/new/$c.csv && mv $c.tmp $c.csv || { rm -f $c.tmp; echo "kept old $c"; }
 done
+# upcoming games and odds of the extra leagues (the main leagues' are in ../fixtures.csv)
+cd .. && { curl -sfL --max-time 180 -o new_league_fixtures.tmp https://www.football-data.co.uk/new_league_fixtures.csv && mv new_league_fixtures.tmp new_league_fixtures.csv || { rm -f new_league_fixtures.tmp; echo "kept old new_league_fixtures"; }; }
