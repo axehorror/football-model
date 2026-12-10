@@ -10,7 +10,8 @@ mixed rule (top 2 in small leagues, top 5 in the rest) without England's Premier
 Two ways of choosing the top and bottom 5, both kept on every game:
   - today's table (what the table says now; flatters the top teams, who are top partly by beating these teams);
   - the table on the morning of the game, once both teams have played MIN_PLAYED games (bettable at the time).
-Upcoming qualifying games come from fixtures.csv and new_league_fixtures.csv (by today's table), with average odds.
+Upcoming qualifying games (today and the next 4 days, by today's table) come from fixtures.csv and
+new_league_fixtures.csv, with average odds, and before those list them from openfootball (fixtures_open.py, no odds).
 Writes output/dashboard/tb_games.json and tb_leagues.json.
 """
 import json, os
@@ -95,6 +96,15 @@ if os.path.exists(pe):  # upcoming games of the extra leagues
     fe = fe[fe.Country.isin(COUNTRY.values())]
     fe = fe.assign(Div=fe.Country.map({v: k for k, v in COUNTRY.items()})).rename(columns={"Home": "HomeTeam", "Away": "AwayTeam"})
     fx = pd.concat([fx, fe], ignore_index=True)
+fx["Source"] = "football-data"
+po = os.path.join(HERE, "data", "raw", "fixtures_open.csv")
+if os.path.exists(po):  # openfootball: the next days' games before football-data lists them (no odds)
+    fo = pd.read_csv(po).assign(Source="openfootball")
+    have = set(zip(fx.Div, fx.HomeTeam.astype(str).str.strip(), fx.AwayTeam.astype(str).str.strip()))
+    fo = fo[[(d, h, a) not in have for d, h, a in zip(fo.Div, fo.HomeTeam, fo.AwayTeam)]]
+    fx = pd.concat([fx, fo], ignore_index=True)
+TODAY = pd.Timestamp.now("UTC").tz_localize(None).normalize()
+UPCOMING_DAYS = 4  # upcoming games: today and the next 4 days
 games, leagues = [], []
 for code, name in {**MAIN, **EXTRA}.items():
     d = load(code)
@@ -140,18 +150,20 @@ for code, name in {**MAIN, **EXTRA}.items():
         done = set(zip(played.home, played.away))
         for r in f.itertuples():
             h, a = str(r.HomeTeam).strip(), str(r.AwayTeam).strip()
-            if (h, a) in done or pd.to_datetime(r.Date, dayfirst=True) < pd.Timestamp.now('UTC').tz_localize(None).normalize():
-                continue  # already played, or fixtures.csv still lists a past game
+            day = pd.to_datetime(r.Date, dayfirst=True)
+            if (h, a) in done or not (TODAY <= day <= TODAY + pd.Timedelta(days=UPCOMING_DAYS)):
+                continue  # already played, a past game fixtures.csv still lists, or more than 4 days ahead
             for us, them, home in ((h, a, True), (a, h, False)):
                 if us in top and them in bot:
                     odds = getattr(r, "AvgH" if home else "AvgA", np.nan)
                     odds = odds if pd.notna(odds) else getattr(r, "B365H" if home else "B365A", np.nan)
-                    games.append({"group": group, "league": name, "date": f"{pd.to_datetime(r.Date, dayfirst=True):%Y-%m-%d}", "time": str(r.Time),
+                    games.append({"group": group, "league": name, "date": f"{pd.to_datetime(r.Date, dayfirst=True):%Y-%m-%d}", "time": str(r.Time) if pd.notna(r.Time) and str(r.Time) not in ("", "nan") else None,
                                   "match": f"{h} v {a}", "team": us, "opponent": them, "side": "H" if home else "A",
                                   "pos_now": pos(order, us), "opp_pos_now": pos(order, them), "pos_then": None, "opp_pos_then": None,
                                   "today_table": True, "match_day_table": False,
                                   "odds": round(float(odds), 2) if pd.notna(odds) else None, "score": None, "result": None,
-                                  "profit": None, "status": "upcoming"})
+                                  "profit": None, "status": "upcoming", "source": r.Source,
+                                  "date_confirmed": bool(r.Source == "football-data" or r.DateConfirmed is True)})
       leagues.append({"group": group, "league": name, "teams": nteams, "n": n, "played": len(played), "top5": ", ".join(top), "bottom5": ", ".join(bot)})
 
 g = pd.DataFrame(games)

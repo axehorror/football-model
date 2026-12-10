@@ -11,4 +11,5 @@ python3 tracker.py                # logs forecasts to output/history/predictions
 python3 season.py > /dev/null         # this season: top 30 clubs betting simulation and red cards
 python3 season_tb.py > /dev/null      # this season: top 5 v bottom 5 by league, tracked bets
 ./refresh_tb.sh                       # this season's results for every league, for the top 5 v bottom 5 page
+python3 fixtures_open.py | grep -v "^openfootball fixtures" || true  # next days' fixtures before football-data lists them
 python3 topbottom_page.py > /dev/null # top 5 v bottom 5 page: every league, game by game
