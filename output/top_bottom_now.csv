@@ -1,0 +1,11 @@
+league,top5,bottom5,games,won,drawn,lost,win_pct,ppg,goals_for,goals_against,avg_odds,bets,profit,roi_pct,home_win_pct,away_win_pct,home_profit,home_bets,away_profit,away_bets
+Belgian Pro League,"St. Gilloise, Club Brugge, Charleroi, Gent, Anderlecht","Oud-Heverlee Leuven, Antwerp, Mechelen, RAAL La Louviere, Kortrijk",22,20,1,1,90.9,2.77,2.14,0.59,1.59,22,9.76,44.4,91.7,90.0,4.98,12,4.78,10
+Serie A,"Lazio, Roma, Inter, Milan, Como","Fiorentina, Venezia, Udinese, Sassuolo, Parma",21,19,2,0,90.5,2.81,2.67,0.71,1.58,21,8.54,40.7,100.0,80.0,3.86,11,4.68,10
+Primeira Liga,"Porto, Benfica, Sp Lisbon, Santa Clara, Arouca","Guimaraes, Casa Pia, Rio Ave, Maritimo, Estoril",20,18,2,0,90.0,2.8,2.5,0.45,1.64,20,8.42,42.1,87.5,91.7,1.97,8,6.45,12
+Bundesliga,"Dortmund, Bayern Munich, Leverkusen, Freiburg, RB Leipzig","Paderborn, Hoffenheim, Schalke 04, Union Berlin, M'gladbach",20,16,3,1,80.0,2.55,2.4,0.45,1.57,20,4.9,24.5,90.9,66.7,2.73,11,2.17,9
+Ligue 1,"Paris SG, Marseille, Paris FC, Lyon, Monaco","Strasbourg, Auxerre, Troyes, Angers, Le Havre",20,16,4,0,80.0,2.6,2.3,0.7,1.62,20,5.25,26.2,80.0,80.0,1.38,10,3.87,10
+La Liga,"Barcelona, Real Madrid, Ath Madrid, Betis, Sevilla","Celta, Getafe, Levante, Elche, Malaga",19,15,2,2,78.9,2.47,2.74,1.11,1.57,19,1.14,6.0,100.0,63.6,2.24,8,-1.1,11
+Scottish Premiership,"Rangers, Celtic, Hearts, Falkirk, Dundee United","Motherwell, Aberdeen, Hibernian, St Mirren, Kilmarnock",37,29,4,4,78.4,2.46,2.19,0.73,2.02,37,18.52,50.1,75.0,81.0,1.67,16,16.85,21
+Eredivisie,"PSV Eindhoven, Ajax, Twente, Heerenveen, AZ Alkmaar","Utrecht, Sparta Rotterdam, Telstar, Den Haag, Willem II",22,17,3,2,77.3,2.45,2.91,0.73,1.45,22,2.86,13.0,76.9,77.8,-1.08,13,3.94,9
+Premier League,"Arsenal, Man City, Liverpool, Brighton, Leeds","Fulham, Ipswich, Sunderland, Man United, Crystal Palace",17,12,5,0,70.6,2.41,2.18,0.65,1.72,17,2.39,14.1,60.0,85.7,-1.52,10,3.91,7
+Championship,"Wolves, West Brom, Stoke, Middlesbrough, Southampton","Watford, Lincoln, Burnley, Preston, Derby",20,12,6,2,60.0,2.1,1.4,0.6,1.85,20,3.54,17.7,87.5,41.7,3.53,8,0.01,12
