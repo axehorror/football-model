@@ -14,15 +14,15 @@
   },
   {
    "strategy": "La Liga: top 5 at home v bottom 5",
-   "date": "2026-12-07",
-   "match": "Sevilla v Malaga",
-   "back": "Sevilla",
-   "back_pos": 5,
-   "opp_pos": 20,
-   "odds": 1.43,
-   "score": "6-1",
-   "status": "won",
-   "returned": 1.43
+   "date": "2026-11-28",
+   "match": "Betis v Vallecano",
+   "back": "Betis",
+   "back_pos": 4,
+   "opp_pos": 17,
+   "odds": 1.58,
+   "score": "0-1",
+   "status": "lost",
+   "returned": 0.0
   },
   {
    "strategy": "Ligue 1: top 5 away at bottom 5",

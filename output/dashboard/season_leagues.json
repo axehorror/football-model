@@ -12,23 +12,23 @@
   },
   {
    "league": "Championship",
-   "games": 228,
-   "model_bets": 205,
-   "book_bets": 205,
-   "model_won": 93,
-   "model_profit": -14.59,
-   "book_won": 104,
-   "book_profit": 8.43
+   "games": 240,
+   "model_bets": 216,
+   "book_bets": 216,
+   "model_won": 96,
+   "model_profit": -19.42,
+   "book_won": 108,
+   "book_profit": 6.17
   },
   {
    "league": "La Liga",
-   "games": 151,
-   "model_bets": 110,
-   "book_bets": 110,
+   "games": 152,
+   "model_bets": 111,
+   "book_bets": 111,
    "model_won": 43,
-   "model_profit": -24.2,
-   "book_won": 49,
-   "book_profit": -11.15
+   "model_profit": -25.2,
+   "book_won": 50,
+   "book_profit": -9.71
   },
   {
    "league": "Serie A",

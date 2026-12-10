@@ -127,8 +127,11 @@ for code, name in {**MAIN, **EXTRA}.items():
       # upcoming, by today's table
       if code in MAIN:
         f = fx[fx.Div == code]
+        done = set(zip(played.home, played.away))
         for r in f.itertuples():
             h, a = str(r.HomeTeam).strip(), str(r.AwayTeam).strip()
+            if (h, a) in done or pd.to_datetime(r.Date, dayfirst=True) < pd.Timestamp.now('UTC').tz_localize(None).normalize():
+                continue  # already played, or fixtures.csv still lists a past game
             for us, them, home in ((h, a, True), (a, h, False)):
                 if us in top and them in bot:
                     odds = getattr(r, "AvgH" if home else "AvgA", np.nan)

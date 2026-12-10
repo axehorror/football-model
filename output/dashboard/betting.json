@@ -2,9 +2,9 @@
  "rows": [
   {
    "rule": "Model edge over 0%",
-   "bets": 4606,
-   "profit_units": -242.1,
-   "roi": -0.0526
+   "bets": 4607,
+   "profit_units": -244.7,
+   "roi": -0.0531
   },
   {
    "rule": "Model edge over 5%",

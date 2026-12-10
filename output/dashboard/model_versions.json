@@ -25,15 +25,15 @@
    "version": "75% xG, 25% goals",
    "xg_weight": 0.75,
    "chosen": false,
-   "tune_rps": 0.19895,
-   "test_rps": 0.20063
+   "tune_rps": 0.19896,
+   "test_rps": 0.20064
   },
   {
    "version": "xG only",
    "xg_weight": 1,
    "chosen": false,
-   "tune_rps": 0.20136,
-   "test_rps": 0.2021
+   "tune_rps": 0.20137,
+   "test_rps": 0.20211
   },
   {
    "version": "Betting market",

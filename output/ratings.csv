@@ -1,45 +1,21 @@
 league,team,attack,defence,strength
-Championship,Wolves,0.241,-0.337,0.579
-Championship,West Ham,0.346,-0.091,0.437
-Championship,Middlesbrough,0.22,-0.192,0.412
-Championship,Southampton,0.256,-0.11,0.366
-Championship,West Brom,0.095,-0.19,0.285
-Championship,Birmingham,0.121,-0.072,0.193
-Championship,Norwich,0.135,-0.025,0.16
-Championship,Sheffield United,0.039,-0.068,0.107
-Championship,QPR,0.016,-0.079,0.094
-Championship,Swansea,0.09,0.026,0.064
-Championship,Millwall,0.047,0.001,0.047
-Championship,Wrexham,-0.075,-0.069,-0.006
-Championship,Stoke,-0.114,-0.07,-0.045
-Championship,Portsmouth,-0.151,-0.062,-0.089
-Championship,Burnley,0.029,0.148,-0.119
-Championship,Blackburn,-0.14,0.003,-0.143
-Championship,Bristol City,-0.104,0.077,-0.181
-Championship,Bolton,0.081,0.272,-0.19
-Championship,Cardiff,0.111,0.327,-0.216
-Championship,Preston,-0.124,0.119,-0.243
-Championship,Charlton,-0.205,0.054,-0.259
-Championship,Derby,-0.185,0.136,-0.322
-Championship,Watford,-0.229,0.118,-0.347
-Championship,Lincoln,-0.255,0.206,-0.461
-Premier League,Arsenal,0.173,-0.427,0.601
-Premier League,Man City,0.279,-0.205,0.484
+Premier League,Arsenal,0.173,-0.427,0.6
+Premier League,Man City,0.278,-0.205,0.483
 Premier League,Brighton,0.14,-0.182,0.322
-Premier League,Liverpool,0.194,-0.101,0.295
+Premier League,Liverpool,0.194,-0.1,0.294
 Premier League,Bournemouth,0.116,-0.087,0.203
 Premier League,Brentford,0.123,-0.028,0.151
 Premier League,Leeds,-0.024,-0.17,0.146
 Premier League,Chelsea,0.124,0.034,0.09
-Premier League,Nott'm Forest,-0.028,-0.05,0.021
+Premier League,Nott'm Forest,-0.029,-0.05,0.021
 Premier League,Aston Villa,0.081,0.068,0.013
-Premier League,Tottenham,-0.088,-0.096,0.008
-Premier League,Man United,0.138,0.155,-0.018
-Premier League,Newcastle,0.009,0.04,-0.031
-Premier League,Fulham,-0.092,-0.056,-0.036
+Premier League,Tottenham,-0.089,-0.096,0.007
+Premier League,Man United,0.137,0.155,-0.018
+Premier League,Newcastle,0.009,0.039,-0.03
+Premier League,Fulham,-0.093,-0.056,-0.037
 Premier League,Hull,-0.157,-0.057,-0.1
 Premier League,Everton,-0.103,0.023,-0.126
 Premier League,Sunderland,-0.207,0.012,-0.219
 Premier League,Crystal Palace,-0.064,0.219,-0.283
-Premier League,Coventry,-0.194,0.263,-0.457
-Premier League,Ipswich,-0.188,0.337,-0.525
+Premier League,Coventry,-0.195,0.263,-0.458
+Premier League,Ipswich,-0.189,0.337,-0.525
