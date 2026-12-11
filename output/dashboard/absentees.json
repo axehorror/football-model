@@ -113,7 +113,7 @@
    "player": "Mitchell",
    "status": "Doubtful",
    "chance": 75,
-   "news": "Unspecified injury - 75% chance of playing",
+   "news": "Knee injury - 75% chance of playing",
    "share_of_team_minutes_pct": 8.1,
    "share_of_team_xgi_pct": 6.5
   },
@@ -156,9 +156,9 @@
   {
    "team": "Hull",
    "player": "Stroud",
-   "status": "Doubtful",
-   "chance": 25,
-   "news": "Calf injury - 25% chance of playing",
+   "status": "Injured",
+   "chance": 0,
+   "news": "Calf injury - Unknown return date",
    "share_of_team_minutes_pct": 5.1,
    "share_of_team_xgi_pct": 2.2
   },
@@ -290,21 +290,30 @@
   },
   {
    "team": "Tottenham",
-   "player": "Tel",
-   "status": "Injured",
-   "chance": 0,
-   "news": "Ankle injury - Unknown return date",
-   "share_of_team_minutes_pct": 3.5,
-   "share_of_team_xgi_pct": 3.7
-  },
-  {
-   "team": "Tottenham",
    "player": "S\u00e1vio",
    "status": "Injured",
    "chance": 0,
    "news": "Hamstring injury - Unknown return date",
    "share_of_team_minutes_pct": 2.6,
    "share_of_team_xgi_pct": 4.8
+  },
+  {
+   "team": "Sunderland",
+   "player": "Sadiki",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Calf injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 8.7,
+   "share_of_team_xgi_pct": 4.1
+  },
+  {
+   "team": "Sunderland",
+   "player": "Reinildo",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Unspecified injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 8.4,
+   "share_of_team_xgi_pct": 1.5
   },
   {
    "team": "Sunderland",
@@ -355,7 +364,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 10 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 11 Dec 2026"
   },
   {
    "label": "fpl.py",

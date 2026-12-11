@@ -11,12 +11,12 @@ Chelsea,James,Injured,0,Knee injury - Unknown return date,2.1,1.8
 Coventry,Yirenkyi,Doubtful,75,Unspecified injury - 75% chance of playing,4.7,1.4
 Coventry,Awoniyi,Injured,0,Ankle injury - Unknown return date,3.5,11.9
 Coventry,Amenda,Injured,0,Calf injury - Unknown return date,2.6,1.7
-Crystal Palace,Mitchell,Doubtful,75,Unspecified injury - 75% chance of playing,8.1,6.5
+Crystal Palace,Mitchell,Doubtful,75,Knee injury - 75% chance of playing,8.1,6.5
 Fulham,Bassey,Suspended,0,Suspended until 19 Dec,9.1,1.9
 Fulham,King,Doubtful,75,Ankle injury - 75% chance of playing,7.7,11.4
 Fulham,Bobb,Injured,0,Groin injury - Expected back 16 Jan,5.8,11.7
 Fulham,Sessegnon,Doubtful,75,Thigh injury - 75% chance of playing,2.9,3.0
-Hull,Stroud,Doubtful,25,Calf injury - 25% chance of playing,5.1,2.2
+Hull,Stroud,Injured,0,Calf injury - Unknown return date,5.1,2.2
 Hull,Iroegbunam,Injured,0,Hamstring injury - Unknown return date,2.9,3.0
 Ipswich,Palacios,Injured,0,Hamstring injury - Unknown return date,6.3,1.8
 Leeds,Okafor,Doubtful,75,Knock - 75% chance of playing,5.3,7.1
@@ -31,8 +31,9 @@ Man United,Rashford,Doubtful,75,Hip injury - 75% chance of playing,2.6,3.0
 Newcastle,Dedić,Suspended,0,Suspended until 19 Dec,5.8,2.1
 Newcastle,Steur,Doubtful,75,Illness - 75% chance of playing,2.7,0.7
 Nott'm Forest,McAtee,Injured,0,Hamstring injury - Expected back 2 Jan,7.2,9.3
-Tottenham,Tel,Injured,0,Ankle injury - Unknown return date,3.5,3.7
 Tottenham,Sávio,Injured,0,Hamstring injury - Unknown return date,2.6,4.8
+Sunderland,Sadiki,Doubtful,75,Calf injury - 75% chance of playing,8.7,4.1
+Sunderland,Reinildo,Doubtful,75,Unspecified injury - 75% chance of playing,8.4,1.5
 Sunderland,E.Le Fée,Injured,0,Knee injury - Expected back 13 Dec,7.5,21.7
 Sunderland,Xhaka,Injured,0,Calf injury - Unknown return date,5.9,7.2
 Sunderland,Meunier,Suspended,0,Suspended until 20 Dec,4.6,4.2

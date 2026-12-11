@@ -1,21 +1,21 @@
 team,missing_attack_pct,missing_defence_pct,form_ratio,attack_mult,concede_mult,key_absentees
-Sunderland,43.7,15.9,1.29,0.796,1.032,E.Le Fée (out); Xhaka (out); Meunier (out); Brobbey (50%); Ballard (out)
+Sunderland,45.1,20.0,1.29,0.789,1.04,Sadiki (75%); Reinildo (75%); E.Le Fée (out); Xhaka (out); Meunier (out); Brobbey (50%)
 Fulham,18.6,24.0,0.75,0.895,1.048,Bassey (out); King (75%); Bobb (out); Sessegnon (75%)
 Liverpool,19.0,5.0,0.92,0.901,1.01,Virgil (75%); Mac Allister (out); Barcola (out); Gravenberch (out)
 Arsenal,12.0,0.0,0.59,0.92,1.0,Saka (out)
 Chelsea,14.8,21.9,0.9,0.921,1.044,Lacroix (out); João Pedro (out); Hato (out); James (out)
 Coventry,13.9,5.5,0.98,0.929,1.011,Yirenkyi (75%); Awoniyi (out); Amenda (out)
 Brighton,9.1,11.2,0.65,0.937,1.022,Dunk (out); Andrés (out); Yalcouyé (out)
-Hull,13.4,1.0,1.11,0.939,1.002,Stroud (25%); Iroegbunam (out)
-Tottenham,9.8,0.0,0.92,0.947,1.0,Tel (out); Sávio (out)
+Hull,11.0,1.0,1.11,0.95,1.002,Stroud (out); Iroegbunam (out)
 Nott'm Forest,9.3,0.0,0.99,0.953,1.0,McAtee (out)
+Tottenham,6.1,0.0,0.89,0.964,1.0,Sávio (out)
 Man United,5.1,13.4,0.81,0.965,1.027,Mainoo (75%); Martinez (75%); Yoro (out); Rashford (75%)
 Leeds,3.3,0.0,0.94,0.98,1.0,Okafor (75%)
 Brentford,4.7,10.9,1.08,0.98,1.022,Hickey (out)
 Ipswich,1.8,0.8,0.81,0.981,1.002,Palacios (out)
 Everton,0.3,0.0,0.67,0.982,1.0,None
-Crystal Palace,1.8,6.3,0.87,0.985,1.013,Mitchell (75%)
+Crystal Palace,2.0,5.5,0.86,0.983,1.011,Mitchell (75%)
 Aston Villa,0.2,2.5,0.73,0.986,1.005,None
-Newcastle,2.4,13.9,1.01,0.989,1.028,Dedić (out); Steur (75%)
+Newcastle,2.5,16.2,1.01,0.988,1.032,Dedić (out); Steur (75%)
 Man City,0.3,0.0,0.86,0.992,1.0,None
 Bournemouth,0.0,0.3,1.01,1.0,1.001,None
