@@ -110,6 +110,7 @@ TODAY = pd.Timestamp.now("UTC").tz_localize(None).normalize()
 UPCOMING_DAYS = 4  # upcoming games: today and the next 4 days
 WAIT_DAYS = 7  # past games still without a result stay listed as waiting this long
 games, leagues = [], []
+graded = set()  # (league, "Home v Away") of every game with a result
 for code, name in {**MAIN, **EXTRA}.items():
     d = load(code)
     if d is None:
@@ -117,6 +118,7 @@ for code, name in {**MAIN, **EXTRA}.items():
     played = d[d.hg.notna() & d.ag.notna()].reset_index(drop=True)
     if len(played) < 20:
         continue
+    graded |= {(name, f"{h} v {a}") for h, a in zip(played.home, played.away)}
     order, pl = table(played)
     nteams = len(order)
     tables_then = {}
@@ -172,6 +174,14 @@ for code, name in {**MAIN, **EXTRA}.items():
                                   "date_confirmed": bool(r.Source == "football-data" or r.DateConfirmed is True)})
       leagues.append({"group": group, "league": name, "teams": nteams, "n": n, "played": len(played), "top5": ", ".join(top), "bottom5": ", ".join(bot)})
 
+# Waiting games are remembered in a ledger until their result arrives, so none drops out
+# when football-data's fixture list moves on (a postponed game stays listed until it is played).
+LEDGER = os.path.join(HERE, "data", "tb_waiting.json")
+old = json.load(open(LEDGER)) if os.path.exists(LEDGER) else []
+seen = {(r["group"], r["league"], r["match"]) for r in games}
+games += [r for r in old if (r["group"], r["league"], r["match"]) not in seen and (r["league"], r["match"]) not in graded]
+waiting = [r for r in games if r["status"] == "waiting"]
+json.dump(waiting, open(LEDGER, "w"), indent=1, default=float)
 g = pd.DataFrame(games)
 for L in leagues:
     for key, col in (("now", "today_table"), ("then", "match_day_table")):
@@ -196,4 +206,8 @@ for grp, lg in lg.groupby("group"):
   print(lg[["league", "teams", "played", "now_bets", "now_wdl", "now_profit", "now_home_profit", "now_away_profit", "then_bets", "then_wdl", "then_profit"]].to_string(index=False))
   print("TOTAL today's table:", lg.now_bets.sum(), round(lg.now_profit.sum(), 2), "| match-day table:", lg.then_bets.sum(), round(lg.then_profit.sum(), 2))
 print("upcoming:", g[g.status == "upcoming"].groupby("group").size().to_dict())
-print("waiting for result:", g[g.status == "waiting"][["group", "date", "match", "team"]].to_string(index=False))
+w = g[g.status == "waiting"].drop_duplicates(["league", "match"])
+late = w[pd.to_datetime(w.date) < TODAY - pd.Timedelta(days=3)]
+print("waiting for result:", "none" if w.empty else "; ".join(f"{r.match} ({r.date})" for r in w.itertuples()))
+if len(late):
+    print("LATE (no result after 3+ days, maybe postponed):", "; ".join(f"{r.match} ({r.date})" for r in late.itertuples()))
