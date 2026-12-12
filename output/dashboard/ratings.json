@@ -3,8 +3,8 @@
   {
    "team": "Arsenal",
    "attack": 0.173,
-   "defence": 0.427,
-   "overall": 0.6
+   "defence": 0.426,
+   "overall": 0.599
   },
   {
    "team": "Man City",
@@ -27,14 +27,14 @@
   {
    "team": "Bournemouth",
    "attack": 0.116,
-   "defence": 0.087,
-   "overall": 0.203
+   "defence": 0.086,
+   "overall": 0.202
   },
   {
    "team": "Brentford",
    "attack": 0.123,
    "defence": 0.028,
-   "overall": 0.151
+   "overall": 0.15
   },
   {
    "team": "Leeds",
@@ -46,7 +46,7 @@
    "team": "Chelsea",
    "attack": 0.124,
    "defence": -0.034,
-   "overall": 0.09
+   "overall": 0.089
   },
   {
    "team": "Nott'm Forest",
@@ -87,14 +87,14 @@
   {
    "team": "Hull",
    "attack": -0.157,
-   "defence": 0.057,
+   "defence": 0.056,
    "overall": -0.101
   },
   {
    "team": "Everton",
    "attack": -0.103,
    "defence": -0.023,
-   "overall": -0.126
+   "overall": -0.127
   },
   {
    "team": "Sunderland",
@@ -118,7 +118,7 @@
    "team": "Ipswich",
    "attack": -0.189,
    "defence": -0.337,
-   "overall": -0.525
+   "overall": -0.526
   }
  ],
  "meta": [

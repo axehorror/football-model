@@ -1,21 +1,187 @@
 league,team,attack,defence,strength
-Premier League,Arsenal,0.173,-0.427,0.6
+Belgian Pro League,St. Gilloise,0.227,-0.485,0.712
+Belgian Pro League,Club Brugge,0.46,-0.155,0.615
+Belgian Pro League,Genk,0.141,-0.126,0.267
+Belgian Pro League,Anderlecht,0.046,-0.124,0.17
+Belgian Pro League,Charleroi,0.066,-0.099,0.165
+Belgian Pro League,St Truiden,0.175,0.056,0.119
+Belgian Pro League,Gent,-0.059,-0.113,0.054
+Belgian Pro League,Waregem,-0.025,0.042,-0.067
+Belgian Pro League,Cercle Brugge,0.036,0.124,-0.087
+Belgian Pro League,Standard,-0.07,0.018,-0.088
+Belgian Pro League,Westerlo,0.057,0.195,-0.139
+Belgian Pro League,Antwerp,-0.058,0.14,-0.197
+Belgian Pro League,Oud-Heverlee Leuven,-0.155,0.084,-0.239
+Belgian Pro League,Mechelen,-0.156,0.138,-0.295
+Belgian Pro League,RAAL La Louviere,-0.17,0.141,-0.311
+Belgian Pro League,Lommel SK,-0.212,0.108,-0.32
+Belgian Pro League,Beveren,-0.251,0.219,-0.47
+Belgian Pro League,Kortrijk,-0.403,0.231,-0.634
+Bundesliga,Bayern Munich,0.508,-0.322,0.83
+Bundesliga,RB Leipzig,0.295,-0.053,0.348
+Bundesliga,Leverkusen,0.262,-0.075,0.337
+Bundesliga,Dortmund,0.028,-0.301,0.33
+Bundesliga,Stuttgart,0.168,0.056,0.113
+Bundesliga,Freiburg,-0.026,-0.124,0.098
+Bundesliga,Augsburg,0.087,0.091,-0.004
+Bundesliga,Hoffenheim,0.024,0.044,-0.02
+Bundesliga,Mainz,0.01,0.031,-0.021
+Bundesliga,Ein Frankfurt,0.037,0.076,-0.039
+Bundesliga,Werder Bremen,-0.039,0.017,-0.056
+Bundesliga,FC Koln,-0.092,-0.029,-0.063
+Bundesliga,Paderborn,-0.085,0.074,-0.159
+Bundesliga,Elversberg,0.068,0.284,-0.216
+Bundesliga,Hamburg,-0.184,0.047,-0.231
+Bundesliga,M'gladbach,-0.099,0.17,-0.269
+Bundesliga,Union Berlin,-0.285,0.153,-0.438
+Bundesliga,Schalke 04,-0.501,0.223,-0.724
+Championship,Wolves,0.235,-0.347,0.582
+Championship,Middlesbrough,0.224,-0.217,0.441
+Championship,West Ham,0.32,-0.079,0.399
+Championship,Southampton,0.249,-0.107,0.357
+Championship,West Brom,0.08,-0.193,0.273
+Championship,Birmingham,0.143,-0.032,0.175
+Championship,Norwich,0.138,-0.013,0.151
+Championship,Sheffield United,0.045,-0.066,0.111
+Championship,QPR,0.013,-0.084,0.096
+Championship,Swansea,0.077,0.032,0.045
+Championship,Millwall,0.047,0.007,0.04
+Championship,Wrexham,-0.074,-0.088,0.015
+Championship,Portsmouth,-0.15,-0.081,-0.069
+Championship,Stoke,-0.139,-0.058,-0.081
+Championship,Burnley,0.032,0.138,-0.106
+Championship,Blackburn,-0.128,0.01,-0.138
+Championship,Bolton,0.092,0.254,-0.161
+Championship,Cardiff,0.107,0.311,-0.204
+Championship,Bristol City,-0.12,0.105,-0.225
+Championship,Preston,-0.148,0.121,-0.269
+Championship,Derby,-0.15,0.126,-0.275
+Championship,Charlton,-0.228,0.056,-0.284
+Championship,Watford,-0.189,0.139,-0.328
+Championship,Lincoln,-0.231,0.176,-0.407
+Eredivisie,PSV Eindhoven,0.487,-0.201,0.688
+Eredivisie,Twente,0.238,-0.329,0.567
+Eredivisie,Feyenoord,0.271,-0.198,0.468
+Eredivisie,Ajax,0.21,-0.247,0.457
+Eredivisie,AZ Alkmaar,0.151,-0.187,0.338
+Eredivisie,Heerenveen,0.075,-0.077,0.152
+Eredivisie,Nijmegen,0.106,-0.04,0.146
+Eredivisie,Groningen,0.088,0.069,0.019
+Eredivisie,Utrecht,0.035,0.128,-0.093
+Eredivisie,Go Ahead Eagles,-0.018,0.122,-0.14
+Eredivisie,Cambuur,0.035,0.183,-0.149
+Eredivisie,For Sittard,-0.188,0.029,-0.217
+Eredivisie,Excelsior,-0.143,0.092,-0.235
+Eredivisie,Telstar,-0.105,0.138,-0.243
+Eredivisie,Sparta Rotterdam,-0.074,0.18,-0.254
+Eredivisie,Zwolle,-0.287,0.083,-0.371
+Eredivisie,Den Haag,-0.192,0.202,-0.394
+Eredivisie,Willem II,-0.417,0.324,-0.741
+La Liga,Barcelona,0.693,-0.25,0.943
+La Liga,Real Madrid,0.422,-0.335,0.758
+La Liga,Ath Madrid,0.274,-0.143,0.417
+La Liga,Villarreal,0.178,-0.091,0.269
+La Liga,Ath Bilbao,0.1,-0.146,0.246
+La Liga,Betis,0.162,0.044,0.119
+La Liga,Sevilla,0.02,-0.028,0.048
+La Liga,Alaves,-0.002,-0.027,0.025
+La Liga,Vallecano,-0.042,0.002,-0.045
+La Liga,Celta,-0.131,-0.069,-0.062
+La Liga,Valencia,-0.171,-0.051,-0.12
+La Liga,Sociedad,0.07,0.192,-0.122
+La Liga,Osasuna,-0.103,0.04,-0.143
+La Liga,Espanol,-0.193,-0.037,-0.156
+La Liga,Elche,-0.116,0.097,-0.213
+La Liga,Levante,-0.071,0.181,-0.252
+La Liga,La Coruna,-0.192,0.099,-0.291
+La Liga,Getafe,-0.461,-0.051,-0.41
+La Liga,Santander,0.062,0.474,-0.412
+La Liga,Malaga,-0.35,0.392,-0.742
+Ligue 1,Paris SG,0.428,-0.319,0.747
+Ligue 1,Lens,0.207,-0.086,0.294
+Ligue 1,Paris FC,0.059,-0.213,0.272
+Ligue 1,Lille,-0.032,-0.267,0.234
+Ligue 1,Marseille,0.222,0.041,0.181
+Ligue 1,Lyon,0.041,-0.129,0.17
+Ligue 1,Monaco,0.078,-0.079,0.157
+Ligue 1,Toulouse,0.019,-0.072,0.091
+Ligue 1,Rennes,0.263,0.184,0.079
+Ligue 1,Brest,0.07,0.003,0.067
+Ligue 1,Lorient,-0.129,-0.192,0.063
+Ligue 1,Strasbourg,0.083,0.087,-0.004
+Ligue 1,Nice,-0.007,0.053,-0.06
+Ligue 1,Le Mans,-0.042,0.137,-0.178
+Ligue 1,Auxerre,-0.162,0.14,-0.302
+Ligue 1,Le Havre,-0.19,0.184,-0.374
+Ligue 1,Troyes,-0.219,0.168,-0.387
+Ligue 1,Angers,-0.302,0.213,-0.515
+Premier League,Arsenal,0.173,-0.426,0.599
 Premier League,Man City,0.278,-0.205,0.483
 Premier League,Brighton,0.14,-0.182,0.322
 Premier League,Liverpool,0.194,-0.1,0.294
-Premier League,Bournemouth,0.116,-0.087,0.203
-Premier League,Brentford,0.123,-0.028,0.151
+Premier League,Bournemouth,0.116,-0.086,0.202
+Premier League,Brentford,0.123,-0.028,0.15
 Premier League,Leeds,-0.024,-0.17,0.146
-Premier League,Chelsea,0.124,0.034,0.09
+Premier League,Chelsea,0.124,0.034,0.089
 Premier League,Nott'm Forest,-0.029,-0.05,0.021
 Premier League,Aston Villa,0.081,0.068,0.013
 Premier League,Tottenham,-0.089,-0.096,0.007
 Premier League,Man United,0.137,0.155,-0.018
 Premier League,Newcastle,0.009,0.039,-0.03
 Premier League,Fulham,-0.093,-0.056,-0.037
-Premier League,Hull,-0.157,-0.057,-0.101
-Premier League,Everton,-0.103,0.023,-0.126
+Premier League,Hull,-0.157,-0.056,-0.101
+Premier League,Everton,-0.103,0.023,-0.127
 Premier League,Sunderland,-0.207,0.012,-0.219
 Premier League,Crystal Palace,-0.064,0.219,-0.283
 Premier League,Coventry,-0.195,0.263,-0.458
-Premier League,Ipswich,-0.189,0.337,-0.525
+Premier League,Ipswich,-0.189,0.337,-0.526
+Primeira Liga,Benfica,0.539,-0.312,0.851
+Primeira Liga,Porto,0.372,-0.435,0.807
+Primeira Liga,Sp Lisbon,0.444,-0.229,0.673
+Primeira Liga,Sp Braga,0.148,-0.182,0.33
+Primeira Liga,Gil Vicente,-0.02,-0.171,0.151
+Primeira Liga,Santa Clara,-0.058,-0.204,0.145
+Primeira Liga,Guimaraes,-0.046,-0.099,0.053
+Primeira Liga,Famalicao,-0.003,-0.047,0.045
+Primeira Liga,Arouca,-0.017,-0.007,-0.01
+Primeira Liga,Alverca,0.007,0.078,-0.071
+Primeira Liga,Estrela,-0.07,0.134,-0.204
+Primeira Liga,Academico Viseu,-0.061,0.164,-0.225
+Primeira Liga,Nacional,-0.13,0.135,-0.265
+Primeira Liga,Estoril,-0.094,0.191,-0.284
+Primeira Liga,Moreirense,-0.186,0.128,-0.313
+Primeira Liga,Casa Pia,-0.268,0.149,-0.417
+Primeira Liga,Maritimo,-0.197,0.26,-0.457
+Primeira Liga,Rio Ave,-0.228,0.252,-0.48
+Scottish Premiership,Celtic,0.391,-0.301,0.693
+Scottish Premiership,Rangers,0.363,-0.276,0.639
+Scottish Premiership,Hearts,0.311,-0.164,0.476
+Scottish Premiership,Motherwell,-0.062,-0.101,0.04
+Scottish Premiership,Hibernian,-0.061,-0.058,-0.004
+Scottish Premiership,Falkirk,-0.065,-0.01,-0.055
+Scottish Premiership,Dundee United,-0.031,0.095,-0.126
+Scottish Premiership,Kilmarnock,-0.058,0.174,-0.232
+Scottish Premiership,Aberdeen,-0.154,0.094,-0.247
+Scottish Premiership,St Johnstone,-0.072,0.241,-0.313
+Scottish Premiership,Dundee,-0.164,0.175,-0.339
+Scottish Premiership,St Mirren,-0.234,0.115,-0.349
+Serie A,Inter,0.509,-0.128,0.637
+Serie A,Roma,0.372,-0.202,0.574
+Serie A,Como,0.129,-0.294,0.423
+Serie A,Juventus,0.141,-0.271,0.411
+Serie A,Napoli,0.095,-0.248,0.342
+Serie A,Milan,0.148,-0.152,0.3
+Serie A,Lazio,0.104,-0.102,0.207
+Serie A,Atalanta,0.163,0.056,0.107
+Serie A,Bologna,0.001,-0.101,0.101
+Serie A,Frosinone,0.299,0.322,-0.023
+Serie A,Fiorentina,0.009,0.078,-0.069
+Serie A,Genoa,-0.186,-0.003,-0.182
+Serie A,Torino,-0.116,0.096,-0.213
+Serie A,Monza,-0.015,0.25,-0.266
+Serie A,Udinese,-0.14,0.163,-0.303
+Serie A,Cagliari,-0.235,0.068,-0.304
+Serie A,Sassuolo,-0.105,0.262,-0.367
+Serie A,Lecce,-0.258,0.125,-0.384
+Serie A,Venezia,-0.199,0.189,-0.388
+Serie A,Parma,-0.356,0.111,-0.467
