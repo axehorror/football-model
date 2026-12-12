@@ -108,6 +108,7 @@ if os.path.exists(po):  # openfootball: the next days' games before football-dat
     fx = pd.concat([fx, fo], ignore_index=True)
 TODAY = pd.Timestamp.now("UTC").tz_localize(None).normalize()
 UPCOMING_DAYS = 4  # upcoming games: today and the next 4 days
+WAIT_DAYS = 7  # past games still without a result stay listed as waiting this long
 games, leagues = [], []
 for code, name in {**MAIN, **EXTRA}.items():
     d = load(code)
@@ -154,18 +155,20 @@ for code, name in {**MAIN, **EXTRA}.items():
         for r in f.itertuples():
             h, a = str(r.HomeTeam).strip(), str(r.AwayTeam).strip()
             day = pd.to_datetime(r.Date, dayfirst=True)
-            if (h, a) in done or not (TODAY <= day <= TODAY + pd.Timedelta(days=UPCOMING_DAYS)):
-                continue  # already played, a past game fixtures.csv still lists, or more than 4 days ahead
+            if (h, a) in done or not (TODAY - pd.Timedelta(days=WAIT_DAYS) <= day <= TODAY + pd.Timedelta(days=UPCOMING_DAYS)):
+                continue  # already graded, an old past game, or more than 4 days ahead
+            waiting = day < TODAY  # played, but football-data has no result for it yet
             for us, them, home in ((h, a, True), (a, h, False)):
                 if us in top and them in bot:
                     odds = getattr(r, "AvgH" if home else "AvgA", np.nan)
                     odds = odds if pd.notna(odds) else getattr(r, "B365H" if home else "B365A", np.nan)
                     games.append({"group": group, "league": name, "date": f"{pd.to_datetime(r.Date, dayfirst=True):%Y-%m-%d}", "time": str(r.Time) if pd.notna(r.Time) and str(r.Time) not in ("", "nan") else None,
                                   "match": f"{h} v {a}", "team": us, "opponent": them, "side": "H" if home else "A",
-                                  "pos_now": pos(order, us), "opp_pos_now": pos(order, them), "pos_then": None, "opp_pos_then": None,
-                                  "today_table": True, "match_day_table": False,
+                                  "pos_now": pos(order, us), "opp_pos_now": pos(order, them),
+                                  "pos_then": pos(order, us) if waiting else None, "opp_pos_then": pos(order, them) if waiting else None,
+                                  "today_table": True, "match_day_table": waiting,  # no later result yet, so today's table was the match-day table
                                   "odds": round(float(odds), 2) if pd.notna(odds) else None, "score": None, "result": None,
-                                  "profit": None, "status": "upcoming", "source": r.Source,
+                                  "profit": None, "status": "waiting" if waiting else "upcoming", "source": r.Source,
                                   "date_confirmed": bool(r.Source == "football-data" or r.DateConfirmed is True)})
       leagues.append({"group": group, "league": name, "teams": nteams, "n": n, "played": len(played), "top5": ", ".join(top), "bottom5": ", ".join(bot)})
 
@@ -193,3 +196,4 @@ for grp, lg in lg.groupby("group"):
   print(lg[["league", "teams", "played", "now_bets", "now_wdl", "now_profit", "now_home_profit", "now_away_profit", "then_bets", "then_wdl", "then_profit"]].to_string(index=False))
   print("TOTAL today's table:", lg.now_bets.sum(), round(lg.now_profit.sum(), 2), "| match-day table:", lg.then_bets.sum(), round(lg.then_profit.sum(), 2))
 print("upcoming:", g[g.status == "upcoming"].groupby("group").size().to_dict())
+print("waiting for result:", g[g.status == "waiting"][["group", "date", "match", "team"]].to_string(index=False))
