@@ -11,11 +11,29 @@
   },
   {
    "team": "Brentford",
+   "player": "Ajer",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Illness - 75% chance of playing",
+   "share_of_team_minutes_pct": 8.6,
+   "share_of_team_xgi_pct": 3.9
+  },
+  {
+   "team": "Brentford",
+   "player": "Yarmoliuk",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Concussion - 75% chance of playing",
+   "share_of_team_minutes_pct": 3.7,
+   "share_of_team_xgi_pct": 2.7
+  },
+  {
+   "team": "Brentford",
    "player": "Hickey",
    "status": "Injured",
    "chance": 0,
    "news": "Hamstring injury - Expected back 19 Dec",
-   "share_of_team_minutes_pct": 2.6,
+   "share_of_team_minutes_pct": 2.4,
    "share_of_team_xgi_pct": 0.4
   },
   {
@@ -24,8 +42,8 @@
    "status": "Injured",
    "chance": 0,
    "news": "Knock - Unknown return date",
-   "share_of_team_minutes_pct": 2.2,
-   "share_of_team_xgi_pct": 1.6
+   "share_of_team_minutes_pct": 2.0,
+   "share_of_team_xgi_pct": 1.5
   },
   {
    "team": "Brighton",
@@ -60,8 +78,8 @@
    "status": "Injured",
    "chance": 0,
    "news": "Thigh injury - Unknown return date",
-   "share_of_team_minutes_pct": 3.8,
-   "share_of_team_xgi_pct": 10.3
+   "share_of_team_minutes_pct": 3.5,
+   "share_of_team_xgi_pct": 9.7
   },
   {
    "team": "Chelsea",
@@ -69,17 +87,8 @@
    "status": "Injured",
    "chance": 0,
    "news": "Back injury - Unknown return date",
-   "share_of_team_minutes_pct": 3.0,
+   "share_of_team_minutes_pct": 2.8,
    "share_of_team_xgi_pct": 0.7
-  },
-  {
-   "team": "Chelsea",
-   "player": "James",
-   "status": "Injured",
-   "chance": 0,
-   "news": "Knee injury - Unknown return date",
-   "share_of_team_minutes_pct": 2.1,
-   "share_of_team_xgi_pct": 1.8
   },
   {
    "team": "Coventry",
@@ -119,21 +128,12 @@
   },
   {
    "team": "Fulham",
-   "player": "Bassey",
-   "status": "Suspended",
-   "chance": 0,
-   "news": "Suspended until 19 Dec",
-   "share_of_team_minutes_pct": 9.1,
-   "share_of_team_xgi_pct": 1.9
-  },
-  {
-   "team": "Fulham",
    "player": "King",
    "status": "Injured",
    "chance": 0,
    "news": "Ankle injury - Expected back 16 Jan",
-   "share_of_team_minutes_pct": 7.7,
-   "share_of_team_xgi_pct": 11.4
+   "share_of_team_minutes_pct": 7.2,
+   "share_of_team_xgi_pct": 10.4
   },
   {
    "team": "Fulham",
@@ -141,8 +141,8 @@
    "status": "Injured",
    "chance": 0,
    "news": "Groin injury - Expected back 16 Jan",
-   "share_of_team_minutes_pct": 5.8,
-   "share_of_team_xgi_pct": 11.7
+   "share_of_team_minutes_pct": 5.4,
+   "share_of_team_xgi_pct": 10.7
   },
   {
    "team": "Fulham",
@@ -150,8 +150,8 @@
    "status": "Injured",
    "chance": 0,
    "news": "Thigh injury - Unknown return date",
-   "share_of_team_minutes_pct": 2.9,
-   "share_of_team_xgi_pct": 3.0
+   "share_of_team_minutes_pct": 2.7,
+   "share_of_team_xgi_pct": 2.7
   },
   {
    "team": "Hull",
@@ -177,17 +177,8 @@
    "status": "Injured",
    "chance": 0,
    "news": "Hamstring injury - Unknown return date",
-   "share_of_team_minutes_pct": 6.3,
-   "share_of_team_xgi_pct": 1.8
-  },
-  {
-   "team": "Leeds",
-   "player": "Stach",
-   "status": "Doubtful",
-   "chance": 75,
-   "news": "Hip injury - 75% chance of playing",
-   "share_of_team_minutes_pct": 5.6,
-   "share_of_team_xgi_pct": 7.6
+   "share_of_team_minutes_pct": 5.9,
+   "share_of_team_xgi_pct": 1.7
   },
   {
    "team": "Leeds",
@@ -195,8 +186,8 @@
    "status": "Injured",
    "chance": 0,
    "news": "Thigh injury - Expected back 1 Jan",
-   "share_of_team_minutes_pct": 5.3,
-   "share_of_team_xgi_pct": 7.1
+   "share_of_team_minutes_pct": 5.0,
+   "share_of_team_xgi_pct": 6.7
   },
   {
    "team": "Leeds",
@@ -204,8 +195,8 @@
    "status": "Injured",
    "chance": 0,
    "news": "Foot injury - Unknown return date",
-   "share_of_team_minutes_pct": 2.7,
-   "share_of_team_xgi_pct": 1.0
+   "share_of_team_minutes_pct": 2.6,
+   "share_of_team_xgi_pct": 0.9
   },
   {
    "team": "Liverpool",
@@ -213,26 +204,8 @@
    "status": "Doubtful",
    "chance": 50,
    "news": "Knee injury - 50% chance of playing",
-   "share_of_team_minutes_pct": 9.2,
-   "share_of_team_xgi_pct": 3.1
-  },
-  {
-   "team": "Liverpool",
-   "player": "Mac Allister",
-   "status": "Suspended",
-   "chance": 0,
-   "news": "Suspended until 19 Dec",
-   "share_of_team_minutes_pct": 7.3,
-   "share_of_team_xgi_pct": 6.6
-  },
-  {
-   "team": "Liverpool",
-   "player": "Barcola",
-   "status": "Suspended",
-   "chance": 0,
-   "news": "Suspended until 19 Dec",
-   "share_of_team_minutes_pct": 5.9,
-   "share_of_team_xgi_pct": 10.8
+   "share_of_team_minutes_pct": 8.6,
+   "share_of_team_xgi_pct": 2.8
   },
   {
    "team": "Liverpool",
@@ -240,8 +213,8 @@
    "status": "Injured",
    "chance": 0,
    "news": "Foot injury - Unknown return date",
-   "share_of_team_minutes_pct": 2.5,
-   "share_of_team_xgi_pct": 0.8
+   "share_of_team_minutes_pct": 2.3,
+   "share_of_team_xgi_pct": 0.7
   },
   {
    "team": "Man United",
@@ -281,21 +254,21 @@
   },
   {
    "team": "Newcastle",
-   "player": "Dedi\u0107",
-   "status": "Suspended",
-   "chance": 0,
-   "news": "Suspended until 19 Dec",
-   "share_of_team_minutes_pct": 5.8,
-   "share_of_team_xgi_pct": 2.1
-  },
-  {
-   "team": "Newcastle",
-   "player": "Steur",
+   "player": "Willock",
    "status": "Doubtful",
    "chance": 75,
    "news": "Illness - 75% chance of playing",
-   "share_of_team_minutes_pct": 2.7,
-   "share_of_team_xgi_pct": 0.7
+   "share_of_team_minutes_pct": 5.7,
+   "share_of_team_xgi_pct": 10.3
+  },
+  {
+   "team": "Newcastle",
+   "player": "Elanga",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Illness - 75% chance of playing",
+   "share_of_team_minutes_pct": 4.3,
+   "share_of_team_xgi_pct": 7.0
   },
   {
    "team": "Nott'm Forest",
@@ -391,7 +364,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 12 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 13 Dec 2026"
   },
   {
    "label": "fpl.py",

@@ -16,7 +16,7 @@
    "team": "Brighton",
    "attack": 0.14,
    "defence": 0.182,
-   "overall": 0.322
+   "overall": 0.321
   },
   {
    "team": "Liverpool",
@@ -32,7 +32,7 @@
   },
   {
    "team": "Brentford",
-   "attack": 0.123,
+   "attack": 0.122,
    "defence": 0.028,
    "overall": 0.15
   },
@@ -56,7 +56,7 @@
   },
   {
    "team": "Aston Villa",
-   "attack": 0.081,
+   "attack": 0.08,
    "defence": -0.068,
    "overall": 0.013
   },
@@ -86,9 +86,9 @@
   },
   {
    "team": "Hull",
-   "attack": -0.157,
+   "attack": -0.158,
    "defence": 0.056,
-   "overall": -0.101
+   "overall": -0.102
   },
   {
    "team": "Everton",
