@@ -1719,12 +1719,11 @@
    "match_day_table": true,
    "odds": 1.92,
    "score": null,
-   "result": "L",
-   "profit": -1.0,
-   "status": "played",
+   "result": null,
+   "profit": null,
+   "status": "waiting",
    "source": "football-data",
-   "date_confirmed": true,
-   "manual": "Sevilla lost (reported by you, 14 Dec); score not known yet"
+   "date_confirmed": true
   },
   {
    "group": "top2",
@@ -1743,12 +1742,11 @@
    "match_day_table": true,
    "odds": 1.92,
    "score": null,
-   "result": "L",
-   "profit": -1.0,
-   "status": "played",
+   "result": null,
+   "profit": null,
+   "status": "waiting",
    "source": "football-data",
-   "date_confirmed": true,
-   "manual": "Sevilla lost (reported by you, 14 Dec); score not known yet"
+   "date_confirmed": true
   },
   {
    "group": "noeng",
@@ -1767,12 +1765,11 @@
    "match_day_table": true,
    "odds": 1.92,
    "score": null,
-   "result": "L",
-   "profit": -1.0,
-   "status": "played",
+   "result": null,
+   "profit": null,
+   "status": "waiting",
    "source": "football-data",
-   "date_confirmed": true,
-   "manual": "Sevilla lost (reported by you, 14 Dec); score not known yet"
+   "date_confirmed": true
   },
   {
    "group": "mix18",
@@ -1791,12 +1788,11 @@
    "match_day_table": true,
    "odds": 1.92,
    "score": null,
-   "result": "L",
-   "profit": -1.0,
-   "status": "played",
+   "result": null,
+   "profit": null,
+   "status": "waiting",
    "source": "football-data",
-   "date_confirmed": true,
-   "manual": "Sevilla lost (reported by you, 14 Dec); score not known yet"
+   "date_confirmed": true
   },
   {
    "group": "top5",
