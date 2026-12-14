@@ -110,7 +110,13 @@ TODAY = pd.Timestamp.now("UTC").tz_localize(None).normalize()
 UPCOMING_DAYS = 4  # upcoming games: today and the next 4 days
 WAIT_DAYS = 7  # past games still without a result stay listed as waiting this long
 games, leagues = [], []
-graded = set()  # (league, "Home v Away") of every game with a result
+graded = {}  # (league, "Home v Away") -> dates of every meeting with a result (teams can meet 3-4 times a season)
+NEAR = pd.Timedelta(days=3)  # a result within 3 days of the fixture date is that fixture (kick-off moved a day or two)
+
+
+def has_result(dates, day):
+    return any(abs(d - day) <= NEAR for d in dates)
+
 for code, name in {**MAIN, **EXTRA}.items():
     d = load(code)
     if d is None:
@@ -118,7 +124,8 @@ for code, name in {**MAIN, **EXTRA}.items():
     played = d[d.hg.notna() & d.ag.notna()].reset_index(drop=True)
     if len(played) < 20:
         continue
-    graded |= {(name, f"{h} v {a}") for h, a in zip(played.home, played.away)}
+    for h, a, dt in zip(played.home, played.away, played.date):
+        graded.setdefault((name, f"{h} v {a}"), []).append(dt)
     order, pl = table(played)
     nteams = len(order)
     tables_then = {}
@@ -153,11 +160,11 @@ for code, name in {**MAIN, **EXTRA}.items():
       # upcoming, by today's table
       if True:
         f = fx[fx.Div == code]
-        done = set(zip(played.home, played.away))
+
         for r in f.itertuples():
             h, a = str(r.HomeTeam).strip(), str(r.AwayTeam).strip()
             day = pd.to_datetime(r.Date, dayfirst=True)
-            if (h, a) in done or not (TODAY - pd.Timedelta(days=WAIT_DAYS) <= day <= TODAY + pd.Timedelta(days=UPCOMING_DAYS)):
+            if has_result(graded.get((name, f"{h} v {a}"), []), day) or not (TODAY - pd.Timedelta(days=WAIT_DAYS) <= day <= TODAY + pd.Timedelta(days=UPCOMING_DAYS)):
                 continue  # already graded, an old past game, or more than 4 days ahead
             waiting = day < TODAY  # played, but football-data has no result for it yet
             for us, them, home in ((h, a, True), (a, h, False)):
@@ -179,21 +186,33 @@ for code, name in {**MAIN, **EXTRA}.items():
 LEDGER = os.path.join(HERE, "data", "tb_waiting.json")
 old = json.load(open(LEDGER)) if os.path.exists(LEDGER) else []
 seen = {(r["group"], r["league"], r["match"]) for r in games}
-games += [r for r in old if (r["group"], r["league"], r["match"]) not in seen and (r["league"], r["match"]) not in graded]
+games += [r for r in old if (r["group"], r["league"], r["match"]) not in seen
+          and not has_result(graded.get((r["league"], r["match"]), []), pd.Timestamp(r["date"]))]
 waiting = [r for r in games if r["status"] == "waiting"]
 json.dump(waiting, open(LEDGER, "w"), indent=1, default=float)
-# Results from API-Football (data/api_results.csv, written by results_api.py) for games football-data has not
-# posted yet. They count at once and are marked; once football-data has the game, its own result is used.
-APIRES = os.path.join(HERE, "data", "api_results.csv")
-if os.path.exists(APIRES):
-    api = {(r.league, r.match): r for r in pd.read_csv(APIRES).itertuples()}
+# Results for games football-data has not posted yet, from API-Football (data/api_results.csv, results_api.py)
+# and TheSportsDB (data/free_results.csv, results_free.py). They count at once and are marked with their source;
+# once football-data has the game, its own result is used. A game a source reports as postponed or cancelled
+# is shown as such and counts for nothing until it is played.
+for path, src in (("api_results.csv", "API-Football"), ("free_results.csv", "TheSportsDB")):
+    f = os.path.join(HERE, "data", path)
+    if not os.path.exists(f):
+        continue
+    found = {(r.league, r.match): r for r in pd.read_csv(f, dtype=str).fillna("").itertuples()}
     for r in waiting:
-        m = api.get((r["league"], r["match"]))
-        if m is None:
+        m = found.get((r["league"], r["match"]))
+        if m is None or r["status"] != "waiting":
             continue
-        gf, ga = (m.hg, m.ag) if r["side"] == "H" else (m.ag, m.hg)
+        st = getattr(m, "status", "FT")
+        if st in ("PST", "CANC", "ABD", "Postponed", "Cancelled", "Abandoned"):
+            r.update(status="postponed", manual=src)
+            continue
+        if m.hg == "" or m.ag == "":
+            continue
+        hg, ag = int(float(m.hg)), int(float(m.ag))
+        gf, ga = (hg, ag) if r["side"] == "H" else (ag, hg)
         res = "W" if gf > ga else "D" if gf == ga else "L"
-        r.update(status="played", result=res, score=f"{int(m.hg)}-{int(m.ag)}", manual="API-Football",
+        r.update(status="played", result=res, score=f"{hg}-{ag}", manual=src,
                  profit=(round(r["odds"] - 1, 2) if res == "W" else -1.0) if r["odds"] else None)
 g = pd.DataFrame(games)
 for L in leagues:

@@ -1,0 +1,111 @@
+"""Results for games football-data.co.uk has not posted yet, from TheSportsDB's free API (key 123).
+
+Reads data/tb_waiting.json (played qualifying games still without a result) and looks each game up by
+team names and date (searchevents.php?e=Home_vs_Away&d=YYYY-MM-DD). TheSportsDB uses full club names
+and we use football-data's short ones, so several spellings are tried. Writes data/free_results.csv:
+league, match, home goals, away goals, status (FT, AET, PEN = finished; PST = postponed; CANC/ABD),
+the event as TheSportsDB names it, and its id. topbottom_page.py uses finished results until
+football-data has the game, and marks postponed games. Kept separate from results_api.py (API-Football).
+"""
+import csv, difflib, json, os, re, time, unicodedata, urllib.parse, urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+WAIT = os.path.join(HERE, "data", "tb_waiting.json")
+OUT = os.path.join(HERE, "data", "free_results.csv")
+BASE = "https://www.thesportsdb.com/api/v1/json/123/searchevents.php"
+DONE = {"FT", "AET", "PEN", "Match Finished"}
+KEEP = DONE | {"PST", "CANC", "ABD", "Postponed", "Cancelled", "Abandoned"}
+# football-data short name -> TheSportsDB name, where the two differ too much to guess
+NAMES = {"Man United": "Manchester United", "Man City": "Manchester City", "Nott'm Forest": "Nottingham Forest",
+         "Wolves": "Wolverhampton Wanderers", "Sheffield United": "Sheffield United", "Sheffield Weds": "Sheffield Wednesday",
+         "QPR": "Queens Park Rangers", "Ath Madrid": "Atletico Madrid", "Ath Bilbao": "Athletic Bilbao",
+         "Sociedad": "Real Sociedad", "Betis": "Real Betis", "Espanol": "Espanyol", "Vallecano": "Rayo Vallecano",
+         "Celta": "Celta Vigo", "Alaves": "Deportivo Alaves", "La Coruna": "Deportivo de La Coruna",
+         "Santander": "Racing Santander", "Inter": "Inter Milan", "Milan": "AC Milan", "Roma": "AS Roma",
+         "Paris SG": "Paris Saint-Germain", "Sp Lisbon": "Sporting CP", "Bayern Munich": "Bayern Munich",
+         "M'gladbach": "Borussia Monchengladbach", "Dortmund": "Borussia Dortmund", "Leverkusen": "Bayer Leverkusen",
+         "Ein Frankfurt": "Eintracht Frankfurt", "PSV Eindhoven": "PSV Eindhoven", "St. Gilloise": "Union Saint-Gilloise",
+         "Wolfsberger AC": "Wolfsberger AC", "Salzburg": "Red Bull Salzburg", "Oxford": "Oxford United", "FC Voluntari": "Voluntari", "FC Botosani": "FC Botosani", "Volos NFC": "Volos"}
+
+
+def plain(s):
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+
+
+def ask(e, day):
+    url = BASE + "?" + urllib.parse.urlencode({"e": e, "d": day})
+    for attempt in range(4):
+        try:
+            time.sleep(2.2)  # the free key allows about 30 requests a minute
+            return json.load(urllib.request.urlopen(url, timeout=60)).get("event") or []
+        except Exception:
+            time.sleep(5 * (attempt + 1))
+    return []
+
+
+def words(s):
+    return set(re.sub(r"[^a-z0-9]+", " ", plain(s).lower()).split()) - {"fc", "cf", "ac", "sc", "afc", "the", "de", "nfc"}
+
+
+def same(ours, theirs):
+    """True if a word of our name and a word of theirs match, allowing spelling differences (Olympiakos/Olympiacos)."""
+    mine = words(NAMES.get(ours, ours)) | words(ours)
+    return any(x == y or (len(x) > 3 and len(y) > 3 and difflib.SequenceMatcher(None, x, y).ratio() >= 0.8)
+               for x in mine for y in words(theirs))
+
+
+def find(home, away, day):
+    tries = []
+    for h in (NAMES.get(home, home), home):
+        for a in (NAMES.get(away, away), away):
+            tries.append(f"{h} vs {a}")
+    tries += [NAMES.get(home, home), home, home.split()[0]]  # home team alone, the away team is checked below
+    seen = set()
+    for t in tries:
+        t = plain(t).replace(" ", "_")
+        if t in seen:
+            continue
+        seen.add(t)
+        for ev in ask(t, day):
+            if ev.get("dateEvent") == day and same(home, ev.get("strHomeTeam", "")) and same(away, ev.get("strAwayTeam", "")):
+                return ev
+    return None
+
+
+def main():
+    waiting = json.load(open(WAIT)) if os.path.exists(WAIT) else []
+    games = {}
+    for r in waiting:
+        games[(r["league"], r["match"])] = r["date"]
+    old = {(r["league"], r["match"]): r for r in csv.DictReader(open(OUT))} if os.path.exists(OUT) else {}
+    found = {k: v for k, v in old.items() if k in games and v["status"] in DONE}  # finished results never change
+    missing = []
+    for (league, match), day in sorted(games.items(), key=lambda x: x[1]):
+        if (league, match) in found:
+            continue
+        home, away = match.split(" v ", 1)
+        ev = find(home, away, day)
+        if ev is None:
+            missing.append(f"{match} ({day})")
+            continue
+        st = ev.get("strStatus") or ""
+        if st not in KEEP:
+            missing.append(f"{match} ({day}, {st or 'no status'})")
+            continue
+        found[(league, match)] = {"league": league, "match": match, "hg": ev.get("intHomeScore") or "",
+                                  "ag": ev.get("intAwayScore") or "", "status": st,
+                                  "source_event": ev.get("strEvent"), "source_id": ev.get("idEvent")}
+    with open(OUT, "w", newline="") as fh:
+        w = csv.DictWriter(fh, ["league", "match", "hg", "ag", "status", "source_event", "source_id"])
+        w.writeheader()
+        w.writerows(found.values())
+    fin = [v for v in found.values() if v["status"] in DONE]
+    pst = [v for v in found.values() if v["status"] not in DONE]
+    print(f"TheSportsDB: {len(fin)} of {len(games)} waiting games have a result"
+          + (f"; postponed or cancelled: {', '.join(v['match'] + ' (' + v['status'] + ')' for v in pst)}" if pst else ""))
+    if missing:
+        print("TheSportsDB: not found: " + "; ".join(missing))
+
+
+if __name__ == "__main__":
+    main()
