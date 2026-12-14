@@ -1,21 +1,21 @@
 team,missing_attack_pct,missing_defence_pct,form_ratio,attack_mult,concede_mult,key_absentees
-Sunderland,41.0,20.0,0.95,0.793,1.04,Sadiki (75%); Reinildo (75%); E.Le Fée (out); Xhaka (out); Meunier (out); Brobbey (75%)
+Sunderland,32.7,6.5,1.07,0.84,1.013,Sadiki (75%); E.Le Fée (out); Xhaka (out); Isidor (75%); Talbi (75%); Ballard (out)
 Fulham,26.9,5.8,0.69,0.85,1.012,King (out); Bobb (out); Sessegnon (out)
-Chelsea,16.7,11.4,0.9,0.912,1.023,João Pedro (out); Hato (out)
-Arsenal,11.6,0.0,0.47,0.916,1.0,Saka (out)
-Coventry,12.7,1.4,0.78,0.926,1.003,Yirenkyi (75%); Awoniyi (out); Amenda (75%)
-Brighton,8.6,11.2,0.52,0.933,1.022,Dunk (out); Andrés (out); Yalcouyé (out)
-Nott'm Forest,11.0,0.0,0.79,0.935,1.0,McAtee (out); Igor Jesus (75%)
+Chelsea,17.3,11.4,0.9,0.909,1.023,Caicedo (75%); João Pedro (out); Hato (out)
+Nott'm Forest,16.0,16.6,0.96,0.918,1.033,Murillo (out); McAtee (out); Igor Jesus (75%)
+Arsenal,10.3,0.0,0.66,0.932,1.0,Saka (out)
+Coventry,11.3,0.0,0.87,0.937,1.0,Awoniyi (out)
 Hull,11.0,1.0,0.89,0.939,1.002,Stroud (out); Iroegbunam (out)
-Man United,6.6,19.8,0.65,0.95,1.04,Mainoo (75%); Martinez (25%); Yoro (out); Rashford (75%)
 Tottenham,6.1,0.0,0.71,0.955,1.0,Sávio (out)
+Man United,6.9,19.5,0.8,0.956,1.039,Cunha (75%); Martinez (25%); Yoro (out)
+Brighton,5.3,10.3,0.71,0.959,1.021,Dunk (out); Yalcouyé (out)
 Leeds,7.6,0.0,0.96,0.96,1.0,Okafor (out); Aaronson (out)
 Brentford,7.5,21.1,1.13,0.969,1.042,Ajer (75%); Yarmoliuk (75%); Hickey (out); Schuster (out)
-Crystal Palace,2.0,5.5,0.69,0.975,1.011,Mitchell (75%)
-Everton,0.3,0.0,0.53,0.975,1.0,None
 Newcastle,4.5,2.9,1.01,0.978,1.006,Willock (75%); Elanga (75%)
 Ipswich,1.7,1.5,0.74,0.978,1.003,Palacios (out)
-Aston Villa,0.0,0.0,0.58,0.979,1.0,None
+Everton,0.3,0.0,0.68,0.982,1.0,None
+Crystal Palace,1.7,5.9,0.87,0.985,1.012,Mitchell (75%); Mingueza (75%)
 Liverpool,2.1,9.4,0.94,0.986,1.019,Virgil (50%); Gravenberch (out)
-Bournemouth,0.0,0.3,0.8,0.99,1.001,None
+Aston Villa,1.7,4.5,0.9,0.987,1.009,Lindelöf (75%); Goretzka (75%)
 Man City,0.2,0.0,0.85,0.991,1.0,None
+Bournemouth,0.0,0.3,0.95,0.998,1.001,None

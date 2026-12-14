@@ -6,8 +6,26 @@
    "status": "Injured",
    "chance": 0,
    "news": "Thigh injury - Expected back 27 Dec",
-   "share_of_team_minutes_pct": 4.3,
-   "share_of_team_xgi_pct": 11.4
+   "share_of_team_minutes_pct": 4.0,
+   "share_of_team_xgi_pct": 10.1
+  },
+  {
+   "team": "Aston Villa",
+   "player": "Lindel\u00f6f",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Hamstring injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 8.3,
+   "share_of_team_xgi_pct": 2.3
+  },
+  {
+   "team": "Aston Villa",
+   "player": "Goretzka",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Unspecified injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 2.1,
+   "share_of_team_xgi_pct": 3.0
   },
   {
    "team": "Brentford",
@@ -51,17 +69,8 @@
    "status": "Injured",
    "chance": 0,
    "news": "Hip injury - Unknown return date",
-   "share_of_team_minutes_pct": 6.1,
+   "share_of_team_minutes_pct": 5.7,
    "share_of_team_xgi_pct": 0.6
-  },
-  {
-   "team": "Brighton",
-   "player": "Andr\u00e9s",
-   "status": "Suspended",
-   "chance": 0,
-   "news": "Suspended until 20 Dec",
-   "share_of_team_minutes_pct": 5.9,
-   "share_of_team_xgi_pct": 2.7
   },
   {
    "team": "Brighton",
@@ -69,8 +78,17 @@
    "status": "Injured",
    "chance": 0,
    "news": "Knee injury - Unknown return date",
-   "share_of_team_minutes_pct": 2.3,
-   "share_of_team_xgi_pct": 5.0
+   "share_of_team_minutes_pct": 2.2,
+   "share_of_team_xgi_pct": 4.6
+  },
+  {
+   "team": "Chelsea",
+   "player": "Caicedo",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Back injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 5.5,
+   "share_of_team_xgi_pct": 2.5
   },
   {
    "team": "Chelsea",
@@ -92,30 +110,12 @@
   },
   {
    "team": "Coventry",
-   "player": "Yirenkyi",
-   "status": "Doubtful",
-   "chance": 75,
-   "news": "Unspecified injury - 75% chance of playing",
-   "share_of_team_minutes_pct": 4.7,
-   "share_of_team_xgi_pct": 1.4
-  },
-  {
-   "team": "Coventry",
    "player": "Awoniyi",
    "status": "Injured",
    "chance": 0,
    "news": "Ankle injury - Unknown return date",
-   "share_of_team_minutes_pct": 3.5,
-   "share_of_team_xgi_pct": 11.9
-  },
-  {
-   "team": "Coventry",
-   "player": "Amenda",
-   "status": "Doubtful",
-   "chance": 75,
-   "news": "Calf injury - 75% chance of playing",
-   "share_of_team_minutes_pct": 2.6,
-   "share_of_team_xgi_pct": 1.7
+   "share_of_team_minutes_pct": 3.3,
+   "share_of_team_xgi_pct": 11.3
   },
   {
    "team": "Crystal Palace",
@@ -123,8 +123,17 @@
    "status": "Doubtful",
    "chance": 75,
    "news": "Knee injury - 75% chance of playing",
-   "share_of_team_minutes_pct": 8.1,
-   "share_of_team_xgi_pct": 6.5
+   "share_of_team_minutes_pct": 7.5,
+   "share_of_team_xgi_pct": 6.0
+  },
+  {
+   "team": "Crystal Palace",
+   "player": "Mingueza",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Unspecified injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 2.7,
+   "share_of_team_xgi_pct": 0.7
   },
   {
    "team": "Fulham",
@@ -218,12 +227,12 @@
   },
   {
    "team": "Man United",
-   "player": "Mainoo",
+   "player": "Cunha",
    "status": "Doubtful",
    "chance": 75,
-   "news": "Illness - 75% chance of playing",
-   "share_of_team_minutes_pct": 6.1,
-   "share_of_team_xgi_pct": 3.3
+   "news": "Unspecified injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 5.9,
+   "share_of_team_xgi_pct": 8.8
   },
   {
    "team": "Man United",
@@ -231,8 +240,8 @@
    "status": "Doubtful",
    "chance": 25,
    "news": "Unspecified injury - 25% chance of playing",
-   "share_of_team_minutes_pct": 5.8,
-   "share_of_team_xgi_pct": 2.9
+   "share_of_team_minutes_pct": 5.4,
+   "share_of_team_xgi_pct": 2.6
   },
   {
    "team": "Man United",
@@ -240,17 +249,8 @@
    "status": "Injured",
    "chance": 0,
    "news": "Hamstring injury - Unknown return date",
-   "share_of_team_minutes_pct": 4.6,
-   "share_of_team_xgi_pct": 1.4
-  },
-  {
-   "team": "Man United",
-   "player": "Rashford",
-   "status": "Doubtful",
-   "chance": 75,
-   "news": "Hip injury - 75% chance of playing",
-   "share_of_team_minutes_pct": 2.6,
-   "share_of_team_xgi_pct": 3.0
+   "share_of_team_minutes_pct": 4.3,
+   "share_of_team_xgi_pct": 1.3
   },
   {
    "team": "Newcastle",
@@ -272,12 +272,21 @@
   },
   {
    "team": "Nott'm Forest",
+   "player": "Murillo",
+   "status": "Suspended",
+   "chance": 0,
+   "news": "Suspended until 27 Dec",
+   "share_of_team_minutes_pct": 9.1,
+   "share_of_team_xgi_pct": 5.8
+  },
+  {
+   "team": "Nott'm Forest",
    "player": "McAtee",
    "status": "Injured",
    "chance": 0,
    "news": "Hamstring injury - Expected back 2 Jan",
-   "share_of_team_minutes_pct": 7.2,
-   "share_of_team_xgi_pct": 9.3
+   "share_of_team_minutes_pct": 6.7,
+   "share_of_team_xgi_pct": 8.7
   },
   {
    "team": "Nott'm Forest",
@@ -285,8 +294,8 @@
    "status": "Doubtful",
    "chance": 75,
    "news": "Illness - 75% chance of playing",
-   "share_of_team_minutes_pct": 3.8,
-   "share_of_team_xgi_pct": 6.6
+   "share_of_team_minutes_pct": 3.5,
+   "share_of_team_xgi_pct": 6.1
   },
   {
    "team": "Tottenham",
@@ -303,17 +312,8 @@
    "status": "Doubtful",
    "chance": 75,
    "news": "Calf injury - 75% chance of playing",
-   "share_of_team_minutes_pct": 8.7,
-   "share_of_team_xgi_pct": 4.1
-  },
-  {
-   "team": "Sunderland",
-   "player": "Reinildo",
-   "status": "Doubtful",
-   "chance": 75,
-   "news": "Unspecified injury - 75% chance of playing",
-   "share_of_team_minutes_pct": 8.4,
-   "share_of_team_xgi_pct": 1.5
+   "share_of_team_minutes_pct": 8.2,
+   "share_of_team_xgi_pct": 3.6
   },
   {
    "team": "Sunderland",
@@ -321,8 +321,8 @@
    "status": "Injured",
    "chance": 0,
    "news": "Knee injury - Unknown return date",
-   "share_of_team_minutes_pct": 7.5,
-   "share_of_team_xgi_pct": 21.7
+   "share_of_team_minutes_pct": 7.0,
+   "share_of_team_xgi_pct": 19.3
   },
   {
    "team": "Sunderland",
@@ -330,26 +330,26 @@
    "status": "Injured",
    "chance": 0,
    "news": "Calf injury - Unknown return date",
-   "share_of_team_minutes_pct": 5.9,
-   "share_of_team_xgi_pct": 7.2
+   "share_of_team_minutes_pct": 5.5,
+   "share_of_team_xgi_pct": 6.4
   },
   {
    "team": "Sunderland",
-   "player": "Meunier",
-   "status": "Suspended",
-   "chance": 0,
-   "news": "Suspended until 20 Dec",
-   "share_of_team_minutes_pct": 4.6,
-   "share_of_team_xgi_pct": 4.2
-  },
-  {
-   "team": "Sunderland",
-   "player": "Brobbey",
+   "player": "Isidor",
    "status": "Doubtful",
    "chance": 75,
-   "news": "Muscular injury - 75% chance of playing",
-   "share_of_team_minutes_pct": 4.5,
-   "share_of_team_xgi_pct": 15.8
+   "news": "Hamstring injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 4.3,
+   "share_of_team_xgi_pct": 12.8
+  },
+  {
+   "team": "Sunderland",
+   "player": "Talbi",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Hamstring injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 3.4,
+   "share_of_team_xgi_pct": 3.3
   },
   {
    "team": "Sunderland",
@@ -357,14 +357,14 @@
    "status": "Injured",
    "chance": 0,
    "news": "Hamstring injury - Unknown return date",
-   "share_of_team_minutes_pct": 3.3,
-   "share_of_team_xgi_pct": 1.7
+   "share_of_team_minutes_pct": 3.1,
+   "share_of_team_xgi_pct": 1.5
   }
  ],
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 13 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 14 Dec 2026"
   },
   {
    "label": "fpl.py",
