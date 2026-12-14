@@ -182,6 +182,19 @@ seen = {(r["group"], r["league"], r["match"]) for r in games}
 games += [r for r in old if (r["group"], r["league"], r["match"]) not in seen and (r["league"], r["match"]) not in graded]
 waiting = [r for r in games if r["status"] == "waiting"]
 json.dump(waiting, open(LEDGER, "w"), indent=1, default=float)
+# Results entered by hand (data/manual_results.csv: league, match, winner H/D/A, score or blank, note) for games
+# football-data has not posted yet. They count at once and are marked "manual"; once football-data has the game,
+# its own result is used and the manual line is ignored (the game is no longer waiting).
+MANUAL = os.path.join(HERE, "data", "manual_results.csv")
+if os.path.exists(MANUAL):
+    man = {(r.league, r.match): r for r in pd.read_csv(MANUAL, dtype=str).fillna("").itertuples()}
+    for r in waiting:
+        m = man.get((r["league"], r["match"]))
+        if m is None:
+            continue
+        res = "D" if m.winner == "D" else "W" if m.winner == r["side"] else "L"
+        r.update(status="played", result=res, score=m.score or None, manual=m.note or "entered by hand",
+                 profit=(round(r["odds"] - 1, 2) if res == "W" else -1.0) if r["odds"] else None)
 g = pd.DataFrame(games)
 for L in leagues:
     for key, col in (("now", "today_table"), ("then", "match_day_table")):
