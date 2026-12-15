@@ -110,6 +110,7 @@ TODAY = pd.Timestamp.now("UTC").tz_localize(None).normalize()
 UPCOMING_DAYS = 4  # upcoming games: today and the next 4 days
 WAIT_DAYS = 7  # past games still without a result stay listed as waiting this long
 games, leagues = [], []
+scores = {}  # (league, "Home v Away") -> [(date, home goals, away goals)], for the frozen bet list
 graded = {}  # (league, "Home v Away") -> dates of every meeting with a result (teams can meet 3-4 times a season)
 NEAR = pd.Timedelta(days=3)  # a result within 3 days of the fixture date is that fixture (kick-off moved a day or two)
 
@@ -124,8 +125,9 @@ for code, name in {**MAIN, **EXTRA}.items():
     played = d[d.hg.notna() & d.ag.notna()].reset_index(drop=True)
     if len(played) < 20:
         continue
-    for h, a, dt in zip(played.home, played.away, played.date):
+    for h, a, dt, hg, ag in zip(played.home, played.away, played.date, played.hg, played.ag):
         graded.setdefault((name, f"{h} v {a}"), []).append(dt)
+        scores.setdefault((name, f"{h} v {a}"), []).append((dt, int(hg), int(ag)))
     order, pl = table(played)
     nteams = len(order)
     tables_then = {}
@@ -214,6 +216,62 @@ for path, src in (("api_results.csv", "API-Football"), ("free_results.csv", "The
         res = "W" if gf > ga else "D" if gf == ga else "L"
         r.update(status="played", result=res, score=f"{hg}-{ag}", manual=src,
                  profit=(round(r["odds"] - 1, 2) if res == "W" else -1.0) if r["odds"] else None)
+
+# Frozen bet list (data/bets_ledger.csv): every qualifying game is written down while it is upcoming, with the
+# positions and odds seen then, and is never taken out afterwards. Until its day it is refreshed each morning
+# (positions and odds can still change); if it stops qualifying before kick-off it is kept, marked as such.
+# From its day on it is frozen and graded from the result. Proof that no bet is dropped later.
+BL = os.path.join(HERE, "data", "bets_ledger.csv")
+COLS = ["group", "league", "date", "time", "match", "team", "opponent", "side", "pos_before", "opp_pos_before", "odds",
+        "first_listed", "last_checked", "status", "score", "result", "profit", "result_source"]
+led = pd.read_csv(BL, dtype=str).fillna("").to_dict("records") if os.path.exists(BL) else []
+key = lambda r: (r["group"], r["league"], r["match"], r["date"], r["team"])
+book = {key(r): r for r in led}
+today = f"{TODAY:%Y-%m-%d}"
+listed = set()
+for r in games:
+    if r["status"] != "upcoming":
+        continue
+    k = key(r)
+    listed.add(k)
+    e = book.setdefault(k, {c: "" for c in COLS} | {"first_listed": today})
+    e.update(group=r["group"], league=r["league"], date=r["date"], time=r["time"] or "", match=r["match"], team=r["team"],
+             opponent=r["opponent"], side=r["side"], pos_before=r["pos_now"], opp_pos_before=r["opp_pos_now"],
+             last_checked=today, status="bet")
+    if r["odds"] is not None:
+        e["odds"] = r["odds"]
+free = {}
+for path, src in (("api_results.csv", "API-Football"), ("free_results.csv", "TheSportsDB")):
+    f = os.path.join(HERE, "data", path)
+    if os.path.exists(f):
+        for m in pd.read_csv(f, dtype=str).fillna("").itertuples():
+            free.setdefault((m.league, m.match), (m, src))
+for k, e in book.items():
+    day = pd.Timestamp(e["date"])
+    if day >= TODAY and k not in listed and e["status"] == "bet":
+        e["status"] = "no longer qualifies (table changed before kick-off)"
+    if e["status"] not in ("bet", "waiting for result", "postponed") or day >= TODAY:
+        continue
+    hit = [s for s in scores.get((e["league"], e["match"]), []) if abs(s[0] - day) <= NEAR]
+    src = "football-data"
+    if not hit and (e["league"], e["match"]) in free:
+        m, src = free[(e["league"], e["match"])]
+        if getattr(m, "status", "FT") in ("PST", "CANC", "ABD"):
+            e.update(status="postponed", result_source=src)
+            continue
+        if m.hg != "" and m.ag != "":
+            hit = [(day, int(float(m.hg)), int(float(m.ag)))]
+    if not hit:
+        e["status"] = "waiting for result"
+        continue
+    _, hg, ag = hit[0]
+    gf, ga = (hg, ag) if e["side"] == "H" else (ag, hg)
+    res = "W" if gf > ga else "D" if gf == ga else "L"
+    odds = float(e["odds"]) if e["odds"] not in ("", None) else None
+    e.update(status="played", score=f"{hg}-{ag}", result=res, result_source=src,
+             profit=(round(odds - 1, 2) if res == "W" else -1.0) if odds else "")
+pd.DataFrame(sorted(book.values(), key=lambda r: (r["date"], r["time"], r["group"], r["league"])), columns=COLS).to_csv(BL, index=False)
+
 g = pd.DataFrame(games)
 for L in leagues:
     for key, col in (("now", "today_table"), ("then", "match_day_table")):

@@ -15,3 +15,4 @@ python3 fixtures_open.py | grep -v "^openfootball fixtures" || true  # next days
 python3 results_free.py || true   # TheSportsDB: results football-data has not posted yet, and postponements
 # python3 results_api.py   # OFF: API-Football does not allow the cloud's shared IPs; to run from the user's own computer
 python3 topbottom_page.py | grep -E "^(==|TOTAL|upcoming:|waiting for result|LATE)" || true # top 5 v bottom 5 page: every league, game by game
+python3 export_excel.py               # output/top_v_bottom_bets.xlsx: every bet by the match-day table, daily and monthly P&L, frozen bet list
