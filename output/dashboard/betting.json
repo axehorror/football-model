@@ -2,39 +2,39 @@
  "rows": [
   {
    "rule": "Model edge over 0%",
-   "bets": 4607,
-   "profit_units": -244.7,
-   "roi": -0.0531
+   "bets": 4610,
+   "profit_units": -241.6,
+   "roi": -0.0524
   },
   {
    "rule": "Model edge over 5%",
-   "bets": 3550,
-   "profit_units": -160.5,
-   "roi": -0.0452
+   "bets": 3559,
+   "profit_units": -159.6,
+   "roi": -0.0448
   },
   {
    "rule": "Model edge over 10%",
-   "bets": 2814,
-   "profit_units": -124.8,
-   "roi": -0.0444
+   "bets": 2816,
+   "profit_units": -120.6,
+   "roi": -0.0428
   },
   {
    "rule": "Model edge over 20%",
-   "bets": 1792,
-   "profit_units": -106.7,
-   "roi": -0.0596
+   "bets": 1793,
+   "profit_units": -108.0,
+   "roi": -0.0602
   },
   {
    "rule": "Back every outcome",
-   "bets": 10680,
-   "profit_units": -498.0,
-   "roi": -0.0466
+   "bets": 10710,
+   "profit_units": -499.8,
+   "roi": -0.0467
   }
  ],
  "meta": [
   {
    "label": "Input",
-   "value": "football-data.co.uk Premier League results, shots, xG (2026/27) and average closing odds, 2014/15 to 2026/27; walk-forward test 11 Aug 2017 to 06 Dec 2026"
+   "value": "football-data.co.uk Premier League results, shots, xG (2026/27) and average closing odds, 2014/15 to 2026/27; walk-forward test 11 Aug 2017 to 14 Dec 2026"
   },
   {
    "label": "model.py",
