@@ -25,7 +25,8 @@ MIN_PLAYED = 8
 SMALL = 15
 GROUPS = {"top5": lambda teams: 3 if teams <= 12 else 5, "top2": lambda teams: 2 if teams <= SMALL else 5,
           "noeng": lambda teams: 2 if teams <= SMALL else 5,
-          "mix18": lambda teams: None if teams <= 10 else 2 if teams < 18 else 5}
+          "mix18": lambda teams: None if teams <= 10 else 2 if teams < 18 else 5,
+          "t5b2": lambda teams: (5, 2), "t2b5": lambda teams: (2, 5)}  # (top n, bottom n): top 5 v bottom 2, top 2 v bottom 5, every league
 NO_ENG = {"England Premier League", "England Championship"}
 LEFT_OUT = {"noeng": NO_ENG, "mix18": NO_ENG}  # third tab: the mixed rule without these; fourth: under 18 teams counts as small, 10 or fewer left out
 MAIN = {"E0": "England Premier League", "E1": "England Championship", "E2": "England League One", "E3": "England League Two",
@@ -111,6 +112,14 @@ UPCOMING_DAYS = 4  # upcoming games: today and the next 4 days
 WAIT_DAYS = 7  # past games still without a result stay listed as waiting this long
 games, leagues = [], []
 scores = {}  # (league, "Home v Away") -> [(date, home goals, away goals)], for the frozen bet list
+unreported = []  # data/tb_unreported.json
+free_ft = []
+for path, src in (("api_results.csv", "API-Football"), ("free_results.csv", "TheSportsDB")):
+    f = os.path.join(HERE, "data", path)
+    if os.path.exists(f):
+        x = pd.read_csv(f, dtype=str).fillna("")
+        free_ft.append(x[(x.status.isin(["FT", "AET", "PEN"]) if "status" in x else True) & (x.hg != "") & (x.ag != "")].assign(src=src))
+free_ft = pd.concat(free_ft).drop_duplicates(["league", "match"]) if free_ft else pd.DataFrame(columns=["league", "match", "hg", "ag", "src"])
 graded = {}  # (league, "Home v Away") -> dates of every meeting with a result (teams can meet 3-4 times a season)
 NEAR = pd.Timedelta(days=3)  # a result within 3 days of the fixture date is that fixture (kick-off moved a day or two)
 
@@ -122,9 +131,35 @@ for code, name in {**MAIN, **EXTRA}.items():
     d = load(code)
     if d is None:
         continue
-    played = d[d.hg.notna() & d.ag.notna()].reset_index(drop=True)
+    played = d[d.hg.notna() & d.ag.notna()].assign(src="")
     if len(played) < 20:
         continue
+    # Results football-data has not posted yet (TheSportsDB, data/free_results.csv), with kick-off time and odds from
+    # the fixture list, count as played: in the bets and in the tables of later days. football-data's own row replaces it.
+    have = {}
+    for h, a, dt in zip(played.home, played.away, played.date):
+        have.setdefault((h, a), []).append(dt)
+    for m in free_ft[free_ft.league == name].itertuples():
+        h, a = m.match.split(" v ")
+        f = fx[(fx.Div == code) & (fx.HomeTeam.astype(str).str.strip() == h) & (fx.AwayTeam.astype(str).str.strip() == a)]
+        if f.empty:
+            continue
+        f = f.iloc[-1]
+        if has_result(have.get((h, a), []), pd.to_datetime(f.Date, dayfirst=True)):
+            continue
+        oh = f.AvgH if pd.notna(f.get("AvgH")) else f.get("B365H")
+        oa = f.AvgA if pd.notna(f.get("AvgA")) else f.get("B365A")
+        played = pd.concat([played, pd.DataFrame([{"date": pd.to_datetime(f.Date, dayfirst=True), "time": str(f.Time) if pd.notna(f.Time) else "",
+                            "home": h, "away": a, "hg": float(m.hg), "ag": float(m.ag), "oh": float(oh), "oa": float(oa), "src": m.src}])])
+    played = played.sort_values(["date", "time"]).reset_index(drop=True)
+    # every game of the last 7 days still without a result, bet or not: it changes the table, so results_free.py looks it up
+    have = {}
+    for h, a, dt in zip(played.home, played.away, played.date):
+        have.setdefault((h, a), []).append(dt)
+    for f in fx[fx.Div == code].itertuples():
+        day, h, a = pd.to_datetime(f.Date, dayfirst=True), str(f.HomeTeam).strip(), str(f.AwayTeam).strip()
+        if TODAY - pd.Timedelta(days=WAIT_DAYS) <= day < TODAY and not has_result(have.get((h, a), []), day):
+            unreported.append({"league": name, "match": f"{h} v {a}", "date": f"{day:%Y-%m-%d}"})
     for h, a, dt, hg, ag in zip(played.home, played.away, played.date, played.hg, played.ag):
         graded.setdefault((name, f"{h} v {a}"), []).append(dt)
         scores.setdefault((name, f"{h} v {a}"), []).append((dt, int(hg), int(ag)))
@@ -139,13 +174,14 @@ for code, name in {**MAIN, **EXTRA}.items():
       n = size(nteams)
       if n is None or name in LEFT_OUT.get(group, ()):
           continue
-      top, bot = order[:n], order[-n:]
+      nt, nb = n if isinstance(n, tuple) else (n, n)
+      top, bot = order[:nt], order[-nb:]
       for r in played.itertuples():
         o2, p2 = tables_then[r.date]
         for us, them, home in ((r.home, r.away, True), (r.away, r.home, False)):
             now = us in top and them in bot
             ok_played = p2.get(us, 0) >= MIN_PLAYED and p2.get(them, 0) >= MIN_PLAYED
-            then = ok_played and us in o2[:n] and them in o2[-n:]
+            then = ok_played and us in o2[:nt] and them in o2[-nb:]
             if not (now or then):
                 continue
             gf, ga = (r.hg, r.ag) if home else (r.ag, r.hg)
@@ -158,7 +194,8 @@ for code, name in {**MAIN, **EXTRA}.items():
                           "pos_then": pos(o2, us) if o2 else None, "opp_pos_then": pos(o2, them) if o2 else None,
                           "today_table": bool(now), "match_day_table": bool(then),
                           "odds": round(float(odds), 2) if ok else None, "score": f"{int(r.hg)}-{int(r.ag)}", "result": res,
-                          "profit": (round(float(odds) - 1, 2) if res == "W" else -1.0) if ok else None, "status": "played"})
+                          "profit": (round(float(odds) - 1, 2) if res == "W" else -1.0) if ok else None, "status": "played",
+                          **({"manual": r.src} if r.src else {})})
       # upcoming, by today's table
       if True:
         f = fx[fx.Div == code]
@@ -181,7 +218,7 @@ for code, name in {**MAIN, **EXTRA}.items():
                                   "odds": round(float(odds), 2) if pd.notna(odds) else None, "score": None, "result": None,
                                   "profit": None, "status": "waiting" if waiting else "upcoming", "source": r.Source,
                                   "date_confirmed": bool(r.Source == "football-data" or r.DateConfirmed is True)})
-      leagues.append({"group": group, "league": name, "teams": nteams, "n": n, "played": len(played), "top5": ", ".join(top), "bottom5": ", ".join(bot)})
+      leagues.append({"group": group, "league": name, "teams": nteams, "n": nt, "nb": nb, "played": len(played), "top5": ", ".join(top), "bottom5": ", ".join(bot)})
 
 # Waiting games are remembered in a ledger until their result arrives, so none drops out
 # when football-data's fixture list moves on (a postponed game stays listed until it is played).
@@ -192,6 +229,7 @@ games += [r for r in old if (r["group"], r["league"], r["match"]) not in seen
           and not has_result(graded.get((r["league"], r["match"]), []), pd.Timestamp(r["date"]))]
 waiting = [r for r in games if r["status"] == "waiting"]
 json.dump(waiting, open(LEDGER, "w"), indent=1, default=float)
+json.dump(unreported, open(os.path.join(HERE, "data", "tb_unreported.json"), "w"), indent=1)
 # Results for games football-data has not posted yet, from API-Football (data/api_results.csv, results_api.py)
 # and TheSportsDB (data/free_results.csv, results_free.py). They count at once and are marked with their source;
 # once football-data has the game, its own result is used. A game a source reports as postponed or cancelled
@@ -298,6 +336,7 @@ for grp, lg in lg.groupby("group"):
 print("upcoming:", g[g.status == "upcoming"].groupby("group").size().to_dict())
 w = g[g.status == "waiting"].drop_duplicates(["league", "match"])
 late = w[pd.to_datetime(w.date) < TODAY - pd.Timedelta(days=3)]
+print("games without a result in any source (bets or not):", "none" if not unreported else "; ".join(f"{u['match']} ({u['date']})" for u in unreported))
 print("waiting for result:", "none" if w.empty else "; ".join(f"{r.match} ({r.date})" for r in w.itertuples()))
 if len(late):
     print("LATE (no result after 3+ days, maybe postponed):", "; ".join(f"{r.match} ({r.date})" for r in late.itertuples()))

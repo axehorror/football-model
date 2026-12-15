@@ -1,6 +1,6 @@
 """Results for games football-data.co.uk has not posted yet, from TheSportsDB's free API (key 123).
 
-Reads data/tb_waiting.json (played qualifying games still without a result) and looks each game up by
+Reads data/tb_waiting.json (played qualifying games still without a result) and data/tb_unreported.json (every other played game football-data has not posted; they change the table) and looks each game up by
 team names and date (searchevents.php?e=Home_vs_Away&d=YYYY-MM-DD). TheSportsDB uses full club names
 and we use football-data's short ones, so several spellings are tried. Writes data/free_results.csv:
 league, match, home goals, away goals, status (FT, AET, PEN = finished; PST = postponed; CANC/ABD),
@@ -25,7 +25,10 @@ NAMES = {"Man United": "Manchester United", "Man City": "Manchester City", "Nott
          "Paris SG": "Paris Saint-Germain", "Sp Lisbon": "Sporting CP", "Bayern Munich": "Bayern Munich",
          "M'gladbach": "Borussia Monchengladbach", "Dortmund": "Borussia Dortmund", "Leverkusen": "Bayer Leverkusen",
          "Ein Frankfurt": "Eintracht Frankfurt", "PSV Eindhoven": "PSV Eindhoven", "St. Gilloise": "Union Saint-Gilloise",
-         "Wolfsberger AC": "Wolfsberger AC", "Salzburg": "Red Bull Salzburg", "Oxford": "Oxford United", "FC Voluntari": "Voluntari", "FC Botosani": "FC Botosani", "Volos NFC": "Volos"}
+         "Wolfsberger AC": "Wolfsberger AC", "Salzburg": "Red Bull Salzburg", "Oxford": "Oxford United", "FC Voluntari": "Voluntari", "FC Botosani": "FC Botosani", "Volos NFC": "Volos",
+         "Tirol": "WSG Tirol", "Altach": "SCR Altach", "SK Rapid": "Rapid Vienna", "Ried": "SV Ried",
+         "A. Lustenau": "Austria Lustenau", "Hartberg": "TSV Hartberg", "U. Cluj": "Universitatea Cluj",
+         "FC Rapid Bucuresti": "Rapid Bucuresti"}
 
 
 def plain(s):
@@ -77,8 +80,14 @@ def main():
     games = {}
     for r in waiting:
         games[(r["league"], r["match"])] = r["date"]
+    # other played games football-data has not posted (not bets, but they change the table)
+    un = os.path.join(HERE, "data", "tb_unreported.json")
+    for r in (json.load(open(un)) if os.path.exists(un) else []):
+        games.setdefault((r["league"], r["match"]), r["date"])
     old = {(r["league"], r["match"]): r for r in csv.DictReader(open(OUT))} if os.path.exists(OUT) else {}
-    found = {k: v for k, v in old.items() if k in games and v["status"] in DONE}  # finished results never change
+    # finished results never change and are kept: topbottom_page.py counts them as played (in the bets and the
+    # tables of later days) until football-data posts the game, so they must not drop out once no longer waiting
+    found = {k: v for k, v in old.items() if v["status"] in DONE}
     missing = []
     for (league, match), day in sorted(games.items(), key=lambda x: x[1]):
         if (league, match) in found:
@@ -99,8 +108,8 @@ def main():
         w = csv.DictWriter(fh, ["league", "match", "hg", "ag", "status", "source_event", "source_id"])
         w.writeheader()
         w.writerows(found.values())
-    fin = [v for v in found.values() if v["status"] in DONE]
-    pst = [v for v in found.values() if v["status"] not in DONE]
+    fin = [v for k, v in found.items() if v["status"] in DONE and k in games]
+    pst = [v for k, v in found.items() if v["status"] not in DONE and k in games]
     print(f"TheSportsDB: {len(fin)} of {len(games)} waiting games have a result"
           + (f"; postponed or cancelled: {', '.join(v['match'] + ' (' + v['status'] + ')' for v in pst)}" if pst else ""))
     if missing:

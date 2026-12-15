@@ -12,11 +12,14 @@ from openpyxl.utils import get_column_letter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output", "top_v_bottom_bets.xlsx")
-TABS = {"top5": "Top 5 all", "top2": "Mix 15", "noeng": "Mix 15 no EPL", "mix18": "Mix 18 no EPL"}
+TABS = {"top5": "Top 5 all", "top2": "Mix 15", "noeng": "Mix 15 no EPL", "mix18": "Mix 18 no EPL",
+        "t2b5": "Top 2 v Bottom 5", "t5b2": "Top 5 v Bottom 2"}
 RULES = {"top5": "Top 5 v bottom 5 in every league (top 3 v bottom 3 in leagues of 12 teams or fewer).",
          "top2": "Top 2 v bottom 2 in leagues of 15 teams or fewer, top 5 v bottom 5 in bigger leagues.",
          "noeng": "As Mix 15, without the Premier League and Championship.",
-         "mix18": "Leagues of 10 teams or fewer left out; 11-17 teams top 2 v bottom 2; 18+ teams top 5 v bottom 5; no Premier League or Championship."}
+         "mix18": "Leagues of 10 teams or fewer left out; 11-17 teams top 2 v bottom 2; 18+ teams top 5 v bottom 5; no Premier League or Championship.",
+         "t2b5": "Every league: a top-2 team against a bottom-5 team.",
+         "t5b2": "Every league: a top-5 team against a bottom-2 team."}
 
 g = pd.DataFrame(json.load(open(os.path.join(HERE, "output", "dashboard", "tb_games.json")))["rows"])
 bets = g[g.match_day_table & g.status.isin(["played", "waiting", "postponed"])].copy()
