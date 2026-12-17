@@ -127,15 +127,6 @@
    "share_of_team_xgi_pct": 6.0
   },
   {
-   "team": "Crystal Palace",
-   "player": "Mingueza",
-   "status": "Doubtful",
-   "chance": 75,
-   "news": "Unspecified injury - 75% chance of playing",
-   "share_of_team_minutes_pct": 2.7,
-   "share_of_team_xgi_pct": 0.7
-  },
-  {
    "team": "Fulham",
    "player": "King",
    "status": "Injured",
@@ -364,17 +355,26 @@
    "team": "Sunderland",
    "player": "Isidor",
    "status": "Doubtful",
-   "chance": 75,
-   "news": "Hamstring injury - 75% chance of playing",
+   "chance": 50,
+   "news": "Hamstring injury - 50% chance of playing",
    "share_of_team_minutes_pct": 4.3,
    "share_of_team_xgi_pct": 12.8
   },
   {
    "team": "Sunderland",
-   "player": "Talbi",
+   "player": "Rigg",
    "status": "Doubtful",
    "chance": 75,
-   "news": "Hamstring injury - 75% chance of playing",
+   "news": "Unspecified injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 3.5,
+   "share_of_team_xgi_pct": 2.1
+  },
+  {
+   "team": "Sunderland",
+   "player": "Talbi",
+   "status": "Injured",
+   "chance": 0,
+   "news": "Hamstring injury - Expected back 16 Jan",
    "share_of_team_minutes_pct": 3.4,
    "share_of_team_xgi_pct": 3.3
   },
@@ -383,7 +383,7 @@
    "player": "Ballard",
    "status": "Injured",
    "chance": 0,
-   "news": "Hamstring injury - Unknown return date",
+   "news": "Hamstring injury - Expected back 2 Jan",
    "share_of_team_minutes_pct": 3.1,
    "share_of_team_xgi_pct": 1.5
   }
@@ -391,7 +391,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 15 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 17 Dec 2026"
   },
   {
    "label": "fpl.py",

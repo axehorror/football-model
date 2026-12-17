@@ -13,7 +13,6 @@ Chelsea,João Pedro,Injured,0,Thigh injury - Unknown return date,3.5,9.7
 Chelsea,Hato,Injured,0,Back injury - Unknown return date,2.8,0.7
 Coventry,Awoniyi,Injured,0,Ankle injury - Unknown return date,3.3,11.3
 Crystal Palace,Mitchell,Doubtful,75,Knee injury - 75% chance of playing,7.5,6.0
-Crystal Palace,Mingueza,Doubtful,75,Unspecified injury - 75% chance of playing,2.7,0.7
 Fulham,King,Injured,0,Ankle injury - Expected back 16 Jan,7.2,10.4
 Fulham,Bobb,Injured,0,Groin injury - Expected back 16 Jan,5.4,10.7
 Fulham,Sessegnon,Injured,0,Thigh injury - Unknown return date,2.7,2.7
@@ -39,6 +38,7 @@ Tottenham,Sávio,Injured,0,Hamstring injury - Unknown return date,2.4,4.3
 Sunderland,Sadiki,Doubtful,75,Calf injury - 75% chance of playing,8.2,3.6
 Sunderland,E.Le Fée,Injured,0,Knee injury - Unknown return date,7.0,19.3
 Sunderland,Xhaka,Injured,0,Calf injury - Unknown return date,5.5,6.4
-Sunderland,Isidor,Doubtful,75,Hamstring injury - 75% chance of playing,4.3,12.8
-Sunderland,Talbi,Doubtful,75,Hamstring injury - 75% chance of playing,3.4,3.3
-Sunderland,Ballard,Injured,0,Hamstring injury - Unknown return date,3.1,1.5
+Sunderland,Isidor,Doubtful,50,Hamstring injury - 50% chance of playing,4.3,12.8
+Sunderland,Rigg,Doubtful,75,Unspecified injury - 75% chance of playing,3.5,2.1
+Sunderland,Talbi,Injured,0,Hamstring injury - Expected back 16 Jan,3.4,3.3
+Sunderland,Ballard,Injured,0,Hamstring injury - Expected back 2 Jan,3.1,1.5

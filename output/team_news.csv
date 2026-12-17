@@ -1,5 +1,5 @@
 team,missing_attack_pct,missing_defence_pct,form_ratio,attack_mult,concede_mult,key_absentees
-Sunderland,32.7,6.5,1.07,0.84,1.013,Sadiki (75%); E.Le Fée (out); Xhaka (out); Isidor (75%); Talbi (75%); Ballard (out)
+Sunderland,39.0,6.5,1.05,0.808,1.013,Sadiki (75%); E.Le Fée (out); Xhaka (out); Isidor (50%); Rigg (75%); Talbi (out)
 Fulham,26.9,5.8,0.69,0.85,1.012,King (out); Bobb (out); Sessegnon (out)
 Chelsea,17.3,11.4,0.9,0.909,1.023,Caicedo (75%); João Pedro (out); Hato (out)
 Nott'm Forest,16.0,16.6,0.96,0.918,1.033,Murillo (out); McAtee (out); Igor Jesus (75%)
@@ -14,7 +14,7 @@ Brentford,7.5,21.1,1.13,0.969,1.042,Ajer (75%); Yarmoliuk (75%); Hickey (out); S
 Newcastle,4.5,2.9,1.01,0.978,1.006,Willock (75%); Elanga (75%)
 Ipswich,1.7,1.5,0.74,0.978,1.003,Palacios (out)
 Everton,0.3,0.0,0.68,0.982,1.0,None
-Crystal Palace,1.7,5.9,0.87,0.985,1.012,Mitchell (75%); Mingueza (75%)
+Crystal Palace,1.6,4.6,0.87,0.986,1.009,Mitchell (75%)
 Liverpool,2.1,9.4,0.94,0.986,1.019,Virgil (50%); Gravenberch (out)
 Aston Villa,1.7,4.5,0.9,0.987,1.009,Lindelöf (75%); Goretzka (75%)
 Man City,0.2,0.0,0.85,0.991,1.0,None

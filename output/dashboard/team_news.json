@@ -2,12 +2,12 @@
  "rows": [
   {
    "team": "Sunderland",
-   "missing_attack_pct": 32.7,
+   "missing_attack_pct": 39.0,
    "missing_defence_pct": 6.5,
-   "form_ratio": 1.07,
-   "attack_mult": 0.84,
+   "form_ratio": 1.05,
+   "attack_mult": 0.808,
    "concede_mult": 1.013,
-   "key_absentees": "Sadiki (75%); E.Le F\u00e9e (out); Xhaka (out); Isidor (75%); Talbi (75%); Ballard (out)"
+   "key_absentees": "Sadiki (75%); E.Le F\u00e9e (out); Xhaka (out); Isidor (50%); Rigg (75%); Talbi (out)"
   },
   {
    "team": "Fulham",
@@ -137,12 +137,12 @@
   },
   {
    "team": "Crystal Palace",
-   "missing_attack_pct": 1.7,
-   "missing_defence_pct": 5.9,
+   "missing_attack_pct": 1.6,
+   "missing_defence_pct": 4.6,
    "form_ratio": 0.87,
-   "attack_mult": 0.985,
-   "concede_mult": 1.012,
-   "key_absentees": "Mitchell (75%); Mingueza (75%)"
+   "attack_mult": 0.986,
+   "concede_mult": 1.009,
+   "key_absentees": "Mitchell (75%)"
   },
   {
    "team": "Liverpool",
@@ -184,7 +184,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 15 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 17 Dec 2026"
   },
   {
    "label": "fpl.py",
