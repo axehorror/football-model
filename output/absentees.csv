@@ -8,18 +8,21 @@ Brentford,Hickey,Injured,0,Hamstring injury - Expected back 19 Dec,2.4,0.4
 Brentford,Schuster,Injured,0,Knock - Unknown return date,2.0,1.5
 Brighton,Dunk,Injured,0,Hip injury - Unknown return date,5.7,0.6
 Brighton,Yalcouyé,Injured,0,Knee injury - Unknown return date,2.2,4.6
-Chelsea,Caicedo,Doubtful,75,Back injury - 75% chance of playing,5.5,2.5
-Chelsea,João Pedro,Injured,0,Thigh injury - Unknown return date,3.5,9.7
+Chelsea,João Pedro,Doubtful,75,Thigh injury - 75% chance of playing,3.5,9.7
 Chelsea,Hato,Injured,0,Back injury - Unknown return date,2.8,0.7
 Coventry,Awoniyi,Injured,0,Ankle injury - Unknown return date,3.3,11.3
 Crystal Palace,Mitchell,Doubtful,75,Knee injury - 75% chance of playing,7.5,6.0
 Fulham,King,Injured,0,Ankle injury - Expected back 16 Jan,7.2,10.4
 Fulham,Bobb,Injured,0,Groin injury - Expected back 16 Jan,5.4,10.7
 Fulham,Sessegnon,Injured,0,Thigh injury - Unknown return date,2.7,2.7
-Hull,McBurnie,Doubtful,75,Thigh injury - 75% chance of playing,8.1,23.3
+Hull,McBurnie,Injured,0,Thigh injury - Unknown return date,8.1,23.3
+Hull,Giles,Injured,0,Calf injury - Expected back 26 Dec,6.3,3.5
 Hull,Stroud,Injured,0,Calf injury - Unknown return date,4.7,2.1
 Hull,Iroegbunam,Injured,0,Hamstring injury - Unknown return date,2.7,2.8
 Ipswich,Palacios,Injured,0,Hamstring injury - Unknown return date,5.9,1.7
+Leeds,Calvert-Lewin,Doubtful,75,Knock - 75% chance of playing,8.8,26.2
+Leeds,Justin,Doubtful,75,Knock - 75% chance of playing,8.6,7.0
+Leeds,Gudmundsson,Doubtful,75,Knock - 75% chance of playing,6.6,3.0
 Leeds,Okafor,Injured,0,Thigh injury - Expected back 1 Jan,5.0,6.7
 Leeds,Aaronson,Injured,0,Foot injury - Unknown return date,2.6,0.9
 Liverpool,Virgil,Doubtful,50,Knee injury - 50% chance of playing,8.6,2.8
@@ -38,7 +41,7 @@ Tottenham,Sávio,Injured,0,Hamstring injury - Unknown return date,2.4,4.3
 Sunderland,Sadiki,Doubtful,75,Calf injury - 75% chance of playing,8.2,3.6
 Sunderland,E.Le Fée,Injured,0,Knee injury - Unknown return date,7.0,19.3
 Sunderland,Xhaka,Injured,0,Calf injury - Unknown return date,5.5,6.4
-Sunderland,Isidor,Doubtful,50,Hamstring injury - 50% chance of playing,4.3,12.8
+Sunderland,Isidor,Doubtful,75,Hamstring injury - 75% chance of playing,4.3,12.8
 Sunderland,Rigg,Doubtful,75,Unspecified injury - 75% chance of playing,3.5,2.1
 Sunderland,Talbi,Injured,0,Hamstring injury - Expected back 16 Jan,3.4,3.3
 Sunderland,Ballard,Injured,0,Hamstring injury - Expected back 2 Jan,3.1,1.5

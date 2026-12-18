@@ -39,7 +39,7 @@
   {
    "team": "Leeds",
    "attack": -0.049,
-   "defence": 0.19,
+   "defence": 0.189,
    "overall": 0.14
   },
   {
@@ -116,7 +116,7 @@
   },
   {
    "team": "Coventry",
-   "attack": -0.246,
+   "attack": -0.247,
    "defence": -0.361,
    "overall": -0.607
   }

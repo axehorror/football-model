@@ -2,30 +2,39 @@
  "rows": [
   {
    "team": "Sunderland",
-   "missing_attack_pct": 39.0,
+   "missing_attack_pct": 35.8,
    "missing_defence_pct": 6.5,
-   "form_ratio": 1.05,
-   "attack_mult": 0.808,
+   "form_ratio": 1.07,
+   "attack_mult": 0.825,
    "concede_mult": 1.013,
-   "key_absentees": "Sadiki (75%); E.Le F\u00e9e (out); Xhaka (out); Isidor (50%); Rigg (75%); Talbi (out)"
+   "key_absentees": "Sadiki (75%); E.Le F\u00e9e (out); Xhaka (out); Isidor (75%); Rigg (75%); Talbi (out)"
+  },
+  {
+   "team": "Hull",
+   "missing_attack_pct": 34.3,
+   "missing_defence_pct": 13.3,
+   "form_ratio": 1.11,
+   "attack_mult": 0.834,
+   "concede_mult": 1.027,
+   "key_absentees": "McBurnie (out); Giles (out); Stroud (out); Iroegbunam (out)"
   },
   {
    "team": "Fulham",
-   "missing_attack_pct": 26.9,
+   "missing_attack_pct": 24.6,
    "missing_defence_pct": 5.8,
    "form_ratio": 0.69,
-   "attack_mult": 0.85,
+   "attack_mult": 0.862,
    "concede_mult": 1.012,
    "key_absentees": "King (out); Bobb (out); Sessegnon (out)"
   },
   {
-   "team": "Chelsea",
-   "missing_attack_pct": 17.3,
-   "missing_defence_pct": 11.4,
-   "form_ratio": 0.9,
-   "attack_mult": 0.909,
-   "concede_mult": 1.023,
-   "key_absentees": "Caicedo (75%); Jo\u00e3o Pedro (out); Hato (out)"
+   "team": "Leeds",
+   "missing_attack_pct": 16.6,
+   "missing_defence_pct": 7.2,
+   "form_ratio": 0.96,
+   "attack_mult": 0.915,
+   "concede_mult": 1.014,
+   "key_absentees": "Calvert-Lewin (75%); Justin (75%); Gudmundsson (75%); Okafor (out); Aaronson (out)"
   },
   {
    "team": "Nott'm Forest",
@@ -35,6 +44,15 @@
    "attack_mult": 0.918,
    "concede_mult": 1.033,
    "key_absentees": "Murillo (out); McAtee (out); Igor Jesus (75%)"
+  },
+  {
+   "team": "Chelsea",
+   "missing_attack_pct": 13.9,
+   "missing_defence_pct": 11.4,
+   "form_ratio": 0.83,
+   "attack_mult": 0.922,
+   "concede_mult": 1.023,
+   "key_absentees": "Jo\u00e3o Pedro (75%); Hato (out)"
   },
   {
    "team": "Arsenal",
@@ -53,15 +71,6 @@
    "attack_mult": 0.937,
    "concede_mult": 1.0,
    "key_absentees": "Awoniyi (out)"
-  },
-  {
-   "team": "Hull",
-   "missing_attack_pct": 13.4,
-   "missing_defence_pct": 0.9,
-   "form_ratio": 1.14,
-   "attack_mult": 0.94,
-   "concede_mult": 1.002,
-   "key_absentees": "McBurnie (75%); Stroud (out); Iroegbunam (out)"
   },
   {
    "team": "Tottenham",
@@ -89,15 +98,6 @@
    "attack_mult": 0.959,
    "concede_mult": 1.021,
    "key_absentees": "Dunk (out); Yalcouy\u00e9 (out)"
-  },
-  {
-   "team": "Leeds",
-   "missing_attack_pct": 7.6,
-   "missing_defence_pct": 0.0,
-   "form_ratio": 0.96,
-   "attack_mult": 0.96,
-   "concede_mult": 1.0,
-   "key_absentees": "Okafor (out); Aaronson (out)"
   },
   {
    "team": "Brentford",
@@ -184,7 +184,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 17 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 18 Dec 2026"
   },
   {
    "label": "fpl.py",
