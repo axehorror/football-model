@@ -28,7 +28,10 @@ NAMES = {"Man United": "Manchester United", "Man City": "Manchester City", "Nott
          "Wolfsberger AC": "Wolfsberger AC", "Salzburg": "Red Bull Salzburg", "Oxford": "Oxford United", "FC Voluntari": "Voluntari", "FC Botosani": "FC Botosani", "Volos NFC": "Volos",
          "Tirol": "WSG Tirol", "Altach": "SCR Altach", "SK Rapid": "Rapid Vienna", "Ried": "SV Ried",
          "A. Lustenau": "Austria Lustenau", "Hartberg": "TSV Hartberg", "U. Cluj": "Universitatea Cluj",
-         "FC Rapid Bucuresti": "Rapid Bucuresti"}
+         "FC Rapid Bucuresti": "Rapid Bucuresti", "Fylde": "AFC Fylde", "Southend": "Southend United",
+         "Queens Park": "Queen's Park", "Raith Rvs": "Raith Rovers", "Cottbus": "Energie Cottbus",
+         "Verona": "Hellas Verona", "Amedspor": "Amed", "Goztep": "Göztepe", "Kasimpasa": "Kasımpaşa",
+         "Fenerbahce": "Fenerbahçe"}
 
 
 def plain(s):
@@ -64,8 +67,8 @@ def find(home, away, day):
             tries.append(f"{h} vs {a}")
     tries += [NAMES.get(home, home), home, home.split()[0]]  # home team alone, the away team is checked below
     seen = set()
-    for t in tries:
-        t = plain(t).replace(" ", "_")
+    for t in [v for x in tries for v in (plain(x), x)]:  # TheSportsDB sometimes needs the accents (Kasımpaşa)
+        t = t.replace(" ", "_")
         if t in seen:
             continue
         seen.add(t)

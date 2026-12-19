@@ -1,15 +1,6 @@
 {
  "rows": [
   {
-   "team": "Sunderland",
-   "missing_attack_pct": 35.8,
-   "missing_defence_pct": 6.5,
-   "form_ratio": 1.07,
-   "attack_mult": 0.825,
-   "concede_mult": 1.013,
-   "key_absentees": "Sadiki (75%); E.Le F\u00e9e (out); Xhaka (out); Isidor (75%); Rigg (75%); Talbi (out)"
-  },
-  {
    "team": "Hull",
    "missing_attack_pct": 34.3,
    "missing_defence_pct": 13.3,
@@ -28,6 +19,24 @@
    "key_absentees": "King (out); Bobb (out); Sessegnon (out)"
   },
   {
+   "team": "Sunderland",
+   "missing_attack_pct": 26.1,
+   "missing_defence_pct": 6.5,
+   "form_ratio": 1.07,
+   "attack_mult": 0.873,
+   "concede_mult": 1.013,
+   "key_absentees": "Sadiki (75%); E.Le F\u00e9e (50%); Xhaka (out); Isidor (75%); Rigg (75%); Talbi (out)"
+  },
+  {
+   "team": "Nott'm Forest",
+   "missing_attack_pct": 18.9,
+   "missing_defence_pct": 16.6,
+   "form_ratio": 0.96,
+   "attack_mult": 0.903,
+   "concede_mult": 1.033,
+   "key_absentees": "Murillo (out); McAtee (out)"
+  },
+  {
    "team": "Leeds",
    "missing_attack_pct": 16.6,
    "missing_defence_pct": 7.2,
@@ -35,15 +44,6 @@
    "attack_mult": 0.915,
    "concede_mult": 1.014,
    "key_absentees": "Calvert-Lewin (75%); Justin (75%); Gudmundsson (75%); Okafor (out); Aaronson (out)"
-  },
-  {
-   "team": "Nott'm Forest",
-   "missing_attack_pct": 16.0,
-   "missing_defence_pct": 16.6,
-   "form_ratio": 0.96,
-   "attack_mult": 0.918,
-   "concede_mult": 1.033,
-   "key_absentees": "Murillo (out); McAtee (out); Igor Jesus (75%)"
   },
   {
    "team": "Chelsea",
@@ -64,6 +64,15 @@
    "key_absentees": "Saka (out)"
   },
   {
+   "team": "Tottenham",
+   "missing_attack_pct": 11.1,
+   "missing_defence_pct": 2.0,
+   "form_ratio": 0.79,
+   "attack_mult": 0.934,
+   "concede_mult": 1.004,
+   "key_absentees": "S\u00e1vio (out); Williams-Barnett (out)"
+  },
+  {
    "team": "Coventry",
    "missing_attack_pct": 11.3,
    "missing_defence_pct": 0.0,
@@ -73,40 +82,49 @@
    "key_absentees": "Awoniyi (out)"
   },
   {
-   "team": "Tottenham",
-   "missing_attack_pct": 9.6,
-   "missing_defence_pct": 5.5,
-   "form_ratio": 0.8,
-   "attack_mult": 0.942,
-   "concede_mult": 1.011,
-   "key_absentees": "Van Hecke (75%); Tonali (75%); S\u00e1vio (out)"
+   "team": "Brighton",
+   "missing_attack_pct": 5.7,
+   "missing_defence_pct": 11.7,
+   "form_ratio": 0.71,
+   "attack_mult": 0.957,
+   "concede_mult": 1.023,
+   "key_absentees": "Dunk (out); Struijk (75%); Yalcouy\u00e9 (out)"
   },
   {
    "team": "Man United",
-   "missing_attack_pct": 6.9,
-   "missing_defence_pct": 19.5,
+   "missing_attack_pct": 6.2,
+   "missing_defence_pct": 16.5,
    "form_ratio": 0.8,
-   "attack_mult": 0.956,
-   "concede_mult": 1.039,
-   "key_absentees": "Cunha (75%); Martinez (25%); Yoro (out)"
+   "attack_mult": 0.959,
+   "concede_mult": 1.033,
+   "key_absentees": "Cunha (75%); Martinez (50%); Yoro (out)"
   },
   {
-   "team": "Brighton",
-   "missing_attack_pct": 5.3,
-   "missing_defence_pct": 10.3,
-   "form_ratio": 0.71,
-   "attack_mult": 0.959,
-   "concede_mult": 1.021,
-   "key_absentees": "Dunk (out); Yalcouy\u00e9 (out)"
+   "team": "Crystal Palace",
+   "missing_attack_pct": 7.4,
+   "missing_defence_pct": 14.0,
+   "form_ratio": 0.94,
+   "attack_mult": 0.96,
+   "concede_mult": 1.028,
+   "key_absentees": "Mitchell (25%); Timber (out)"
+  },
+  {
+   "team": "Aston Villa",
+   "missing_attack_pct": 5.7,
+   "missing_defence_pct": 18.0,
+   "form_ratio": 0.93,
+   "attack_mult": 0.968,
+   "concede_mult": 1.036,
+   "key_absentees": "Lindel\u00f6f (out); Goretzka (out)"
   },
   {
    "team": "Brentford",
-   "missing_attack_pct": 7.5,
-   "missing_defence_pct": 21.1,
+   "missing_attack_pct": 5.9,
+   "missing_defence_pct": 15.6,
    "form_ratio": 1.13,
-   "attack_mult": 0.969,
-   "concede_mult": 1.042,
-   "key_absentees": "Ajer (75%); Yarmoliuk (75%); Hickey (out); Schuster (out)"
+   "attack_mult": 0.977,
+   "concede_mult": 1.031,
+   "key_absentees": "Hickey (out); Schuster (out)"
   },
   {
    "team": "Newcastle",
@@ -128,46 +146,28 @@
   },
   {
    "team": "Everton",
-   "missing_attack_pct": 0.3,
+   "missing_attack_pct": 0.8,
    "missing_defence_pct": 0.0,
    "form_ratio": 0.68,
-   "attack_mult": 0.982,
+   "attack_mult": 0.98,
    "concede_mult": 1.0,
-   "key_absentees": "None"
-  },
-  {
-   "team": "Crystal Palace",
-   "missing_attack_pct": 1.6,
-   "missing_defence_pct": 4.6,
-   "form_ratio": 0.87,
-   "attack_mult": 0.986,
-   "concede_mult": 1.009,
-   "key_absentees": "Mitchell (75%)"
+   "key_absentees": "Hackney (75%)"
   },
   {
    "team": "Liverpool",
-   "missing_attack_pct": 2.1,
-   "missing_defence_pct": 9.4,
+   "missing_attack_pct": 2.8,
+   "missing_defence_pct": 14.1,
    "form_ratio": 0.94,
-   "attack_mult": 0.986,
-   "concede_mult": 1.019,
-   "key_absentees": "Virgil (50%); Gravenberch (out)"
-  },
-  {
-   "team": "Aston Villa",
-   "missing_attack_pct": 1.7,
-   "missing_defence_pct": 4.5,
-   "form_ratio": 0.9,
-   "attack_mult": 0.987,
-   "concede_mult": 1.009,
-   "key_absentees": "Lindel\u00f6f (75%); Goretzka (75%)"
+   "attack_mult": 0.983,
+   "concede_mult": 1.028,
+   "key_absentees": "Virgil (25%); Gravenberch (out)"
   },
   {
    "team": "Man City",
-   "missing_attack_pct": 0.2,
+   "missing_attack_pct": 1.0,
    "missing_defence_pct": 0.0,
-   "form_ratio": 0.85,
-   "attack_mult": 0.991,
+   "form_ratio": 0.86,
+   "attack_mult": 0.988,
    "concede_mult": 1.0,
    "key_absentees": "None"
   },
@@ -184,7 +184,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 18 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 19 Dec 2026"
   },
   {
    "label": "fpl.py",

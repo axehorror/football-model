@@ -4,19 +4,19 @@
    "team": "Arsenal",
    "attack": 0.211,
    "defence": 0.418,
-   "overall": 0.629
+   "overall": 0.628
   },
   {
    "team": "Man City",
-   "attack": 0.289,
+   "attack": 0.288,
    "defence": 0.183,
-   "overall": 0.472
+   "overall": 0.471
   },
   {
    "team": "Brighton",
-   "attack": 0.139,
+   "attack": 0.138,
    "defence": 0.195,
-   "overall": 0.334
+   "overall": 0.333
   },
   {
    "team": "Liverpool",
@@ -32,7 +32,7 @@
   },
   {
    "team": "Bournemouth",
-   "attack": 0.124,
+   "attack": 0.123,
    "defence": 0.04,
    "overall": 0.163
   },
@@ -87,7 +87,7 @@
   {
    "team": "Hull",
    "attack": -0.143,
-   "defence": 0.074,
+   "defence": 0.073,
    "overall": -0.069
   },
   {

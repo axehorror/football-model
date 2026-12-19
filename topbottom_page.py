@@ -265,12 +265,27 @@ COLS = ["group", "league", "date", "time", "match", "team", "opponent", "side", 
 led = pd.read_csv(BL, dtype=str).fillna("").to_dict("records") if os.path.exists(BL) else []
 key = lambda r: (r["group"], r["league"], r["match"], r["date"], r["team"])
 book = {key(r): r for r in led}
+NOLONGER = "no longer qualifies (table changed before kick-off)"
+# one entry per game: an entry left behind under an old date when a game was rescheduled is merged into the new one
+for k in [k for k in book if book[k]["status"] == NOLONGER]:
+    if any(o != k and o[:3] == k[:3] and o[4] == k[4] and abs(pd.Timestamp(o[3]) - pd.Timestamp(k[3])) <= pd.Timedelta(days=7)
+           for o in book):
+        first = min(book[o]["first_listed"] for o in book if o[:3] == k[:3] and o[4] == k[4])
+        book.pop(k)
+        for o in book:
+            if o[:3] == k[:3] and o[4] == k[4]:
+                book[o]["first_listed"] = first
 today = f"{TODAY:%Y-%m-%d}"
 listed = set()
 for r in games:
     if r["status"] != "upcoming":
         continue
     k = key(r)
+    if k not in book:  # the same game moved to another day (rescheduled): keep its one entry, under the new date
+        moved = [o for o in book if o[:3] == k[:3] and o[4] == k[4] and book[o]["status"] in ("bet", NOLONGER)
+                 and abs(pd.Timestamp(o[3]) - pd.Timestamp(k[3])) <= pd.Timedelta(days=7)]
+        if moved:
+            book[k] = book.pop(moved[0])
     listed.add(k)
     e = book.setdefault(k, {c: "" for c in COLS} | {"first_listed": today})
     e.update(group=r["group"], league=r["league"], date=r["date"], time=r["time"] or "", match=r["match"], team=r["team"],
@@ -287,7 +302,7 @@ for path, src in (("api_results.csv", "API-Football"), ("free_results.csv", "The
 for k, e in book.items():
     day = pd.Timestamp(e["date"])
     if day >= TODAY and k not in listed and e["status"] == "bet":
-        e["status"] = "no longer qualifies (table changed before kick-off)"
+        e["status"] = NOLONGER
     if e["status"] not in ("bet", "waiting for result", "postponed") or day >= TODAY:
         continue
     hit = [s for s in scores.get((e["league"], e["match"]), []) if abs(s[0] - day) <= NEAR]
