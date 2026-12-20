@@ -25,13 +25,17 @@ NAMES = {"Man United": "Manchester United", "Man City": "Manchester City", "Nott
          "Paris SG": "Paris Saint-Germain", "Sp Lisbon": "Sporting CP", "Bayern Munich": "Bayern Munich",
          "M'gladbach": "Borussia Monchengladbach", "Dortmund": "Borussia Dortmund", "Leverkusen": "Bayer Leverkusen",
          "Ein Frankfurt": "Eintracht Frankfurt", "PSV Eindhoven": "PSV Eindhoven", "St. Gilloise": "Union Saint-Gilloise",
-         "Wolfsberger AC": "Wolfsberger AC", "Salzburg": "Red Bull Salzburg", "Oxford": "Oxford United", "FC Voluntari": "Voluntari", "FC Botosani": "FC Botosani", "Volos NFC": "Volos",
+         "Wolfsberger AC": "Wolfsberger AC", "Salzburg": "Red Bull Salzburg", "Oxford": "Oxford United", "FC Voluntari": "Voluntari", "FC Botosani": "Botoșani", "Volos NFC": "Volos",
          "Tirol": "WSG Tirol", "Altach": "SCR Altach", "SK Rapid": "Rapid Vienna", "Ried": "SV Ried",
          "A. Lustenau": "Austria Lustenau", "Hartberg": "TSV Hartberg", "U. Cluj": "Universitatea Cluj",
          "FC Rapid Bucuresti": "Rapid Bucuresti", "Fylde": "AFC Fylde", "Southend": "Southend United",
          "Queens Park": "Queen's Park", "Raith Rvs": "Raith Rovers", "Cottbus": "Energie Cottbus",
          "Verona": "Hellas Verona", "Amedspor": "Amed", "Goztep": "Göztepe", "Kasimpasa": "Kasımpaşa",
-         "Fenerbahce": "Fenerbahçe"}
+         "Fenerbahce": "Fenerbahçe", "Lausanne": "Lausanne-Sport", "Birmingham": "Birmingham City",
+         "West Ham": "West Ham United", "Boston Utd": "Boston United", "Yeovil": "Yeovil Town",
+         "Morton": "Greenock Morton", "Airdrie Utd": "Airdrieonians", "Queen of Sth": "Queen of the South",
+         "Sociedad B": "Real Sociedad B", "For Sittard": "Fortuna Sittard", "Buyuksehyr": "Istanbul Basaksehir",
+         "FCSB": "FCSB"}
 
 
 def plain(s):

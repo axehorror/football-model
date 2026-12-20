@@ -3,7 +3,7 @@
   {
    "team": "Arsenal",
    "attack": 0.211,
-   "defence": 0.418,
+   "defence": 0.417,
    "overall": 0.628
   },
   {
@@ -38,7 +38,7 @@
   },
   {
    "team": "Leeds",
-   "attack": -0.049,
+   "attack": -0.05,
    "defence": 0.189,
    "overall": 0.14
   },
@@ -50,7 +50,7 @@
   },
   {
    "team": "Aston Villa",
-   "attack": 0.136,
+   "attack": 0.135,
    "defence": -0.04,
    "overall": 0.095
   },
@@ -88,7 +88,7 @@
    "team": "Hull",
    "attack": -0.143,
    "defence": 0.073,
-   "overall": -0.069
+   "overall": -0.07
   },
   {
    "team": "Everton",
