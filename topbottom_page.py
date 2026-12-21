@@ -206,15 +206,22 @@ for code, name in {**MAIN, **EXTRA}.items():
             if has_result(graded.get((name, f"{h} v {a}"), []), day) or not (TODAY - pd.Timedelta(days=WAIT_DAYS) <= day <= TODAY + pd.Timedelta(days=UPCOMING_DAYS)):
                 continue  # already graded, an old past game, or more than 4 days ahead
             waiting = day < TODAY  # played, but football-data has no result for it yet
+            if waiting:  # a played game is chosen by the table on its own match day, like every other past game
+                ow, pw = table(played[played.date < day])
             for us, them, home in ((h, a, True), (a, h, False)):
-                if us in top and them in bot:
+                if waiting:
+                    if not (us in ow[:nt] and them in ow[-nb:] and pw.get(us, 0) >= MIN_PLAYED and pw.get(them, 0) >= MIN_PLAYED):
+                        continue
+                elif not (us in top and them in bot):
+                    continue
+                if True:
                     odds = getattr(r, "AvgH" if home else "AvgA", np.nan)
                     odds = odds if pd.notna(odds) else getattr(r, "B365H" if home else "B365A", np.nan)
                     games.append({"group": group, "league": name, "date": f"{pd.to_datetime(r.Date, dayfirst=True):%Y-%m-%d}", "time": str(r.Time) if pd.notna(r.Time) and str(r.Time) not in ("", "nan") else None,
                                   "match": f"{h} v {a}", "team": us, "opponent": them, "side": "H" if home else "A",
                                   "pos_now": pos(order, us), "opp_pos_now": pos(order, them),
-                                  "pos_then": pos(order, us) if waiting else None, "opp_pos_then": pos(order, them) if waiting else None,
-                                  "today_table": True, "match_day_table": waiting,  # no later result yet, so today's table was the match-day table
+                                  "pos_then": pos(ow, us) if waiting else None, "opp_pos_then": pos(ow, them) if waiting else None,
+                                  "today_table": not waiting or (us in top and them in bot), "match_day_table": waiting,
                                   "odds": round(float(odds), 2) if pd.notna(odds) else None, "score": None, "result": None,
                                   "profit": None, "status": "waiting" if waiting else "upcoming", "source": r.Source,
                                   "date_confirmed": bool(r.Source == "football-data" or r.DateConfirmed is True)})

@@ -35,7 +35,10 @@ NAMES = {"Man United": "Manchester United", "Man City": "Manchester City", "Nott
          "West Ham": "West Ham United", "Boston Utd": "Boston United", "Yeovil": "Yeovil Town",
          "Morton": "Greenock Morton", "Airdrie Utd": "Airdrieonians", "Queen of Sth": "Queen of the South",
          "Sociedad B": "Real Sociedad B", "For Sittard": "Fortuna Sittard", "Buyuksehyr": "Istanbul Basaksehir",
-         "FCSB": "FCSB"}
+         "FCSB": "FCSB", "Zwolle": "PEC Zwolle", "Guimaraes": "Vitória de Guimarães", "Nijmegen": "NEC Nijmegen",
+         "Den Haag": "ADO Den Haag", "St Truiden": "Sint-Truiden", "Olympiakos": "Olympiacos", "Oviedo": "Real Oviedo",
+         "Andorra": "FC Andorra", "Cadiz": "Cádiz", "Sp Gijon": "Sporting de Gijón", "Leganes": "Leganés",
+         "La Coruna": "Deportivo La Coruña", "Sp Braga": "Braga", "Estoril": "Estoril Praia"}
 
 
 def plain(s):

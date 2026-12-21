@@ -2,9 +2,9 @@
  "rows": [
   {
    "team": "Arsenal",
-   "attack": 0.211,
+   "attack": 0.21,
    "defence": 0.417,
-   "overall": 0.628
+   "overall": 0.627
   },
   {
    "team": "Man City",
@@ -40,13 +40,13 @@
    "team": "Leeds",
    "attack": -0.05,
    "defence": 0.189,
-   "overall": 0.14
+   "overall": 0.139
   },
   {
    "team": "Chelsea",
    "attack": 0.144,
    "defence": -0.047,
-   "overall": 0.097
+   "overall": 0.096
   },
   {
    "team": "Aston Villa",
@@ -110,7 +110,7 @@
   },
   {
    "team": "Ipswich",
-   "attack": -0.243,
+   "attack": -0.244,
    "defence": -0.339,
    "overall": -0.582
   },

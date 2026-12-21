@@ -43,55 +43,55 @@ mix18,Portugal Primeira Liga,2026-12-19,20:30,Arouca v Casa Pia,Arouca,Casa Pia,
 noeng,Portugal Primeira Liga,2026-12-19,20:30,Arouca v Casa Pia,Arouca,Casa Pia,H,5,16,1.85,2026-12-17,2026-12-19,played,1-1,D,-1.0,football-data
 top2,Portugal Primeira Liga,2026-12-19,20:30,Arouca v Casa Pia,Arouca,Casa Pia,H,5,16,1.85,2026-12-17,2026-12-19,played,1-1,D,-1.0,football-data
 top5,Portugal Primeira Liga,2026-12-19,20:30,Arouca v Casa Pia,Arouca,Casa Pia,H,5,16,1.85,2026-12-17,2026-12-19,played,1-1,D,-1.0,football-data
-mix18,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,bet,,,,
-noeng,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,bet,,,,
-t5b2,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,bet,,,,
-top2,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,bet,,,,
-top5,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,bet,,,,
-t2b5,Scotland Premiership,2026-12-20,12:00,Aberdeen v Celtic,Celtic,Aberdeen,A,2,10,1.45,2026-12-19,2026-12-20,bet,,,,
-top5,Scotland Premiership,2026-12-20,12:00,Aberdeen v Celtic,Celtic,Aberdeen,A,2,10,1.45,2026-12-20,2026-12-20,bet,,,,
+mix18,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,waiting for result,,,,
+noeng,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,waiting for result,,,,
+t5b2,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,waiting for result,,,,
+top2,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,waiting for result,,,,
+top5,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,waiting for result,,,,
+t2b5,Scotland Premiership,2026-12-20,12:00,Aberdeen v Celtic,Celtic,Aberdeen,A,2,10,1.45,2026-12-19,2026-12-20,played,0-3,W,0.45,football-data
+top5,Scotland Premiership,2026-12-20,12:00,Aberdeen v Celtic,Celtic,Aberdeen,A,2,10,1.45,2026-12-20,2026-12-20,played,0-3,W,0.45,football-data
 mix18,Spain Segunda,2026-12-20,13:00,Albacete v Mallorca,Mallorca,Albacete,A,5,18,2.73,2026-12-19,2026-12-20,no longer qualifies (table changed before kick-off),,,,
-mix18,Switzerland Super League,2026-12-20,13:00,Vaduz v Lugano,Lugano,Vaduz,A,1,11,1.8,2026-12-20,2026-12-20,bet,,,,
+mix18,Switzerland Super League,2026-12-20,13:00,Vaduz v Lugano,Lugano,Vaduz,A,1,11,1.8,2026-12-20,2026-12-20,played,2-2,D,-1.0,football-data
 noeng,Spain Segunda,2026-12-20,13:00,Albacete v Mallorca,Mallorca,Albacete,A,5,18,2.73,2026-12-19,2026-12-20,no longer qualifies (table changed before kick-off),,,,
-noeng,Switzerland Super League,2026-12-20,13:00,Vaduz v Lugano,Lugano,Vaduz,A,1,11,1.8,2026-12-20,2026-12-20,bet,,,,
-t2b5,Switzerland Super League,2026-12-20,13:00,Vaduz v Lugano,Lugano,Vaduz,A,1,11,1.8,2026-12-19,2026-12-20,bet,,,,
-t5b2,Switzerland Super League,2026-12-20,13:00,Vaduz v Lugano,Lugano,Vaduz,A,1,11,1.8,2026-12-20,2026-12-20,bet,,,,
+noeng,Switzerland Super League,2026-12-20,13:00,Vaduz v Lugano,Lugano,Vaduz,A,1,11,1.8,2026-12-20,2026-12-20,played,2-2,D,-1.0,football-data
+t2b5,Switzerland Super League,2026-12-20,13:00,Vaduz v Lugano,Lugano,Vaduz,A,1,11,1.8,2026-12-19,2026-12-20,played,2-2,D,-1.0,football-data
+t5b2,Switzerland Super League,2026-12-20,13:00,Vaduz v Lugano,Lugano,Vaduz,A,1,11,1.8,2026-12-20,2026-12-20,played,2-2,D,-1.0,football-data
 top2,Spain Segunda,2026-12-20,13:00,Albacete v Mallorca,Mallorca,Albacete,A,5,18,2.73,2026-12-19,2026-12-20,no longer qualifies (table changed before kick-off),,,,
-top2,Switzerland Super League,2026-12-20,13:00,Vaduz v Lugano,Lugano,Vaduz,A,1,11,1.8,2026-12-20,2026-12-20,bet,,,,
+top2,Switzerland Super League,2026-12-20,13:00,Vaduz v Lugano,Lugano,Vaduz,A,1,11,1.8,2026-12-20,2026-12-20,played,2-2,D,-1.0,football-data
 top5,Spain Segunda,2026-12-20,13:00,Albacete v Mallorca,Mallorca,Albacete,A,5,18,2.73,2026-12-19,2026-12-20,no longer qualifies (table changed before kick-off),,,,
-top5,Switzerland Super League,2026-12-20,13:00,Vaduz v Lugano,Lugano,Vaduz,A,1,11,1.8,2026-12-19,2026-12-20,bet,,,,
-top2,England Premier League,2026-12-20,14:00,Brighton v Ipswich,Brighton,Ipswich,H,4,18,1.3,2026-12-15,2026-12-20,bet,,,,
-top5,England Premier League,2026-12-20,14:00,Brighton v Ipswich,Brighton,Ipswich,H,4,18,1.3,2026-12-15,2026-12-20,bet,,,,
-mix18,Spain La Liga,2026-12-20,15:15,Celta v Ath Madrid,Ath Madrid,Celta,A,3,16,1.88,2026-12-17,2026-12-20,bet,,,,
-noeng,Spain La Liga,2026-12-20,15:15,Celta v Ath Madrid,Ath Madrid,Celta,A,3,16,1.88,2026-12-17,2026-12-20,bet,,,,
-top2,Spain La Liga,2026-12-20,15:15,Celta v Ath Madrid,Ath Madrid,Celta,A,3,16,1.88,2026-12-17,2026-12-20,bet,,,,
-top5,Spain La Liga,2026-12-20,15:15,Celta v Ath Madrid,Ath Madrid,Celta,A,3,16,1.88,2026-12-17,2026-12-20,bet,,,,
-t2b5,Greece Super League,2026-12-20,15:30,Panathinaikos v Iraklis,Panathinaikos,Iraklis,H,1,10,1.14,2026-12-19,2026-12-20,bet,,,,
-top5,Greece Super League,2026-12-20,15:30,Panathinaikos v Iraklis,Panathinaikos,Iraklis,H,1,10,1.14,2026-12-19,2026-12-20,bet,,,,
-mix18,Italy Serie B,2026-12-20,16:15,Palermo v Virtus Entella,Palermo,Virtus Entella,H,2,18,1.44,2026-12-19,2026-12-20,bet,,,,
-noeng,Italy Serie B,2026-12-20,16:15,Palermo v Virtus Entella,Palermo,Virtus Entella,H,2,18,1.44,2026-12-19,2026-12-20,bet,,,,
-t2b5,Italy Serie B,2026-12-20,16:15,Palermo v Virtus Entella,Palermo,Virtus Entella,H,2,18,1.44,2026-12-19,2026-12-20,bet,,,,
-top2,Italy Serie B,2026-12-20,16:15,Palermo v Virtus Entella,Palermo,Virtus Entella,H,2,18,1.44,2026-12-19,2026-12-20,bet,,,,
-top5,Italy Serie B,2026-12-20,16:15,Palermo v Virtus Entella,Palermo,Virtus Entella,H,2,18,1.44,2026-12-19,2026-12-20,bet,,,,
-t2b5,England Premier League,2026-12-20,16:30,Arsenal v Man United,Arsenal,Man United,H,1,19,1.36,2026-12-15,2026-12-20,bet,,,,
-t5b2,England Premier League,2026-12-20,16:30,Arsenal v Man United,Arsenal,Man United,H,1,19,1.36,2026-12-15,2026-12-20,bet,,,,
-top2,England Premier League,2026-12-20,16:30,Arsenal v Man United,Arsenal,Man United,H,1,19,1.36,2026-12-15,2026-12-20,bet,,,,
-top5,England Premier League,2026-12-20,16:30,Arsenal v Man United,Arsenal,Man United,H,1,19,1.36,2026-12-15,2026-12-20,bet,,,,
-mix18,Belgium Pro League,2026-12-20,18:15,Westerlo v Gent,Gent,Westerlo,A,3,15,2.22,2026-12-19,2026-12-20,bet,,,,
-noeng,Belgium Pro League,2026-12-20,18:15,Westerlo v Gent,Gent,Westerlo,A,3,15,2.22,2026-12-19,2026-12-20,bet,,,,
-top2,Belgium Pro League,2026-12-20,18:15,Westerlo v Gent,Gent,Westerlo,A,3,15,2.22,2026-12-19,2026-12-20,bet,,,,
-top5,Belgium Pro League,2026-12-20,18:15,Westerlo v Gent,Gent,Westerlo,A,3,15,2.22,2026-12-19,2026-12-20,bet,,,,
-mix18,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhoven,Zwolle,H,1,14,1.12,2026-12-17,2026-12-20,bet,,,,
-noeng,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhoven,Zwolle,H,1,14,1.12,2026-12-17,2026-12-20,bet,,,,
-t2b5,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhoven,Zwolle,H,1,14,1.12,2026-12-17,2026-12-20,bet,,,,
-top2,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhoven,Zwolle,H,1,14,1.12,2026-12-17,2026-12-20,bet,,,,
-top5,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhoven,Zwolle,H,1,14,1.12,2026-12-17,2026-12-20,bet,,,,
-noeng,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,1,13,1.37,2026-12-19,2026-12-20,bet,,,,
-t2b5,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,1,13,1.37,2026-12-19,2026-12-20,bet,,,,
-top2,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,1,13,1.37,2026-12-19,2026-12-20,bet,,,,
-top5,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,1,13,1.37,2026-12-19,2026-12-20,bet,,,,
-mix18,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-20,bet,,,,
-noeng,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-20,bet,,,,
-t2b5,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-20,bet,,,,
-top2,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-20,bet,,,,
-top5,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-20,bet,,,,
+top5,Switzerland Super League,2026-12-20,13:00,Vaduz v Lugano,Lugano,Vaduz,A,1,11,1.8,2026-12-19,2026-12-20,played,2-2,D,-1.0,football-data
+top2,England Premier League,2026-12-20,14:00,Brighton v Ipswich,Brighton,Ipswich,H,4,18,1.3,2026-12-15,2026-12-20,played,4-0,W,0.3,football-data
+top5,England Premier League,2026-12-20,14:00,Brighton v Ipswich,Brighton,Ipswich,H,4,18,1.3,2026-12-15,2026-12-20,played,4-0,W,0.3,football-data
+mix18,Spain La Liga,2026-12-20,15:15,Celta v Ath Madrid,Ath Madrid,Celta,A,3,16,1.88,2026-12-17,2026-12-20,played,0-2,W,0.88,football-data
+noeng,Spain La Liga,2026-12-20,15:15,Celta v Ath Madrid,Ath Madrid,Celta,A,3,16,1.88,2026-12-17,2026-12-20,played,0-2,W,0.88,football-data
+top2,Spain La Liga,2026-12-20,15:15,Celta v Ath Madrid,Ath Madrid,Celta,A,3,16,1.88,2026-12-17,2026-12-20,played,0-2,W,0.88,football-data
+top5,Spain La Liga,2026-12-20,15:15,Celta v Ath Madrid,Ath Madrid,Celta,A,3,16,1.88,2026-12-17,2026-12-20,played,0-2,W,0.88,football-data
+t2b5,Greece Super League,2026-12-20,15:30,Panathinaikos v Iraklis,Panathinaikos,Iraklis,H,1,10,1.14,2026-12-19,2026-12-20,played,3-1,W,0.14,football-data
+top5,Greece Super League,2026-12-20,15:30,Panathinaikos v Iraklis,Panathinaikos,Iraklis,H,1,10,1.14,2026-12-19,2026-12-20,played,3-1,W,0.14,football-data
+mix18,Italy Serie B,2026-12-20,16:15,Palermo v Virtus Entella,Palermo,Virtus Entella,H,2,18,1.44,2026-12-19,2026-12-20,played,5-0,W,0.44,football-data
+noeng,Italy Serie B,2026-12-20,16:15,Palermo v Virtus Entella,Palermo,Virtus Entella,H,2,18,1.44,2026-12-19,2026-12-20,played,5-0,W,0.44,football-data
+t2b5,Italy Serie B,2026-12-20,16:15,Palermo v Virtus Entella,Palermo,Virtus Entella,H,2,18,1.44,2026-12-19,2026-12-20,played,5-0,W,0.44,football-data
+top2,Italy Serie B,2026-12-20,16:15,Palermo v Virtus Entella,Palermo,Virtus Entella,H,2,18,1.44,2026-12-19,2026-12-20,played,5-0,W,0.44,football-data
+top5,Italy Serie B,2026-12-20,16:15,Palermo v Virtus Entella,Palermo,Virtus Entella,H,2,18,1.44,2026-12-19,2026-12-20,played,5-0,W,0.44,football-data
+t2b5,England Premier League,2026-12-20,16:30,Arsenal v Man United,Arsenal,Man United,H,1,19,1.36,2026-12-15,2026-12-20,played,3-2,W,0.36,football-data
+t5b2,England Premier League,2026-12-20,16:30,Arsenal v Man United,Arsenal,Man United,H,1,19,1.36,2026-12-15,2026-12-20,played,3-2,W,0.36,football-data
+top2,England Premier League,2026-12-20,16:30,Arsenal v Man United,Arsenal,Man United,H,1,19,1.36,2026-12-15,2026-12-20,played,3-2,W,0.36,football-data
+top5,England Premier League,2026-12-20,16:30,Arsenal v Man United,Arsenal,Man United,H,1,19,1.36,2026-12-15,2026-12-20,played,3-2,W,0.36,football-data
+mix18,Belgium Pro League,2026-12-20,18:15,Westerlo v Gent,Gent,Westerlo,A,3,15,2.22,2026-12-19,2026-12-20,played,3-2,L,-1.0,football-data
+noeng,Belgium Pro League,2026-12-20,18:15,Westerlo v Gent,Gent,Westerlo,A,3,15,2.22,2026-12-19,2026-12-20,played,3-2,L,-1.0,football-data
+top2,Belgium Pro League,2026-12-20,18:15,Westerlo v Gent,Gent,Westerlo,A,3,15,2.22,2026-12-19,2026-12-20,played,3-2,L,-1.0,football-data
+top5,Belgium Pro League,2026-12-20,18:15,Westerlo v Gent,Gent,Westerlo,A,3,15,2.22,2026-12-19,2026-12-20,played,3-2,L,-1.0,football-data
+mix18,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhoven,Zwolle,H,1,14,1.12,2026-12-17,2026-12-20,played,1-0,W,0.12,football-data
+noeng,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhoven,Zwolle,H,1,14,1.12,2026-12-17,2026-12-20,played,1-0,W,0.12,football-data
+t2b5,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhoven,Zwolle,H,1,14,1.12,2026-12-17,2026-12-20,played,1-0,W,0.12,football-data
+top2,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhoven,Zwolle,H,1,14,1.12,2026-12-17,2026-12-20,played,1-0,W,0.12,football-data
+top5,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhoven,Zwolle,H,1,14,1.12,2026-12-17,2026-12-20,played,1-0,W,0.12,football-data
+noeng,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,2,13,1.37,2026-12-19,2026-12-21,bet,,,,
+t2b5,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,2,13,1.37,2026-12-19,2026-12-21,bet,,,,
+top2,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,2,13,1.37,2026-12-19,2026-12-21,bet,,,,
+top5,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,2,13,1.37,2026-12-19,2026-12-21,bet,,,,
+mix18,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,bet,,,,
+noeng,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,bet,,,,
+t2b5,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,bet,,,,
+top2,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,bet,,,,
+top5,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,bet,,,,
