@@ -2,51 +2,51 @@
  "rows": [
   {
    "bin": "0.0-0.1",
-   "predicted": 0.0749,
-   "observed": 0.0526,
-   "n": 209
+   "predicted": 0.0751,
+   "observed": 0.0524,
+   "n": 210
   },
   {
    "bin": "0.1-0.2",
    "predicted": 0.1602,
-   "observed": 0.125,
-   "n": 1224
+   "observed": 0.1252,
+   "n": 1230
   },
   {
    "bin": "0.2-0.3",
    "predicted": 0.2541,
-   "observed": 0.2462,
-   "n": 4550
+   "observed": 0.2459,
+   "n": 4563
   },
   {
    "bin": "0.3-0.4",
    "predicted": 0.3465,
-   "observed": 0.3417,
+   "observed": 0.3423,
    "n": 1744
   },
   {
    "bin": "0.4-0.5",
    "predicted": 0.4473,
-   "observed": 0.445,
-   "n": 1364
+   "observed": 0.4452,
+   "n": 1368
   },
   {
    "bin": "0.5-0.6",
-   "predicted": 0.5453,
-   "observed": 0.5897,
-   "n": 870
+   "predicted": 0.5452,
+   "observed": 0.5894,
+   "n": 872
   },
   {
    "bin": "0.6-0.7",
-   "predicted": 0.6456,
-   "observed": 0.721,
-   "n": 491
+   "predicted": 0.6455,
+   "observed": 0.7215,
+   "n": 492
   },
   {
    "bin": "0.7-0.8",
-   "predicted": 0.7418,
-   "observed": 0.8218,
-   "n": 202
+   "predicted": 0.7414,
+   "observed": 0.8195,
+   "n": 205
   },
   {
    "bin": "0.8-0.9",
@@ -58,7 +58,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "football-data.co.uk Premier League results, shots, xG (2026/27) and average closing odds, 2014/15 to 2026/27; walk-forward test 11 Aug 2017 to 14 Dec 2026"
+   "value": "football-data.co.uk Premier League results, shots, xG (2026/27) and average closing odds, 2014/15 to 2026/27; walk-forward test 11 Aug 2017 to 21 Dec 2026"
   },
   {
    "label": "model.py",

@@ -274,9 +274,10 @@ key = lambda r: (r["group"], r["league"], r["match"], r["date"], r["team"])
 book = {key(r): r for r in led}
 NOLONGER = "no longer qualifies (table changed before kick-off)"
 # one entry per game: an entry left behind under an old date when a game was rescheduled is merged into the new one
-for k in [k for k in book if book[k]["status"] == NOLONGER]:
+STALE = ("waiting for result", "postponed")  # a game that waited or was postponed and now has a later date
+for k in [k for k in book if book[k]["status"] in (NOLONGER,) + STALE]:
     if any(o != k and o[:3] == k[:3] and o[4] == k[4] and abs(pd.Timestamp(o[3]) - pd.Timestamp(k[3])) <= pd.Timedelta(days=7)
-           for o in book):
+           and (book[k]["status"] == NOLONGER or o[3] > k[3]) for o in book):
         first = min(book[o]["first_listed"] for o in book if o[:3] == k[:3] and o[4] == k[4])
         book.pop(k)
         for o in book:
@@ -289,7 +290,7 @@ for r in games:
         continue
     k = key(r)
     if k not in book:  # the same game moved to another day (rescheduled): keep its one entry, under the new date
-        moved = [o for o in book if o[:3] == k[:3] and o[4] == k[4] and book[o]["status"] in ("bet", NOLONGER)
+        moved = [o for o in book if o[:3] == k[:3] and o[4] == k[4] and book[o]["status"] in ("bet", NOLONGER) + STALE
                  and abs(pd.Timestamp(o[3]) - pd.Timestamp(k[3])) <= pd.Timedelta(days=7)]
         if moved:
             book[k] = book.pop(moved[0])

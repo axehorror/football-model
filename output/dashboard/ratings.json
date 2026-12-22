@@ -2,129 +2,129 @@
  "rows": [
   {
    "team": "Arsenal",
-   "attack": 0.21,
-   "defence": 0.417,
-   "overall": 0.627
+   "attack": 0.207,
+   "defence": 0.372,
+   "overall": 0.579
   },
   {
    "team": "Man City",
-   "attack": 0.288,
-   "defence": 0.183,
-   "overall": 0.471
+   "attack": 0.287,
+   "defence": 0.192,
+   "overall": 0.479
   },
   {
    "team": "Brighton",
-   "attack": 0.138,
-   "defence": 0.195,
-   "overall": 0.333
+   "attack": 0.159,
+   "defence": 0.205,
+   "overall": 0.364
   },
   {
    "team": "Liverpool",
-   "attack": 0.18,
+   "attack": 0.177,
    "defence": 0.124,
-   "overall": 0.304
-  },
-  {
-   "team": "Brentford",
-   "attack": 0.13,
-   "defence": 0.048,
-   "overall": 0.178
-  },
-  {
-   "team": "Bournemouth",
-   "attack": 0.123,
-   "defence": 0.04,
-   "overall": 0.163
+   "overall": 0.301
   },
   {
    "team": "Leeds",
-   "attack": -0.05,
-   "defence": 0.189,
-   "overall": 0.139
+   "attack": 0.002,
+   "defence": 0.215,
+   "overall": 0.218
   },
   {
-   "team": "Chelsea",
-   "attack": 0.144,
-   "defence": -0.047,
-   "overall": 0.096
+   "team": "Bournemouth",
+   "attack": 0.095,
+   "defence": 0.041,
+   "overall": 0.136
   },
   {
    "team": "Aston Villa",
    "attack": 0.135,
-   "defence": -0.04,
-   "overall": 0.095
+   "defence": -0.006,
+   "overall": 0.129
   },
   {
-   "team": "Nott'm Forest",
-   "attack": -0.016,
-   "defence": 0.037,
-   "overall": 0.021
+   "team": "Brentford",
+   "attack": 0.115,
+   "defence": 0.015,
+   "overall": 0.129
+  },
+  {
+   "team": "Chelsea",
+   "attack": 0.112,
+   "defence": -0.047,
+   "overall": 0.065
   },
   {
    "team": "Newcastle",
-   "attack": 0.008,
-   "defence": -0.009,
-   "overall": -0.001
+   "attack": 0.04,
+   "defence": 0.006,
+   "overall": 0.046
+  },
+  {
+   "team": "Nott'm Forest",
+   "attack": 0.0,
+   "defence": 0.043,
+   "overall": 0.043
+  },
+  {
+   "team": "Man United",
+   "attack": 0.16,
+   "defence": -0.147,
+   "overall": 0.013
   },
   {
    "team": "Tottenham",
-   "attack": -0.101,
+   "attack": -0.102,
    "defence": 0.093,
    "overall": -0.008
   },
   {
-   "team": "Man United",
-   "attack": 0.132,
-   "defence": -0.152,
-   "overall": -0.02
+   "team": "Hull",
+   "attack": -0.158,
+   "defence": 0.066,
+   "overall": -0.092
   },
   {
    "team": "Fulham",
-   "attack": -0.109,
-   "defence": 0.052,
-   "overall": -0.057
-  },
-  {
-   "team": "Hull",
-   "attack": -0.143,
-   "defence": 0.073,
-   "overall": -0.07
+   "attack": -0.131,
+   "defence": 0.006,
+   "overall": -0.126
   },
   {
    "team": "Everton",
-   "attack": -0.112,
-   "defence": -0.018,
-   "overall": -0.13
+   "attack": -0.121,
+   "defence": -0.033,
+   "overall": -0.154
   },
   {
    "team": "Sunderland",
-   "attack": -0.182,
-   "defence": -0.025,
-   "overall": -0.207
+   "attack": -0.183,
+   "defence": -0.026,
+   "overall": -0.209
   },
   {
    "team": "Crystal Palace",
-   "attack": -0.064,
-   "defence": -0.213,
-   "overall": -0.276
-  },
-  {
-   "team": "Ipswich",
-   "attack": -0.244,
-   "defence": -0.339,
-   "overall": -0.582
+   "attack": -0.06,
+   "defence": -0.207,
+   "overall": -0.267
   },
   {
    "team": "Coventry",
-   "attack": -0.247,
-   "defence": -0.361,
-   "overall": -0.607
+   "attack": -0.241,
+   "defence": -0.318,
+   "overall": -0.559
+  },
+  {
+   "team": "Ipswich",
+   "attack": -0.255,
+   "defence": -0.363,
+   "overall": -0.618
   }
  ],
  "meta": [
   {
    "label": "Input",
-   "value": "Model fitted on all Premier League results through 14 Dec 2026"
+   "value": "Model fitted on all Premier League results through 21 Dec 2026"
   },
   {
    "label": "model.py",

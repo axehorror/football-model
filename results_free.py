@@ -105,7 +105,10 @@ def main():
         home, away = match.split(" v ", 1)
         ev = find(home, away, day)
         if ev is None:
-            missing.append(f"{match} ({day})")
+            if (league, match) in old and old[(league, match)]["status"] in KEEP:  # postponed before: keep that
+                found[(league, match)] = old[(league, match)]
+            else:
+                missing.append(f"{match} ({day})")
             continue
         st = ev.get("strStatus") or ""
         if st not in KEEP:

@@ -1,59 +1,39 @@
 league,team,attack,defence,strength
-La Liga,Barcelona,0.708,-0.258,0.965
-La Liga,Real Madrid,0.452,-0.344,0.796
-La Liga,Ath Madrid,0.261,-0.13,0.391
-La Liga,Villarreal,0.179,-0.103,0.282
-La Liga,Ath Bilbao,0.089,-0.156,0.246
-La Liga,Betis,0.142,0.04,0.102
-La Liga,Sevilla,-0.012,-0.053,0.04
-La Liga,Alaves,0.027,-0.003,0.03
-La Liga,Vallecano,-0.049,0.002,-0.051
-La Liga,Celta,-0.129,-0.058,-0.071
-La Liga,Valencia,-0.151,-0.064,-0.087
-La Liga,Sociedad,0.08,0.182,-0.102
-La Liga,Espanol,-0.176,-0.034,-0.142
-La Liga,Osasuna,-0.112,0.085,-0.196
-La Liga,Elche,-0.143,0.068,-0.21
-La Liga,Levante,-0.038,0.211,-0.249
-La Liga,La Coruna,-0.208,0.089,-0.298
-La Liga,Santander,0.051,0.44,-0.389
-La Liga,Getafe,-0.477,-0.041,-0.436
-La Liga,Malaga,-0.365,0.434,-0.8
-Premier League,Arsenal,0.21,-0.417,0.627
-Premier League,Man City,0.288,-0.183,0.471
-Premier League,Brighton,0.138,-0.195,0.333
-Premier League,Liverpool,0.18,-0.124,0.304
-Premier League,Brentford,0.13,-0.048,0.178
-Premier League,Bournemouth,0.123,-0.04,0.163
-Premier League,Leeds,-0.05,-0.189,0.139
-Premier League,Chelsea,0.144,0.047,0.096
-Premier League,Aston Villa,0.135,0.04,0.095
-Premier League,Nott'm Forest,-0.016,-0.037,0.021
-Premier League,Newcastle,0.008,0.009,-0.001
-Premier League,Tottenham,-0.101,-0.093,-0.008
-Premier League,Man United,0.132,0.152,-0.02
-Premier League,Fulham,-0.109,-0.052,-0.057
-Premier League,Hull,-0.143,-0.073,-0.07
-Premier League,Everton,-0.112,0.018,-0.13
-Premier League,Sunderland,-0.182,0.025,-0.207
-Premier League,Crystal Palace,-0.064,0.213,-0.276
-Premier League,Ipswich,-0.244,0.339,-0.582
-Premier League,Coventry,-0.247,0.361,-0.607
-Primeira Liga,Benfica,0.563,-0.305,0.868
-Primeira Liga,Porto,0.375,-0.405,0.78
-Primeira Liga,Sp Lisbon,0.47,-0.25,0.72
-Primeira Liga,Sp Braga,0.152,-0.131,0.283
-Primeira Liga,Santa Clara,-0.089,-0.188,0.099
-Primeira Liga,Gil Vicente,-0.037,-0.122,0.085
-Primeira Liga,Guimaraes,-0.053,-0.107,0.054
-Primeira Liga,Famalicao,0.003,-0.044,0.047
-Primeira Liga,Arouca,-0.027,-0.0,-0.027
-Primeira Liga,Alverca,0.002,0.066,-0.063
-Primeira Liga,Estrela,-0.049,0.135,-0.183
-Primeira Liga,Academico Viseu,-0.036,0.15,-0.187
-Primeira Liga,Estoril,-0.08,0.165,-0.245
-Primeira Liga,Nacional,-0.15,0.114,-0.264
-Primeira Liga,Moreirense,-0.178,0.128,-0.306
-Primeira Liga,Casa Pia,-0.292,0.128,-0.42
-Primeira Liga,Rio Ave,-0.213,0.238,-0.451
-Primeira Liga,Maritimo,-0.226,0.276,-0.502
+Premier League,Arsenal,0.207,-0.372,0.579
+Premier League,Man City,0.287,-0.192,0.479
+Premier League,Brighton,0.159,-0.205,0.364
+Premier League,Liverpool,0.177,-0.124,0.301
+Premier League,Leeds,0.002,-0.215,0.218
+Premier League,Bournemouth,0.095,-0.041,0.136
+Premier League,Aston Villa,0.135,0.006,0.129
+Premier League,Brentford,0.115,-0.015,0.129
+Premier League,Chelsea,0.112,0.047,0.065
+Premier League,Newcastle,0.04,-0.006,0.046
+Premier League,Nott'm Forest,0.0,-0.043,0.043
+Premier League,Man United,0.16,0.147,0.013
+Premier League,Tottenham,-0.102,-0.093,-0.008
+Premier League,Hull,-0.158,-0.066,-0.092
+Premier League,Fulham,-0.131,-0.006,-0.126
+Premier League,Everton,-0.121,0.033,-0.154
+Premier League,Sunderland,-0.183,0.026,-0.209
+Premier League,Crystal Palace,-0.06,0.207,-0.267
+Premier League,Coventry,-0.241,0.318,-0.559
+Premier League,Ipswich,-0.255,0.363,-0.618
+Primeira Liga,Benfica,0.587,-0.292,0.878
+Primeira Liga,Porto,0.404,-0.371,0.775
+Primeira Liga,Sp Lisbon,0.466,-0.255,0.721
+Primeira Liga,Sp Braga,0.143,-0.137,0.281
+Primeira Liga,Gil Vicente,-0.056,-0.151,0.094
+Primeira Liga,Santa Clara,-0.082,-0.166,0.085
+Primeira Liga,Guimaraes,-0.029,-0.1,0.07
+Primeira Liga,Famalicao,0.026,0.0,0.026
+Primeira Liga,Arouca,-0.033,0.012,-0.045
+Primeira Liga,Alverca,-0.029,0.045,-0.073
+Primeira Liga,Academico Viseu,-0.042,0.145,-0.187
+Primeira Liga,Estrela,-0.08,0.133,-0.213
+Primeira Liga,Estoril,-0.088,0.156,-0.244
+Primeira Liga,Nacional,-0.155,0.103,-0.258
+Primeira Liga,Moreirense,-0.187,0.122,-0.309
+Primeira Liga,Casa Pia,-0.276,0.122,-0.398
+Primeira Liga,Maritimo,-0.215,0.231,-0.446
+Primeira Liga,Rio Ave,-0.2,0.271,-0.471

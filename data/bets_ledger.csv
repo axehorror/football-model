@@ -43,11 +43,6 @@ mix18,Portugal Primeira Liga,2026-12-19,20:30,Arouca v Casa Pia,Arouca,Casa Pia,
 noeng,Portugal Primeira Liga,2026-12-19,20:30,Arouca v Casa Pia,Arouca,Casa Pia,H,5,16,1.85,2026-12-17,2026-12-19,played,1-1,D,-1.0,football-data
 top2,Portugal Primeira Liga,2026-12-19,20:30,Arouca v Casa Pia,Arouca,Casa Pia,H,5,16,1.85,2026-12-17,2026-12-19,played,1-1,D,-1.0,football-data
 top5,Portugal Primeira Liga,2026-12-19,20:30,Arouca v Casa Pia,Arouca,Casa Pia,H,5,16,1.85,2026-12-17,2026-12-19,played,1-1,D,-1.0,football-data
-mix18,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,waiting for result,,,,
-noeng,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,waiting for result,,,,
-t5b2,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,waiting for result,,,,
-top2,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,waiting for result,,,,
-top5,Portugal Primeira Liga,2026-12-20,,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,,2026-12-17,2026-12-20,waiting for result,,,,
 t2b5,Scotland Premiership,2026-12-20,12:00,Aberdeen v Celtic,Celtic,Aberdeen,A,2,10,1.45,2026-12-19,2026-12-20,played,0-3,W,0.45,football-data
 top5,Scotland Premiership,2026-12-20,12:00,Aberdeen v Celtic,Celtic,Aberdeen,A,2,10,1.45,2026-12-20,2026-12-20,played,0-3,W,0.45,football-data
 mix18,Spain Segunda,2026-12-20,13:00,Albacete v Mallorca,Mallorca,Albacete,A,5,18,2.73,2026-12-19,2026-12-20,no longer qualifies (table changed before kick-off),,,,
@@ -86,12 +81,27 @@ noeng,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhov
 t2b5,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhoven,Zwolle,H,1,14,1.12,2026-12-17,2026-12-20,played,1-0,W,0.12,football-data
 top2,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhoven,Zwolle,H,1,14,1.12,2026-12-17,2026-12-20,played,1-0,W,0.12,football-data
 top5,Netherlands Eredivisie,2026-12-20,19:00,PSV Eindhoven v Zwolle,PSV Eindhoven,Zwolle,H,1,14,1.12,2026-12-17,2026-12-20,played,1-0,W,0.12,football-data
-noeng,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,2,13,1.37,2026-12-19,2026-12-21,bet,,,,
-t2b5,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,2,13,1.37,2026-12-19,2026-12-21,bet,,,,
-top2,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,2,13,1.37,2026-12-19,2026-12-21,bet,,,,
-top5,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,2,13,1.37,2026-12-19,2026-12-21,bet,,,,
-mix18,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,bet,,,,
-noeng,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,bet,,,,
-t2b5,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,bet,,,,
-top2,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,bet,,,,
-top5,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,bet,,,,
+noeng,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,2,13,1.37,2026-12-19,2026-12-21,played,6-0,W,0.37,football-data
+t2b5,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,2,13,1.37,2026-12-19,2026-12-21,played,6-0,W,0.37,football-data
+top2,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,2,13,1.37,2026-12-19,2026-12-21,played,6-0,W,0.37,football-data
+top5,Romania Liga 1,2026-12-21,18:00,Univ. Craiova v Otelul,Univ. Craiova,Otelul,H,2,13,1.37,2026-12-19,2026-12-21,played,6-0,W,0.37,football-data
+mix18,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,played,2-5,W,0.11,football-data
+noeng,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,played,2-5,W,0.11,football-data
+t2b5,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,played,2-5,W,0.11,football-data
+top2,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,played,2-5,W,0.11,football-data
+top5,Portugal Primeira Liga,2026-12-21,18:45,Rio Ave v Benfica,Benfica,Rio Ave,A,2,15,1.11,2026-12-17,2026-12-21,played,2-5,W,0.11,football-data
+mix18,Portugal Primeira Liga,2026-12-22,20:45,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,1.17,2026-12-17,2026-12-22,bet,,,,
+noeng,Portugal Primeira Liga,2026-12-22,20:45,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,1.17,2026-12-17,2026-12-22,bet,,,,
+t5b2,Portugal Primeira Liga,2026-12-22,20:45,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,1.17,2026-12-17,2026-12-22,bet,,,,
+top2,Portugal Primeira Liga,2026-12-22,20:45,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,1.17,2026-12-17,2026-12-22,bet,,,,
+top5,Portugal Primeira Liga,2026-12-22,20:45,Sp Lisbon v Estoril,Sp Lisbon,Estoril,H,3,18,1.17,2026-12-17,2026-12-22,bet,,,,
+noeng,Scotland League Two,2026-12-23,19:45,Stranraer v Annan Athletic,Stranraer,Annan Athletic,H,2,9,1.42,2026-12-22,2026-12-22,bet,,,,
+t2b5,Scotland League One,2026-12-23,19:45,Ross County v Montrose,Ross County,Montrose,H,1,6,1.09,2026-12-22,2026-12-22,bet,,,,
+t2b5,Scotland League Two,2026-12-23,19:45,Stranraer v Annan Athletic,Stranraer,Annan Athletic,H,2,9,1.42,2026-12-22,2026-12-22,bet,,,,
+t5b2,Scotland League Two,2026-12-23,19:45,Elgin v Forfar,Elgin,Forfar,H,3,10,1.52,2026-12-22,2026-12-22,bet,,,,
+t5b2,Scotland League Two,2026-12-23,19:45,Stranraer v Annan Athletic,Stranraer,Annan Athletic,H,2,9,1.42,2026-12-22,2026-12-22,bet,,,,
+top2,Scotland League Two,2026-12-23,19:45,Stranraer v Annan Athletic,Stranraer,Annan Athletic,H,2,9,1.42,2026-12-22,2026-12-22,bet,,,,
+top5,Scotland League Two,2026-12-23,19:45,Elgin v Forfar,Elgin,Forfar,H,3,10,1.52,2026-12-22,2026-12-22,bet,,,,
+top5,Scotland League Two,2026-12-23,19:45,Stranraer v Annan Athletic,Stranraer,Annan Athletic,H,2,9,1.42,2026-12-22,2026-12-22,bet,,,,
+top2,England Premier League,2026-12-26,15:00,Fulham v Brighton,Brighton,Fulham,A,3,17,,2026-12-22,2026-12-22,bet,,,,
+top5,England Premier League,2026-12-26,15:00,Fulham v Brighton,Brighton,Fulham,A,3,17,,2026-12-22,2026-12-22,bet,,,,

@@ -1,25 +1,5 @@
 [
  {
-  "league": "Spain La Liga",
-  "match": "La Coruna v Real Madrid",
-  "date": "2026-12-20"
- },
- {
-  "league": "Netherlands Eredivisie",
-  "match": "Utrecht v Heerenveen",
-  "date": "2026-12-19"
- },
- {
-  "league": "Portugal Primeira Liga",
-  "match": "Sp Braga v Academico Viseu",
-  "date": "2026-12-20"
- },
- {
-  "league": "Portugal Primeira Liga",
-  "match": "Sp Lisbon v Estoril",
-  "date": "2026-12-20"
- },
- {
   "league": "Switzerland Super League",
   "match": "Basel v Zurich",
   "date": "2026-12-19"

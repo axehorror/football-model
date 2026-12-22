@@ -1,14 +1,14 @@
 team,player,status,chance,news,share_of_team_minutes_pct,share_of_team_xgi_pct
 Arsenal,Saka,Injured,0,Thigh injury - Expected back 27 Dec,3.8,9.6
-Aston Villa,Lindelöf,Injured,0,Hamstring injury - Expected back 2 Jan,8.3,2.3
-Aston Villa,Goretzka,Injured,0,Unspecified injury - Expected back 16 Jan,2.1,3.0
+Aston Villa,Lindelöf,Injured,0,Hamstring injury - Expected back 2 Jan,7.8,2.2
+Aston Villa,Gomes,Suspended,0,Suspended until 2 Jan,4.8,3.0
 Bournemouth,Scott,Doubtful,75,Head injury - 75% chance of playing,4.9,6.0
 Brentford,Kelleher,Suspended,0,Suspended until 30 Dec,8.8,0.1
 Brentford,Hickey,Injured,0,Hamstring injury - Unknown return date,2.2,0.4
 Brighton,Dunk,Injured,0,Hip injury - Unknown return date,5.3,0.5
 Brighton,Yalcouyé,Injured,0,Knee injury - Unknown return date,2.0,4.1
-Chelsea,João Pedro,Doubtful,75,Thigh injury - 75% chance of playing,3.5,9.7
-Chelsea,Hato,Injured,0,Back injury - Unknown return date,2.8,0.7
+Chelsea,Colwill,Suspended,0,Suspended until 30 Dec,7.8,5.6
+Chelsea,Hato,Injured,0,Back injury - Unknown return date,2.6,0.6
 Coventry,Awoniyi,Injured,0,Ankle injury - Unknown return date,3.1,10.4
 Crystal Palace,Mitchell,Doubtful,25,Knee injury - 25% chance of playing,7.0,5.6
 Crystal Palace,Canvot,Doubtful,75,Illness - 75% chance of playing,6.5,0.7
@@ -27,6 +27,7 @@ Hull,Stroud,Injured,0,Calf injury - Unknown return date,4.4,2.0
 Hull,Iroegbunam,Injured,0,Hamstring injury - Unknown return date,2.6,2.7
 Ipswich,Davis,Doubtful,75,Illness - 75% chance of playing,8.6,9.9
 Ipswich,Palacios,Injured,0,Hamstring injury - Unknown return date,5.5,1.6
+Ipswich,Philogene,Doubtful,75,Illness - 75% chance of playing,2.3,1.3
 Leeds,Ampadu,Suspended,0,Suspended until 29 Dec,9.1,4.8
 Leeds,Okafor,Injured,0,Thigh injury - Expected back 1 Jan,4.7,5.6
 Leeds,Aaronson,Injured,0,Foot injury - Unknown return date,2.4,0.8
