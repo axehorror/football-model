@@ -13,8 +13,8 @@
    "team": "Hull",
    "missing_attack_pct": 33.5,
    "missing_defence_pct": 12.4,
-   "form_ratio": 1.03,
-   "attack_mult": 0.834,
+   "form_ratio": 1.0,
+   "attack_mult": 0.832,
    "concede_mult": 1.025,
    "key_absentees": "McBurnie (out); Giles (out); Stroud (out); Iroegbunam (out)"
   },
@@ -109,6 +109,15 @@
    "key_absentees": "Ampadu (out); Okafor (out); Aaronson (out)"
   },
   {
+   "team": "Liverpool",
+   "missing_attack_pct": 6.3,
+   "missing_defence_pct": 29.1,
+   "form_ratio": 0.8,
+   "attack_mult": 0.959,
+   "concede_mult": 1.058,
+   "key_absentees": "Virgil (25%); Araujo (out); Gravenberch (out)"
+  },
+  {
    "team": "Aston Villa",
    "missing_attack_pct": 8.0,
    "missing_defence_pct": 16.8,
@@ -127,20 +136,11 @@
    "key_absentees": "Davis (75%); Palacios (out); Philogene (75%)"
   },
   {
-   "team": "Liverpool",
-   "missing_attack_pct": 6.3,
-   "missing_defence_pct": 29.1,
-   "form_ratio": 0.94,
-   "attack_mult": 0.966,
-   "concede_mult": 1.058,
-   "key_absentees": "Virgil (25%); Araujo (out); Gravenberch (out)"
-  },
-  {
    "team": "Brighton",
    "missing_attack_pct": 4.7,
    "missing_defence_pct": 9.7,
-   "form_ratio": 0.82,
-   "attack_mult": 0.967,
+   "form_ratio": 0.9,
+   "attack_mult": 0.972,
    "concede_mult": 1.019,
    "key_absentees": "Dunk (out); Yalcouy\u00e9 (out)"
   },
@@ -157,8 +157,8 @@
    "team": "Man United",
    "missing_attack_pct": 3.7,
    "missing_defence_pct": 15.5,
-   "form_ratio": 0.85,
-   "attack_mult": 0.974,
+   "form_ratio": 0.89,
+   "attack_mult": 0.976,
    "concede_mult": 1.031,
    "key_absentees": "Martinez (50%); Yoro (out)"
   },
@@ -184,7 +184,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 22 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 23 Dec 2026"
   },
   {
    "label": "fpl.py",

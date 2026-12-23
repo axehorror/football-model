@@ -160,9 +160,9 @@ for code, name in {**MAIN, **EXTRA}.items():
         day, h, a = pd.to_datetime(f.Date, dayfirst=True), str(f.HomeTeam).strip(), str(f.AwayTeam).strip()
         if TODAY - pd.Timedelta(days=WAIT_DAYS) <= day < TODAY and not has_result(have.get((h, a), []), day):
             unreported.append({"league": name, "match": f"{h} v {a}", "date": f"{day:%Y-%m-%d}"})
-    for h, a, dt, hg, ag in zip(played.home, played.away, played.date, played.hg, played.ag):
+    for h, a, dt, hg, ag, sc in zip(played.home, played.away, played.date, played.hg, played.ag, played.src):
         graded.setdefault((name, f"{h} v {a}"), []).append(dt)
-        scores.setdefault((name, f"{h} v {a}"), []).append((dt, int(hg), int(ag)))
+        scores.setdefault((name, f"{h} v {a}"), []).append((dt, int(hg), int(ag), sc or "football-data"))
     order, pl = table(played)
     nteams = len(order)
     tables_then = {}
@@ -311,6 +311,11 @@ for k, e in book.items():
     day = pd.Timestamp(e["date"])
     if day >= TODAY and k not in listed and e["status"] == "bet":
         e["status"] = NOLONGER
+    if e["status"] == "played":  # the source can change: football-data later posts a TheSportsDB result
+        hit = [s for s in scores.get((e["league"], e["match"]), []) if abs(s[0] - day) <= NEAR]
+        if hit and len(hit[0]) > 3:
+            e["result_source"] = hit[0][3]
+        continue
     if e["status"] not in ("bet", "waiting for result", "postponed") or day >= TODAY:
         continue
     hit = [s for s in scores.get((e["league"], e["match"]), []) if abs(s[0] - day) <= NEAR]
@@ -325,7 +330,8 @@ for k, e in book.items():
     if not hit:
         e["status"] = "waiting for result"
         continue
-    _, hg, ag = hit[0]
+    _, hg, ag, *rest = hit[0]
+    src = rest[0] if rest else src
     gf, ga = (hg, ag) if e["side"] == "H" else (ag, hg)
     res = "W" if gf > ga else "D" if gf == ga else "L"
     odds = float(e["odds"]) if e["odds"] not in ("", None) else None
