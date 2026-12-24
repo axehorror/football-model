@@ -1,21 +1,21 @@
 league,team,attack,defence,strength
-Premier League,Arsenal,0.207,-0.372,0.579
-Premier League,Man City,0.287,-0.192,0.478
+Premier League,Arsenal,0.207,-0.371,0.578
+Premier League,Man City,0.287,-0.191,0.478
 Premier League,Brighton,0.159,-0.205,0.364
-Premier League,Liverpool,0.177,-0.124,0.301
+Premier League,Liverpool,0.177,-0.124,0.3
 Premier League,Leeds,0.002,-0.215,0.217
 Premier League,Bournemouth,0.095,-0.041,0.136
 Premier League,Aston Villa,0.135,0.006,0.129
-Premier League,Brentford,0.115,-0.015,0.129
+Premier League,Brentford,0.114,-0.015,0.129
 Premier League,Chelsea,0.112,0.047,0.065
 Premier League,Newcastle,0.04,-0.006,0.046
 Premier League,Nott'm Forest,-0.0,-0.043,0.043
 Premier League,Man United,0.16,0.147,0.013
-Premier League,Tottenham,-0.102,-0.094,-0.008
+Premier League,Tottenham,-0.102,-0.093,-0.008
 Premier League,Hull,-0.158,-0.065,-0.093
 Premier League,Fulham,-0.131,-0.006,-0.125
 Premier League,Everton,-0.121,0.033,-0.154
-Premier League,Sunderland,-0.183,0.025,-0.209
+Premier League,Sunderland,-0.183,0.026,-0.209
 Premier League,Crystal Palace,-0.06,0.207,-0.267
 Premier League,Coventry,-0.241,0.317,-0.559
 Premier League,Ipswich,-0.255,0.363,-0.618
