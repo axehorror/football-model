@@ -7901,6 +7901,26 @@
    "red_for_club": 0
   },
   {
+   "club": "Sp Lisbon",
+   "league": "Primeira Liga",
+   "date": "2026-12-22",
+   "match": "Sp Lisbon v Estoril",
+   "score": "3-1",
+   "result": "Home",
+   "odds_H": 1.18,
+   "odds_D": 7.2,
+   "odds_A": 11.59,
+   "model_pick": "Home",
+   "model_odds": 1.18,
+   "model_bet": false,
+   "model_return": null,
+   "book_pick": "Home",
+   "book_odds": 1.18,
+   "book_bet": false,
+   "book_return": null,
+   "red_for_club": 0
+  },
+  {
    "club": "St. Gilloise",
    "league": "Belgian Pro League",
    "date": "2026-08-08",

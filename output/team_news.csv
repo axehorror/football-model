@@ -1,5 +1,5 @@
 team,missing_attack_pct,missing_defence_pct,form_ratio,attack_mult,concede_mult,key_absentees
-Fulham,34.7,21.0,0.67,0.81,1.042,Charles (out); Robinson (out); King (out); Bobb (out); Sessegnon (out)
+Fulham,33.9,21.0,0.67,0.814,1.042,Charles (out); Robinson (out); King (out); Bobb (out); Sessegnon (out)
 Sunderland,36.0,6.0,1.0,0.82,1.012,E.Le Fée (50%); Xhaka (out); Brobbey (out); Isidor (75%); Rigg (75%); Talbi (out)
 Hull,33.8,19.3,1.02,0.832,1.039,McBurnie (out); Coyle (out); Giles (50%); Stroud (out); Iroegbunam (out)
 Crystal Palace,24.1,13.7,0.92,0.875,1.027,Mitchell (50%); Strand Larsen (75%); Timber (out); Mateta (out); Chilwell (out)
@@ -12,10 +12,10 @@ Everton,8.6,0.0,0.7,0.942,1.0,Garner (out)
 Tottenham,5.5,1.8,0.72,0.958,1.004,Sávio (out)
 Liverpool,6.3,29.1,0.8,0.959,1.058,Virgil (25%); Araujo (out); Gravenberch (out)
 Aston Villa,8.0,16.8,0.98,0.959,1.034,Lindelöf (out); Gomes (out)
-Ipswich,4.4,5.9,0.74,0.965,1.012,Davis (75%); Palacios (out); Philogene (75%)
 Brentford,5.7,37.3,0.92,0.968,1.075,Kelleher (out); Hickey (out)
 Nott'm Forest,6.1,0.0,1.04,0.971,1.0,McAtee (75%)
 Brighton,4.7,9.7,0.9,0.972,1.019,Dunk (out); Yalcouyé (out)
 Man United,3.7,15.5,0.89,0.976,1.031,Martinez (50%); Yoro (out)
+Ipswich,1.6,1.4,0.74,0.979,1.003,Palacios (out)
 Bournemouth,0.0,0.3,0.82,0.991,1.001,None
 Man City,0.9,0.0,0.95,0.993,1.0,None

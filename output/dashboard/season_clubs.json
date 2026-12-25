@@ -114,9 +114,9 @@
    "club": "Sp Lisbon",
    "league": "Primeira Liga",
    "position": 3,
-   "points": 30,
-   "played": 14,
-   "games": 14,
+   "points": 33,
+   "played": 15,
+   "games": 15,
    "model_bets": 4,
    "book_bets": 4,
    "model_won": 3,
@@ -130,7 +130,7 @@
    "red_games": 2,
    "points_in_red_games": 4,
    "ppg_red_games": 2.0,
-   "ppg_other": 2.17
+   "ppg_other": 2.23
   },
   {
    "club": "Benfica",

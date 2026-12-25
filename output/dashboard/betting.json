@@ -2,9 +2,9 @@
  "rows": [
   {
    "rule": "Model edge over 0%",
-   "bets": 4617,
-   "profit_units": -244.6,
-   "roi": -0.053
+   "bets": 4618,
+   "profit_units": -243.8,
+   "roi": -0.0528
   },
   {
    "rule": "Model edge over 5%",
@@ -14,15 +14,15 @@
   },
   {
    "rule": "Model edge over 10%",
-   "bets": 2820,
-   "profit_units": -122.2,
-   "roi": -0.0433
+   "bets": 2819,
+   "profit_units": -121.2,
+   "roi": -0.043
   },
   {
    "rule": "Model edge over 20%",
-   "bets": 1797,
-   "profit_units": -112.0,
-   "roi": -0.0623
+   "bets": 1796,
+   "profit_units": -111.0,
+   "roi": -0.0618
   },
   {
    "rule": "Back every outcome",

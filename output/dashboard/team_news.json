@@ -2,10 +2,10 @@
  "rows": [
   {
    "team": "Fulham",
-   "missing_attack_pct": 34.7,
+   "missing_attack_pct": 33.9,
    "missing_defence_pct": 21.0,
    "form_ratio": 0.67,
-   "attack_mult": 0.81,
+   "attack_mult": 0.814,
    "concede_mult": 1.042,
    "key_absentees": "Charles (out); Robinson (out); King (out); Bobb (out); Sessegnon (out)"
   },
@@ -118,15 +118,6 @@
    "key_absentees": "Lindel\u00f6f (out); Gomes (out)"
   },
   {
-   "team": "Ipswich",
-   "missing_attack_pct": 4.4,
-   "missing_defence_pct": 5.9,
-   "form_ratio": 0.74,
-   "attack_mult": 0.965,
-   "concede_mult": 1.012,
-   "key_absentees": "Davis (75%); Palacios (out); Philogene (75%)"
-  },
-  {
    "team": "Brentford",
    "missing_attack_pct": 5.7,
    "missing_defence_pct": 37.3,
@@ -163,6 +154,15 @@
    "key_absentees": "Martinez (50%); Yoro (out)"
   },
   {
+   "team": "Ipswich",
+   "missing_attack_pct": 1.6,
+   "missing_defence_pct": 1.4,
+   "form_ratio": 0.74,
+   "attack_mult": 0.979,
+   "concede_mult": 1.003,
+   "key_absentees": "Palacios (out)"
+  },
+  {
    "team": "Bournemouth",
    "missing_attack_pct": 0.0,
    "missing_defence_pct": 0.3,
@@ -184,7 +184,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 24 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 25 Dec 2026"
   },
   {
    "label": "fpl.py",
