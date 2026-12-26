@@ -4,25 +4,25 @@
    "team": "Arsenal",
    "attack": 0.207,
    "defence": 0.371,
-   "overall": 0.578
+   "overall": 0.577
   },
   {
    "team": "Man City",
    "attack": 0.286,
    "defence": 0.191,
-   "overall": 0.478
+   "overall": 0.477
   },
   {
    "team": "Brighton",
-   "attack": 0.158,
-   "defence": 0.205,
+   "attack": 0.159,
+   "defence": 0.204,
    "overall": 0.363
   },
   {
    "team": "Liverpool",
    "attack": 0.177,
    "defence": 0.123,
-   "overall": 0.3
+   "overall": 0.299
   },
   {
    "team": "Leeds",
@@ -34,7 +34,7 @@
    "team": "Bournemouth",
    "attack": 0.094,
    "defence": 0.041,
-   "overall": 0.136
+   "overall": 0.135
   },
   {
    "team": "Aston Villa",
@@ -45,26 +45,26 @@
   {
    "team": "Brentford",
    "attack": 0.114,
-   "defence": 0.015,
+   "defence": 0.014,
    "overall": 0.129
   },
   {
    "team": "Chelsea",
    "attack": 0.112,
    "defence": -0.047,
-   "overall": 0.065
+   "overall": 0.064
   },
   {
    "team": "Newcastle",
    "attack": 0.04,
-   "defence": 0.006,
+   "defence": 0.007,
    "overall": 0.046
   },
   {
    "team": "Nott'm Forest",
    "attack": -0.0,
    "defence": 0.043,
-   "overall": 0.043
+   "overall": 0.042
   },
   {
    "team": "Man United",
@@ -76,17 +76,17 @@
    "team": "Tottenham",
    "attack": -0.102,
    "defence": 0.093,
-   "overall": -0.008
+   "overall": -0.009
   },
   {
    "team": "Hull",
    "attack": -0.158,
-   "defence": 0.065,
-   "overall": -0.093
+   "defence": 0.064,
+   "overall": -0.094
   },
   {
    "team": "Fulham",
-   "attack": -0.131,
+   "attack": -0.13,
    "defence": 0.006,
    "overall": -0.125
   },
@@ -111,7 +111,7 @@
   {
    "team": "Coventry",
    "attack": -0.241,
-   "defence": -0.317,
+   "defence": -0.318,
    "overall": -0.559
   },
   {

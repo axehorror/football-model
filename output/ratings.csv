@@ -1,75 +1,75 @@
 league,team,attack,defence,strength
-Belgian Pro League,St. Gilloise,0.241,-0.495,0.736
-Belgian Pro League,Club Brugge,0.427,-0.174,0.601
-Belgian Pro League,Anderlecht,0.06,-0.173,0.233
-Belgian Pro League,Genk,0.115,-0.097,0.212
-Belgian Pro League,St Truiden,0.197,0.044,0.153
+Belgian Pro League,St. Gilloise,0.241,-0.495,0.735
+Belgian Pro League,Club Brugge,0.426,-0.174,0.6
+Belgian Pro League,Anderlecht,0.059,-0.173,0.232
+Belgian Pro League,Genk,0.114,-0.096,0.21
+Belgian Pro League,St Truiden,0.196,0.044,0.152
 Belgian Pro League,Charleroi,0.05,-0.059,0.109
-Belgian Pro League,Gent,-0.046,-0.091,0.045
-Belgian Pro League,Waregem,0.027,0.054,-0.027
-Belgian Pro League,Westerlo,0.056,0.184,-0.129
+Belgian Pro League,Gent,-0.046,-0.091,0.044
+Belgian Pro League,Waregem,0.026,0.054,-0.027
+Belgian Pro League,Westerlo,0.055,0.185,-0.129
 Belgian Pro League,Standard,-0.09,0.042,-0.132
-Belgian Pro League,Cercle Brugge,-0.001,0.17,-0.17
+Belgian Pro League,Cercle Brugge,-0.001,0.17,-0.171
 Belgian Pro League,Antwerp,-0.072,0.112,-0.184
-Belgian Pro League,Oud-Heverlee Leuven,-0.167,0.029,-0.196
+Belgian Pro League,Oud-Heverlee Leuven,-0.168,0.03,-0.197
 Belgian Pro League,RAAL La Louviere,-0.137,0.164,-0.301
 Belgian Pro League,Beveren,-0.182,0.12,-0.302
 Belgian Pro League,Mechelen,-0.201,0.155,-0.356
-Belgian Pro League,Lommel SK,-0.207,0.176,-0.383
-Belgian Pro League,Kortrijk,-0.402,0.258,-0.661
+Belgian Pro League,Lommel SK,-0.207,0.177,-0.384
+Belgian Pro League,Kortrijk,-0.402,0.258,-0.66
 Championship,Wolves,0.225,-0.318,0.543
-Championship,Middlesbrough,0.231,-0.232,0.463
+Championship,Middlesbrough,0.231,-0.231,0.463
 Championship,West Ham,0.312,-0.15,0.461
-Championship,West Brom,0.078,-0.218,0.296
-Championship,Southampton,0.253,-0.007,0.26
-Championship,Birmingham,0.11,-0.044,0.155
-Championship,Norwich,0.144,0.0,0.144
+Championship,West Brom,0.078,-0.218,0.295
+Championship,Southampton,0.252,-0.007,0.259
+Championship,Birmingham,0.11,-0.045,0.155
+Championship,Norwich,0.145,0.0,0.144
 Championship,Sheffield United,0.041,-0.078,0.118
-Championship,Millwall,0.051,-0.004,0.056
+Championship,Millwall,0.051,-0.004,0.055
 Championship,QPR,0.01,-0.045,0.055
-Championship,Swansea,0.054,0.023,0.031
+Championship,Swansea,0.054,0.022,0.032
 Championship,Wrexham,-0.093,-0.116,0.023
-Championship,Cardiff,0.234,0.265,-0.032
+Championship,Cardiff,0.234,0.265,-0.031
 Championship,Stoke,-0.111,-0.052,-0.059
-Championship,Portsmouth,-0.185,-0.105,-0.08
-Championship,Blackburn,-0.121,0.035,-0.156
+Championship,Portsmouth,-0.185,-0.106,-0.08
+Championship,Blackburn,-0.121,0.034,-0.155
 Championship,Burnley,0.022,0.191,-0.169
 Championship,Bolton,0.06,0.258,-0.199
-Championship,Watford,-0.128,0.141,-0.269
-Championship,Derby,-0.161,0.114,-0.275
+Championship,Watford,-0.128,0.14,-0.268
+Championship,Derby,-0.161,0.113,-0.275
 Championship,Bristol City,-0.156,0.121,-0.277
 Championship,Preston,-0.152,0.127,-0.279
-Championship,Charlton,-0.237,0.056,-0.294
-Championship,Lincoln,-0.224,0.156,-0.38
-Premier League,Arsenal,0.207,-0.371,0.578
-Premier League,Man City,0.286,-0.191,0.478
-Premier League,Brighton,0.158,-0.205,0.363
-Premier League,Liverpool,0.177,-0.123,0.3
+Championship,Charlton,-0.237,0.056,-0.293
+Championship,Lincoln,-0.224,0.156,-0.379
+Premier League,Arsenal,0.207,-0.371,0.577
+Premier League,Man City,0.286,-0.191,0.477
+Premier League,Brighton,0.159,-0.204,0.363
+Premier League,Liverpool,0.177,-0.123,0.299
 Premier League,Leeds,0.002,-0.215,0.217
-Premier League,Bournemouth,0.094,-0.041,0.136
-Premier League,Brentford,0.114,-0.015,0.129
+Premier League,Bournemouth,0.094,-0.041,0.135
+Premier League,Brentford,0.114,-0.014,0.129
 Premier League,Aston Villa,0.135,0.006,0.129
-Premier League,Chelsea,0.112,0.047,0.065
-Premier League,Newcastle,0.04,-0.006,0.046
-Premier League,Nott'm Forest,-0.0,-0.043,0.043
+Premier League,Chelsea,0.112,0.047,0.064
+Premier League,Newcastle,0.04,-0.007,0.046
+Premier League,Nott'm Forest,-0.0,-0.043,0.042
 Premier League,Man United,0.16,0.147,0.013
-Premier League,Tottenham,-0.102,-0.093,-0.008
-Premier League,Hull,-0.158,-0.065,-0.093
-Premier League,Fulham,-0.131,-0.006,-0.125
+Premier League,Tottenham,-0.102,-0.093,-0.009
+Premier League,Hull,-0.158,-0.064,-0.094
+Premier League,Fulham,-0.13,-0.006,-0.125
 Premier League,Everton,-0.121,0.033,-0.154
 Premier League,Sunderland,-0.183,0.026,-0.209
 Premier League,Crystal Palace,-0.06,0.207,-0.267
-Premier League,Coventry,-0.241,0.317,-0.559
+Premier League,Coventry,-0.241,0.318,-0.559
 Premier League,Ipswich,-0.255,0.363,-0.618
-Primeira Liga,Benfica,0.583,-0.295,0.878
+Primeira Liga,Benfica,0.582,-0.295,0.878
 Primeira Liga,Porto,0.401,-0.373,0.774
-Primeira Liga,Sp Lisbon,0.463,-0.245,0.708
-Primeira Liga,Sp Braga,0.168,-0.127,0.296
+Primeira Liga,Sp Lisbon,0.463,-0.245,0.707
+Primeira Liga,Sp Braga,0.168,-0.127,0.295
 Primeira Liga,Gil Vicente,-0.06,-0.154,0.094
 Primeira Liga,Santa Clara,-0.085,-0.17,0.085
 Primeira Liga,Guimaraes,-0.032,-0.103,0.071
-Primeira Liga,Famalicao,0.022,-0.004,0.026
-Primeira Liga,Arouca,-0.038,0.007,-0.044
+Primeira Liga,Famalicao,0.021,-0.004,0.026
+Primeira Liga,Arouca,-0.038,0.007,-0.045
 Primeira Liga,Alverca,-0.033,0.041,-0.073
 Primeira Liga,Estrela,-0.084,0.129,-0.213
 Primeira Liga,Academico Viseu,-0.024,0.192,-0.216
@@ -77,17 +77,17 @@ Primeira Liga,Estoril,-0.079,0.153,-0.232
 Primeira Liga,Nacional,-0.159,0.099,-0.258
 Primeira Liga,Moreirense,-0.189,0.119,-0.308
 Primeira Liga,Casa Pia,-0.278,0.118,-0.395
-Primeira Liga,Maritimo,-0.219,0.229,-0.448
+Primeira Liga,Maritimo,-0.219,0.229,-0.449
 Primeira Liga,Rio Ave,-0.203,0.267,-0.47
-Scottish Premiership,Celtic,0.396,-0.321,0.717
-Scottish Premiership,Rangers,0.381,-0.283,0.664
-Scottish Premiership,Hearts,0.314,-0.154,0.468
+Scottish Premiership,Celtic,0.395,-0.32,0.716
+Scottish Premiership,Rangers,0.381,-0.283,0.663
+Scottish Premiership,Hearts,0.314,-0.154,0.467
 Scottish Premiership,Motherwell,-0.079,-0.099,0.02
 Scottish Premiership,Hibernian,-0.058,-0.05,-0.008
-Scottish Premiership,Falkirk,-0.074,0.002,-0.075
+Scottish Premiership,Falkirk,-0.074,0.002,-0.076
 Scottish Premiership,Dundee United,-0.065,0.094,-0.159
 Scottish Premiership,Kilmarnock,-0.044,0.16,-0.203
 Scottish Premiership,Aberdeen,-0.186,0.079,-0.265
 Scottish Premiership,St Mirren,-0.186,0.111,-0.297
 Scottish Premiership,St Johnstone,-0.066,0.243,-0.309
-Scottish Premiership,Dundee,-0.184,0.198,-0.381
+Scottish Premiership,Dundee,-0.183,0.197,-0.381
