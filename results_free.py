@@ -28,7 +28,7 @@ NAMES = {"Man United": "Manchester United", "Man City": "Manchester City", "Nott
          "Wolfsberger AC": "Wolfsberger AC", "Salzburg": "Red Bull Salzburg", "Oxford": "Oxford United", "FC Voluntari": "Voluntari", "FC Botosani": "Botoșani", "Volos NFC": "Volos",
          "Tirol": "WSG Tirol", "Altach": "SCR Altach", "SK Rapid": "Rapid Vienna", "Ried": "SV Ried",
          "A. Lustenau": "Austria Lustenau", "Hartberg": "TSV Hartberg", "U. Cluj": "Universitatea Cluj",
-         "FC Rapid Bucuresti": "Rapid Bucuresti", "Fylde": "AFC Fylde", "Southend": "Southend United",
+         "FC Rapid Bucuresti": "Rapid Bucuresti", "Fylde": "AFC Fylde", "Doncaster": "Doncaster Rovers", "Wigan": "Wigan Athletic", "Bristol Rvs": "Bristol Rovers", "Spartans": "The Spartans", "Southend": "Southend United",
          "Queens Park": "Queen's Park", "Raith Rvs": "Raith Rovers", "Cottbus": "Energie Cottbus",
          "Verona": "Hellas Verona", "Amedspor": "Amed", "Goztep": "Göztepe", "Kasimpasa": "Kasımpaşa",
          "Fenerbahce": "Fenerbahçe", "Lausanne": "Lausanne-Sport", "Birmingham": "Birmingham City",

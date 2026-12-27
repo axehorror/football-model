@@ -1,11 +1,11 @@
 team,player,status,chance,news,share_of_team_minutes_pct,share_of_team_xgi_pct
 Arsenal,Saka,Injured,0,Thigh injury - Expected back 30 Dec,3.8,9.6
-Aston Villa,Lindelöf,Injured,0,Hamstring injury - Expected back 2 Jan,7.8,2.2
-Aston Villa,Gomes,Suspended,0,Suspended until 2 Jan,4.8,3.0
-Brentford,Kelleher,Suspended,0,Suspended until 30 Dec,8.8,0.1
-Brentford,Hickey,Injured,0,Hamstring injury - Unknown return date,2.2,0.4
-Brighton,Dunk,Injured,0,Hip injury - Unknown return date,5.3,0.5
-Brighton,Yalcouyé,Injured,0,Knee injury - Unknown return date,2.0,4.1
+Aston Villa,Lindelöf,Injured,0,Hamstring injury - Expected back 2 Jan,7.4,2.0
+Aston Villa,Gomes,Suspended,0,Suspended until 2 Jan,4.5,2.8
+Aston Villa,Alysson,Doubtful,75,Unspecified injury - 75% chance of playing,4.0,6.7
+Bournemouth,Truffert,Suspended,0,Suspended until 2 Jan,9.0,4.4
+Brentford,Hickey,Injured,0,Hamstring injury - Unknown return date,2.1,0.3
+Brighton,Dunk,Injured,0,Hip injury - Unknown return date,5.0,0.5
 Chelsea,Colwill,Suspended,0,Suspended until 30 Dec,7.8,5.6
 Chelsea,Hato,Injured,0,Back injury - Unknown return date,2.6,0.6
 Coventry,Rudoni,Doubtful,75,Shoulder injury - 75% chance of playing,7.7,22.3
@@ -15,37 +15,37 @@ Crystal Palace,Strand Larsen,Doubtful,75,Ankle injury - 75% chance of playing,4.
 Crystal Palace,Timber,Injured,0,Ankle injury - Expected back 2 Jan,3.8,2.7
 Crystal Palace,Mateta,Injured,0,Hamstring injury - Unknown return date,3.1,15.0
 Crystal Palace,Chilwell,Injured,0,Calf injury - Unknown return date,2.0,1.1
-Everton,Garner,Suspended,0,Suspended until 29 Dec,8.4,8.3
-Fulham,Charles,Suspended,0,Suspended until 30 Dec,7.9,6.7
-Fulham,Robinson,Suspended,0,Suspended until 30 Dec,7.4,3.8
-Fulham,King,Injured,0,Ankle injury - Expected back 16 Jan,6.8,10.2
-Fulham,Bobb,Injured,0,Groin injury - Expected back 16 Jan,5.1,10.6
-Fulham,Sessegnon,Injured,0,Thigh injury - Unknown return date,2.6,2.7
-Hull,McBurnie,Injured,0,Thigh injury - Unknown return date,7.6,22.7
-Hull,Coyle,Injured,0,Concussion - Expected back 29 Dec,6.5,2.0
-Hull,Giles,Doubtful,50,Calf injury - 50% chance of playing,5.9,3.4
-Hull,Stroud,Injured,0,Calf injury - Unknown return date,4.4,2.0
-Hull,Iroegbunam,Injured,0,Hamstring injury - Unknown return date,2.6,2.7
-Ipswich,Palacios,Injured,0,Hamstring injury - Unknown return date,5.5,1.6
-Leeds,Ampadu,Suspended,0,Suspended until 29 Dec,9.1,4.8
-Leeds,Gudmundsson,Doubtful,50,Groin injury - 50% chance of playing,6.6,2.6
-Leeds,Stach,Doubtful,50,Knock - 50% chance of playing,5.1,6.2
-Leeds,Okafor,Doubtful,50,Thigh injury - 50% chance of playing,4.7,5.6
-Leeds,Aaronson,Injured,0,Foot injury - Unknown return date,2.4,0.8
-Liverpool,Virgil,Doubtful,25,Knee injury - 25% chance of playing,8.0,2.6
-Liverpool,Araujo,Suspended,0,Suspended until 30 Dec,7.1,3.6
-Liverpool,Gravenberch,Injured,0,Foot injury - Unknown return date,2.2,0.7
+Everton,Grealish,Not available,0,Ineligible to face parent club - Expected back 1 Jan,4.9,6.5
+Fulham,King,Injured,0,Ankle injury - Expected back 16 Jan,6.4,10.0
+Fulham,Bobb,Injured,0,Groin injury - Expected back 16 Jan,4.8,10.3
+Fulham,Sessegnon,Injured,0,Thigh injury - Unknown return date,2.4,2.6
+Hull,McBurnie,Injured,0,Thigh injury - Unknown return date,7.2,20.8
+Hull,Mendy,Doubtful,75,Thigh injury - 75% chance of playing,6.6,2.7
+Hull,Coyle,Injured,0,Concussion - Expected back 29 Dec,6.1,1.8
+Hull,Giles,Doubtful,50,Calf injury - 50% chance of playing,5.6,3.1
+Hull,Gourna-Douath,Suspended,0,Suspended until 2 Jan,4.2,2.7
+Hull,Stroud,Injured,0,Calf injury - Unknown return date,4.2,1.8
+Hull,Norton-Cuffy,Suspended,0,Suspended until 2 Jan,3.2,0.6
+Hull,Iroegbunam,Injured,0,Hamstring injury - Unknown return date,2.4,2.5
+Ipswich,Emersonn,Doubtful,75,Unspecified injury - 75% chance of playing,5.6,12.4
+Ipswich,Palacios,Injured,0,Hamstring injury - Unknown return date,5.2,1.5
+Leeds,Gudmundsson,Doubtful,50,Groin injury - 50% chance of playing,6.2,2.5
+Leeds,Stach,Doubtful,50,Knock - 50% chance of playing,4.8,6.0
+Leeds,Aaronson,Injured,0,Foot injury - Unknown return date,2.3,0.7
+Liverpool,Kerkez,Suspended,0,Suspended until 2 Jan,8.3,1.8
+Liverpool,Virgil,Doubtful,25,Knee injury - 25% chance of playing,7.5,2.4
+Liverpool,Barcola,Doubtful,75,Unspecified injury - 75% chance of playing,5.4,8.9
+Liverpool,Gakpo,Doubtful,75,Unspecified injury - 75% chance of playing,4.7,8.3
+Liverpool,Gravenberch,Injured,0,Foot injury - Unknown return date,2.0,0.6
 Man United,Martinez,Doubtful,50,Unspecified injury - 50% chance of playing,5.0,2.4
 Man United,Yoro,Injured,0,Hamstring injury - Unknown return date,4.0,1.2
-Newcastle,Dedić,Doubtful,75,Hamstring injury - 75% chance of playing,5.0,1.8
-Newcastle,Burn,Doubtful,50,Ankle injury - 50% chance of playing,4.9,2.3
-Newcastle,Wissa,Suspended,0,Suspended until 30 Dec,4.9,11.5
+Newcastle,Thiaw,Doubtful,75,Head injury - 75% chance of playing,7.9,5.0
 Nott'm Forest,McAtee,Doubtful,75,Hamstring injury - 75% chance of playing,6.3,7.9
-Tottenham,Sávio,Injured,0,Hamstring injury - Unknown return date,2.3,4.1
-Sunderland,E.Le Fée,Doubtful,50,Knee injury - 50% chance of playing,6.5,17.7
-Sunderland,Xhaka,Injured,0,Calf injury - Unknown return date,5.2,5.9
-Sunderland,Brobbey,Injured,0,Unspecified injury - Unknown return date,4.2,12.9
-Sunderland,Isidor,Doubtful,75,Hamstring injury - 75% chance of playing,4.0,11.7
-Sunderland,Rigg,Doubtful,75,Unspecified injury - 75% chance of playing,3.3,2.0
-Sunderland,Talbi,Injured,0,Hamstring injury - Expected back 16 Jan,3.2,3.1
-Sunderland,Ballard,Injured,0,Hamstring injury - Expected back 2 Jan,2.9,1.4
+Tottenham,Sávio,Injured,0,Hamstring injury - Unknown return date,2.1,3.9
+Sunderland,E.Le Fée,Doubtful,50,Knee injury - 50% chance of playing,6.1,16.8
+Sunderland,N.Angulo,Suspended,0,Suspended until 2 Jan,5.1,4.0
+Sunderland,Xhaka,Injured,0,Calf injury - Unknown return date,4.9,5.6
+Sunderland,Meunier,Doubtful,25,Muscular injury - 25% chance of playing,4.4,3.3
+Sunderland,Brobbey,Injured,0,Unspecified injury - Unknown return date,4.0,12.3
+Sunderland,Rigg,Doubtful,75,Unspecified injury - 75% chance of playing,3.1,1.9
+Sunderland,Talbi,Injured,0,Hamstring injury - Expected back 16 Jan,3.0,2.9
