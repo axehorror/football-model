@@ -19,15 +19,6 @@
    "key_absentees": "McBurnie (out); Mendy (75%); Coyle (out); Giles (50%); Gourna-Douath (out); Stroud (out)"
   },
   {
-   "team": "Crystal Palace",
-   "missing_attack_pct": 24.1,
-   "missing_defence_pct": 13.7,
-   "form_ratio": 0.76,
-   "attack_mult": 0.868,
-   "concede_mult": 1.027,
-   "key_absentees": "Mitchell (50%); Strand Larsen (75%); Timber (out); Mateta (out); Chilwell (out)"
-  },
-  {
    "team": "Fulham",
    "missing_attack_pct": 22.9,
    "missing_defence_pct": 5.1,
@@ -37,31 +28,40 @@
    "key_absentees": "King (out); Bobb (out); Sessegnon (out)"
   },
   {
-   "team": "Chelsea",
-   "missing_attack_pct": 16.3,
-   "missing_defence_pct": 27.4,
-   "form_ratio": 0.68,
-   "attack_mult": 0.902,
-   "concede_mult": 1.055,
-   "key_absentees": "Colwill (out); Hato (out)"
+   "team": "Crystal Palace",
+   "missing_attack_pct": 18.4,
+   "missing_defence_pct": 6.4,
+   "form_ratio": 0.89,
+   "attack_mult": 0.903,
+   "concede_mult": 1.013,
+   "key_absentees": "Timber (out); Mateta (out)"
   },
   {
-   "team": "Coventry",
-   "missing_attack_pct": 16.0,
-   "missing_defence_pct": 0.0,
-   "form_ratio": 0.72,
-   "attack_mult": 0.906,
-   "concede_mult": 1.0,
-   "key_absentees": "Rudoni (75%); Awoniyi (out)"
+   "team": "Chelsea",
+   "missing_attack_pct": 13.0,
+   "missing_defence_pct": 10.1,
+   "form_ratio": 0.91,
+   "attack_mult": 0.931,
+   "concede_mult": 1.02,
+   "key_absentees": "Jo\u00e3o Pedro (75%); Hato (out)"
   },
   {
    "team": "Arsenal",
-   "missing_attack_pct": 9.6,
+   "missing_attack_pct": 9.2,
    "missing_defence_pct": 0.0,
-   "form_ratio": 0.57,
-   "attack_mult": 0.931,
+   "form_ratio": 0.68,
+   "attack_mult": 0.938,
    "concede_mult": 1.0,
    "key_absentees": "Saka (out)"
+  },
+  {
+   "team": "Coventry",
+   "missing_attack_pct": 10.7,
+   "missing_defence_pct": 0.0,
+   "form_ratio": 0.86,
+   "attack_mult": 0.939,
+   "concede_mult": 1.0,
+   "key_absentees": "Yirenkyi (out); Awoniyi (out)"
   },
   {
    "team": "Liverpool",
@@ -91,15 +91,6 @@
    "key_absentees": "Lindel\u00f6f (out); Gomes (out); Alysson (75%)"
   },
   {
-   "team": "Nott'm Forest",
-   "missing_attack_pct": 6.1,
-   "missing_defence_pct": 0.0,
-   "form_ratio": 0.86,
-   "attack_mult": 0.963,
-   "concede_mult": 1.0,
-   "key_absentees": "McAtee (75%)"
-  },
-  {
    "team": "Tottenham",
    "missing_attack_pct": 5.3,
    "missing_defence_pct": 1.7,
@@ -110,12 +101,12 @@
   },
   {
    "team": "Man United",
-   "missing_attack_pct": 3.9,
-   "missing_defence_pct": 17.3,
-   "form_ratio": 0.75,
-   "attack_mult": 0.968,
-   "concede_mult": 1.035,
-   "key_absentees": "Martinez (50%); Yoro (out)"
+   "missing_attack_pct": 7.0,
+   "missing_defence_pct": 16.4,
+   "form_ratio": 0.97,
+   "attack_mult": 0.963,
+   "concede_mult": 1.033,
+   "key_absentees": "Cunha (75%); Martinez (50%); Yoro (out); Dorgu (75%)"
   },
   {
    "team": "Bournemouth",
@@ -127,15 +118,6 @@
    "key_absentees": "Truffert (out)"
   },
   {
-   "team": "Ipswich",
-   "missing_attack_pct": 4.6,
-   "missing_defence_pct": 1.3,
-   "form_ratio": 0.86,
-   "attack_mult": 0.97,
-   "concede_mult": 1.003,
-   "key_absentees": "Emersonn (75%); Palacios (out)"
-  },
-  {
    "team": "Brentford",
    "missing_attack_pct": 5.3,
    "missing_defence_pct": 13.8,
@@ -143,6 +125,15 @@
    "attack_mult": 0.97,
    "concede_mult": 1.028,
    "key_absentees": "Hickey (out)"
+  },
+  {
+   "team": "Ipswich",
+   "missing_attack_pct": 4.6,
+   "missing_defence_pct": 1.3,
+   "form_ratio": 0.86,
+   "attack_mult": 0.97,
+   "concede_mult": 1.003,
+   "key_absentees": "Emersonn (75%); Palacios (out)"
   },
   {
    "team": "Leeds",
@@ -161,6 +152,15 @@
    "attack_mult": 0.976,
    "concede_mult": 1.018,
    "key_absentees": "Dunk (out)"
+  },
+  {
+   "team": "Nott'm Forest",
+   "missing_attack_pct": 3.9,
+   "missing_defence_pct": 0.0,
+   "form_ratio": 0.94,
+   "attack_mult": 0.977,
+   "concede_mult": 1.0,
+   "key_absentees": "None"
   },
   {
    "team": "Man City",
@@ -184,7 +184,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 27 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 28 Dec 2026"
   },
   {
    "label": "fpl.py",
