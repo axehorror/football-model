@@ -2,51 +2,51 @@
  "rows": [
   {
    "bin": "0.0-0.1",
-   "predicted": 0.075,
+   "predicted": 0.0751,
    "observed": 0.0524,
    "n": 210
   },
   {
    "bin": "0.1-0.2",
    "predicted": 0.1602,
-   "observed": 0.1251,
-   "n": 1231
+   "observed": 0.1252,
+   "n": 1230
   },
   {
    "bin": "0.2-0.3",
    "predicted": 0.2541,
    "observed": 0.2459,
-   "n": 4562
+   "n": 4579
   },
   {
    "bin": "0.3-0.4",
    "predicted": 0.3465,
    "observed": 0.3423,
-   "n": 1744
+   "n": 1750
   },
   {
    "bin": "0.4-0.5",
    "predicted": 0.4473,
-   "observed": 0.4448,
-   "n": 1367
+   "observed": 0.4457,
+   "n": 1373
   },
   {
    "bin": "0.5-0.6",
    "predicted": 0.5452,
-   "observed": 0.5899,
-   "n": 873
+   "observed": 0.5886,
+   "n": 875
   },
   {
    "bin": "0.6-0.7",
    "predicted": 0.6455,
-   "observed": 0.7215,
-   "n": 492
+   "observed": 0.7221,
+   "n": 493
   },
   {
    "bin": "0.7-0.8",
-   "predicted": 0.7414,
-   "observed": 0.8195,
-   "n": 205
+   "predicted": 0.7416,
+   "observed": 0.8186,
+   "n": 204
   },
   {
    "bin": "0.8-0.9",
@@ -58,7 +58,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "football-data.co.uk Premier League results, shots, xG (2026/27) and average closing odds, 2014/15 to 2026/27; walk-forward test 11 Aug 2017 to 21 Dec 2026"
+   "value": "football-data.co.uk Premier League results, shots, xG (2026/27) and average closing odds, 2014/15 to 2026/27; walk-forward test 11 Aug 2017 to 27 Dec 2026"
   },
   {
    "label": "model.py",

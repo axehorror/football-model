@@ -11,12 +11,12 @@
   },
   {
    "team": "Hull",
-   "missing_attack_pct": 34.9,
-   "missing_defence_pct": 27.9,
+   "missing_attack_pct": 34.4,
+   "missing_defence_pct": 24.9,
    "form_ratio": 0.97,
-   "attack_mult": 0.824,
-   "concede_mult": 1.056,
-   "key_absentees": "McBurnie (out); Mendy (75%); Coyle (out); Giles (50%); Gourna-Douath (out); Stroud (out)"
+   "attack_mult": 0.827,
+   "concede_mult": 1.05,
+   "key_absentees": "McBurnie (out); Mendy (75%); Coyle (25%); Giles (50%); Gourna-Douath (out); Stroud (out)"
   },
   {
    "team": "Fulham",
@@ -58,8 +58,8 @@
    "team": "Coventry",
    "missing_attack_pct": 10.7,
    "missing_defence_pct": 0.0,
-   "form_ratio": 0.86,
-   "attack_mult": 0.939,
+   "form_ratio": 0.92,
+   "attack_mult": 0.943,
    "concede_mult": 1.0,
    "key_absentees": "Yirenkyi (out); Awoniyi (out)"
   },
@@ -85,10 +85,19 @@
    "team": "Aston Villa",
    "missing_attack_pct": 9.1,
    "missing_defence_pct": 15.9,
-   "form_ratio": 0.99,
-   "attack_mult": 0.954,
+   "form_ratio": 1.07,
+   "attack_mult": 0.958,
    "concede_mult": 1.032,
    "key_absentees": "Lindel\u00f6f (out); Gomes (out); Alysson (75%)"
+  },
+  {
+   "team": "Nott'm Forest",
+   "missing_attack_pct": 7.0,
+   "missing_defence_pct": 6.9,
+   "form_ratio": 0.94,
+   "attack_mult": 0.962,
+   "concede_mult": 1.014,
+   "key_absentees": "Jair Cunha (75%); Schlager (75%); Mu\u00f1oz (75%)"
   },
   {
    "team": "Tottenham",
@@ -100,13 +109,31 @@
    "key_absentees": "S\u00e1vio (out)"
   },
   {
-   "team": "Man United",
-   "missing_attack_pct": 7.0,
-   "missing_defence_pct": 16.4,
-   "form_ratio": 0.97,
-   "attack_mult": 0.963,
-   "concede_mult": 1.033,
-   "key_absentees": "Cunha (75%); Martinez (50%); Yoro (out); Dorgu (75%)"
+   "team": "Brentford",
+   "missing_attack_pct": 5.3,
+   "missing_defence_pct": 13.8,
+   "form_ratio": 0.8,
+   "attack_mult": 0.964,
+   "concede_mult": 1.028,
+   "key_absentees": "Hickey (out)"
+  },
+  {
+   "team": "Leeds",
+   "missing_attack_pct": 5.0,
+   "missing_defence_pct": 5.9,
+   "form_ratio": 0.81,
+   "attack_mult": 0.966,
+   "concede_mult": 1.012,
+   "key_absentees": "Gudmundsson (50%); Stach (50%); Aaronson (out)"
+  },
+  {
+   "team": "Ipswich",
+   "missing_attack_pct": 4.6,
+   "missing_defence_pct": 1.3,
+   "form_ratio": 0.8,
+   "attack_mult": 0.967,
+   "concede_mult": 1.003,
+   "key_absentees": "Emersonn (75%); Palacios (out)"
   },
   {
    "team": "Bournemouth",
@@ -118,31 +145,13 @@
    "key_absentees": "Truffert (out)"
   },
   {
-   "team": "Brentford",
-   "missing_attack_pct": 5.3,
-   "missing_defence_pct": 13.8,
-   "form_ratio": 0.93,
+   "team": "Man United",
+   "missing_attack_pct": 7.0,
+   "missing_defence_pct": 16.4,
+   "form_ratio": 1.1,
    "attack_mult": 0.97,
-   "concede_mult": 1.028,
-   "key_absentees": "Hickey (out)"
-  },
-  {
-   "team": "Ipswich",
-   "missing_attack_pct": 4.6,
-   "missing_defence_pct": 1.3,
-   "form_ratio": 0.86,
-   "attack_mult": 0.97,
-   "concede_mult": 1.003,
-   "key_absentees": "Emersonn (75%); Palacios (out)"
-  },
-  {
-   "team": "Leeds",
-   "missing_attack_pct": 5.0,
-   "missing_defence_pct": 5.9,
-   "form_ratio": 0.93,
-   "attack_mult": 0.972,
-   "concede_mult": 1.012,
-   "key_absentees": "Gudmundsson (50%); Stach (50%); Aaronson (out)"
+   "concede_mult": 1.033,
+   "key_absentees": "Cunha (75%); Martinez (50%); Yoro (out); Dorgu (75%)"
   },
   {
    "team": "Brighton",
@@ -152,15 +161,6 @@
    "attack_mult": 0.976,
    "concede_mult": 1.018,
    "key_absentees": "Dunk (out)"
-  },
-  {
-   "team": "Nott'm Forest",
-   "missing_attack_pct": 3.9,
-   "missing_defence_pct": 0.0,
-   "form_ratio": 0.94,
-   "attack_mult": 0.977,
-   "concede_mult": 1.0,
-   "key_absentees": "None"
   },
   {
    "team": "Man City",
@@ -184,7 +184,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 28 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 29 Dec 2026"
   },
   {
    "label": "fpl.py",

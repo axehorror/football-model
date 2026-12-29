@@ -46,10 +46,10 @@ for code, name in m.LEAGUES.items():
     res = df[(df.date >= start) & df.hg.notna()][["date", "home", "away", "hg", "ag"]]
     bt = pd.read_csv(os.path.join(m.OUT, f"backtest_{code}.csv"), parse_dates=["date"])
     bt = bt[bt.date >= start]
-    lg = log[log.league == name].copy(); lg["date"] = pd.to_datetime(lg.date)
+    lg = log[log.league == name].copy(); lg["date"] = pd.to_datetime(lg.date); lg = lg[lg.date >= start]  # same window as the results
     rc_path = os.path.join(m.OUT, "forecasts_recent.csv")
     rc = pd.read_csv(rc_path) if os.path.exists(rc_path) else pd.DataFrame(columns=cols)
-    rc = rc[rc.league == name].copy(); rc["date"] = pd.to_datetime(rc.date)
+    rc = rc[rc.league == name].copy(); rc["date"] = pd.to_datetime(rc.date); rc = rc[rc.date >= start]
     games = pd.concat([lg[["date", "home", "away"]], bt[["date", "home", "away"]], rc[["date", "home", "away"]]]).drop_duplicates()
     for g in games.itertuples():
         L = lg[(lg.date == g.date) & (lg.home == g.home) & (lg.away == g.away)]
