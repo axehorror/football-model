@@ -315,6 +315,12 @@ for k, e in book.items():
         hit = [s for s in scores.get((e["league"], e["match"]), []) if abs(s[0] - day) <= NEAR]
         if hit and len(hit[0]) > 3:
             e["result_source"] = hit[0][3]
+        if e["odds"] in ("", None) and e["result"]:  # graded before any odds were known: settle it once they are
+            g = [x["odds"] for x in games if x["group"] == e["group"] and x["league"] == e["league"] and x["match"] == e["match"]
+                 and x["team"] == e["team"] and x["odds"] is not None and abs(pd.Timestamp(x["date"]) - day) <= NEAR]
+            if g:
+                e["odds"] = g[0]
+                e["profit"] = round(float(g[0]) - 1, 2) if e["result"] == "W" else -1.0
         continue
     if e["status"] not in ("bet", "waiting for result", "postponed") or day >= TODAY:
         continue
@@ -334,6 +340,11 @@ for k, e in book.items():
     src = rest[0] if rest else src
     gf, ga = (hg, ag) if e["side"] == "H" else (ag, hg)
     res = "W" if gf > ga else "D" if gf == ga else "L"
+    if e["odds"] in ("", None):  # no odds when it was listed: take the bookmakers' odds that came with the result
+        g = [x["odds"] for x in games if x["group"] == e["group"] and x["league"] == e["league"] and x["match"] == e["match"]
+             and x["team"] == e["team"] and x["odds"] is not None and abs(pd.Timestamp(x["date"]) - day) <= NEAR]
+        if g:
+            e["odds"] = g[0]
     odds = float(e["odds"]) if e["odds"] not in ("", None) else None
     e.update(status="played", score=f"{hg}-{ag}", result=res, result_source=src,
              profit=(round(odds - 1, 2) if res == "W" else -1.0) if odds else "")
