@@ -25,6 +25,18 @@
    "returned": 0.0
   },
   {
+   "strategy": "La Liga: top 5 at home v bottom 5",
+   "date": "2027-01-03",
+   "match": "Real Madrid v Getafe",
+   "back": "Real Madrid",
+   "back_pos": 2,
+   "opp_pos": 16,
+   "odds": 1.08,
+   "score": null,
+   "status": "upcoming",
+   "returned": null
+  },
+  {
    "strategy": "Ligue 1: top 5 away at bottom 5",
    "date": "2026-10-30",
    "match": "Le Havre v Paris SG",

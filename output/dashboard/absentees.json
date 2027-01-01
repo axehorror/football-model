@@ -111,9 +111,9 @@
   {
    "team": "Crystal Palace",
    "player": "Timber",
-   "status": "Injured",
-   "chance": 0,
-   "news": "Ankle injury - Expected back 2 Jan",
+   "status": "Doubtful",
+   "chance": 50,
+   "news": "Ankle injury - 50% chance of playing",
    "share_of_team_minutes_pct": 3.4,
    "share_of_team_xgi_pct": 2.5
   },
@@ -174,9 +174,9 @@
   {
    "team": "Hull",
    "player": "Coyle",
-   "status": "Injured",
-   "chance": 0,
-   "news": "Concussion - Expected back 2 Jan",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Concussion - 75% chance of playing",
    "share_of_team_minutes_pct": 5.8,
    "share_of_team_xgi_pct": 1.8
   },
@@ -335,6 +335,15 @@
   },
   {
    "team": "Nott'm Forest",
+   "player": "Milenkovi\u0107",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Ankle injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 5.2,
+   "share_of_team_xgi_pct": 1.7
+  },
+  {
+   "team": "Nott'm Forest",
    "player": "Diomande",
    "status": "Doubtful",
    "chance": 75,
@@ -427,7 +436,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 31 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 01 Jan 2027"
   },
   {
    "label": "fpl.py",

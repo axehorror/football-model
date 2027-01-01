@@ -2,23 +2,23 @@
  "rows": [
   {
    "league": "Premier League",
-   "games": 170,
-   "model_bets": 143,
-   "book_bets": 143,
-   "model_won": 59,
-   "model_profit": -22.4,
-   "book_won": 63,
-   "book_profit": -18.65
+   "games": 180,
+   "model_bets": 152,
+   "book_bets": 152,
+   "model_won": 64,
+   "model_profit": -22.53,
+   "book_won": 69,
+   "book_profit": -16.28
   },
   {
    "league": "Championship",
-   "games": 276,
-   "model_bets": 246,
-   "book_bets": 246,
-   "model_won": 106,
-   "model_profit": -27.1,
-   "book_won": 117,
-   "book_profit": -4.57
+   "games": 288,
+   "model_bets": 256,
+   "book_bets": 256,
+   "model_won": 109,
+   "model_profit": -31.11,
+   "book_won": 121,
+   "book_profit": -6.55
   },
   {
    "league": "La Liga",
@@ -72,13 +72,13 @@
   },
   {
    "league": "Primeira Liga",
-   "games": 138,
-   "model_bets": 93,
-   "book_bets": 93,
-   "model_won": 42,
-   "model_profit": -2.05,
-   "book_won": 35,
-   "book_profit": -24.46
+   "games": 141,
+   "model_bets": 96,
+   "book_bets": 96,
+   "model_won": 43,
+   "model_profit": -3.45,
+   "book_won": 36,
+   "book_profit": -25.86
   },
   {
    "league": "Belgian Pro League",
@@ -92,13 +92,13 @@
   },
   {
    "league": "Scottish Premiership",
-   "games": 117,
-   "model_bets": 88,
-   "book_bets": 88,
-   "model_won": 37,
-   "model_profit": -15.31,
-   "book_won": 38,
-   "book_profit": -14.98
+   "games": 123,
+   "model_bets": 92,
+   "book_bets": 92,
+   "model_won": 39,
+   "model_profit": -15.45,
+   "book_won": 40,
+   "book_profit": -15.12
   }
  ],
  "meta": [

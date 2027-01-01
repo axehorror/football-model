@@ -2,21 +2,21 @@
  "rows": [
   {
    "team": "Hull",
-   "missing_attack_pct": 31.7,
-   "missing_defence_pct": 24.4,
-   "form_ratio": 0.92,
-   "attack_mult": 0.837,
-   "concede_mult": 1.049,
-   "key_absentees": "McBurnie (out); Mendy (out); Coyle (out); Stroud (out); Iroegbunam (out)"
+   "missing_attack_pct": 30.4,
+   "missing_defence_pct": 15.9,
+   "form_ratio": 0.9,
+   "attack_mult": 0.843,
+   "concede_mult": 1.032,
+   "key_absentees": "McBurnie (out); Mendy (out); Coyle (75%); Stroud (out); Iroegbunam (out)"
   },
   {
    "team": "Crystal Palace",
-   "missing_attack_pct": 25.5,
-   "missing_defence_pct": 4.3,
+   "missing_attack_pct": 24.7,
+   "missing_defence_pct": 6.1,
    "form_ratio": 0.86,
-   "attack_mult": 0.866,
-   "concede_mult": 1.009,
-   "key_absentees": "Kamada (out); Timber (out); Mateta (out)"
+   "attack_mult": 0.869,
+   "concede_mult": 1.012,
+   "key_absentees": "Kamada (out); Timber (50%); Mateta (out)"
   },
   {
    "team": "Fulham",
@@ -46,22 +46,22 @@
    "key_absentees": "Tonali (75%); Kudus (75%); Marmoush (out); S\u00e1vio (out)"
   },
   {
-   "team": "Nott'm Forest",
-   "missing_attack_pct": 11.3,
-   "missing_defence_pct": 5.2,
-   "form_ratio": 0.9,
-   "attack_mult": 0.939,
-   "concede_mult": 1.01,
-   "key_absentees": "Mu\u00f1oz (75%); Ndoye (25%); Diomande (75%)"
-  },
-  {
    "team": "Coventry",
    "missing_attack_pct": 10.5,
    "missing_defence_pct": 0.0,
-   "form_ratio": 0.92,
-   "attack_mult": 0.943,
+   "form_ratio": 0.69,
+   "attack_mult": 0.932,
    "concede_mult": 1.0,
    "key_absentees": "Onyeka (out); Awoniyi (out)"
+  },
+  {
+   "team": "Nott'm Forest",
+   "missing_attack_pct": 11.7,
+   "missing_defence_pct": 7.5,
+   "form_ratio": 0.9,
+   "attack_mult": 0.937,
+   "concede_mult": 1.015,
+   "key_absentees": "Mu\u00f1oz (75%); Ndoye (25%); Milenkovi\u0107 (75%); Diomande (75%)"
   },
   {
    "team": "Arsenal",
@@ -91,13 +91,13 @@
    "key_absentees": "Welbeck (75%); Hato (out)"
   },
   {
-   "team": "Liverpool",
-   "missing_attack_pct": 6.8,
-   "missing_defence_pct": 8.0,
-   "form_ratio": 0.83,
-   "attack_mult": 0.957,
-   "concede_mult": 1.016,
-   "key_absentees": "Virgil (50%); Barcola (75%); Munoz (75%); Gakpo (75%)"
+   "team": "Bournemouth",
+   "missing_attack_pct": 7.0,
+   "missing_defence_pct": 5.2,
+   "form_ratio": 0.81,
+   "attack_mult": 0.955,
+   "concede_mult": 1.01,
+   "key_absentees": "Hill (75%); Christie (out)"
   },
   {
    "team": "Brentford",
@@ -109,13 +109,13 @@
    "key_absentees": "Jensen (out)"
   },
   {
-   "team": "Bournemouth",
-   "missing_attack_pct": 6.2,
-   "missing_defence_pct": 5.2,
-   "form_ratio": 0.81,
-   "attack_mult": 0.959,
-   "concede_mult": 1.01,
-   "key_absentees": "Hill (75%); Christie (out)"
+   "team": "Liverpool",
+   "missing_attack_pct": 6.8,
+   "missing_defence_pct": 8.0,
+   "form_ratio": 0.83,
+   "attack_mult": 0.957,
+   "concede_mult": 1.016,
+   "key_absentees": "Virgil (50%); Barcola (75%); Munoz (75%); Gakpo (75%)"
   },
   {
    "team": "Ipswich",
@@ -184,7 +184,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 31 Dec 2026"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 01 Jan 2027"
   },
   {
    "label": "fpl.py",
