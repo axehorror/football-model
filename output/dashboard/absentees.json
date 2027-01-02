@@ -3,9 +3,9 @@
   {
    "team": "Arsenal",
    "player": "Saka",
-   "status": "Injured",
-   "chance": 0,
-   "news": "Thigh injury - Expected back 2 Jan",
+   "status": "Doubtful",
+   "chance": 50,
+   "news": "Thigh injury - 50% chance of playing",
    "share_of_team_minutes_pct": 3.4,
    "share_of_team_xgi_pct": 8.4
   },
@@ -127,6 +127,42 @@
    "share_of_team_xgi_pct": 14.0
   },
   {
+   "team": "Everton",
+   "player": "Mykolenko",
+   "status": "Suspended",
+   "chance": 0,
+   "news": "Suspended until 16 Jan",
+   "share_of_team_minutes_pct": 8.6,
+   "share_of_team_xgi_pct": 4.1
+  },
+  {
+   "team": "Everton",
+   "player": "Branthwaite",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Knee injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 8.5,
+   "share_of_team_xgi_pct": 4.4
+  },
+  {
+   "team": "Everton",
+   "player": "Armstrong",
+   "status": "Suspended",
+   "chance": 0,
+   "news": "Suspended until 16 Jan",
+   "share_of_team_minutes_pct": 7.1,
+   "share_of_team_xgi_pct": 6.1
+  },
+  {
+   "team": "Everton",
+   "player": "Hackney",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Achilles injury - 75% chance of playing",
+   "share_of_team_minutes_pct": 3.3,
+   "share_of_team_xgi_pct": 2.0
+  },
+  {
    "team": "Fulham",
    "player": "King",
    "status": "Injured",
@@ -173,19 +209,10 @@
   },
   {
    "team": "Hull",
-   "player": "Coyle",
-   "status": "Doubtful",
-   "chance": 75,
-   "news": "Concussion - 75% chance of playing",
-   "share_of_team_minutes_pct": 5.8,
-   "share_of_team_xgi_pct": 1.8
-  },
-  {
-   "team": "Hull",
    "player": "Stroud",
-   "status": "Injured",
-   "chance": 0,
-   "news": "Calf injury - Unknown return date",
+   "status": "Doubtful",
+   "chance": 50,
+   "news": "Calf injury - 50% chance of playing",
    "share_of_team_minutes_pct": 3.9,
    "share_of_team_xgi_pct": 1.8
   },
@@ -202,8 +229,8 @@
    "team": "Ipswich",
    "player": "Luki\u0107",
    "status": "Doubtful",
-   "chance": 75,
-   "news": "Unspecified injury - 75% chance of playing",
+   "chance": 50,
+   "news": "Hamstring injury - 50% chance of playing",
    "share_of_team_minutes_pct": 5.9,
    "share_of_team_xgi_pct": 1.8
   },
@@ -222,15 +249,24 @@
    "status": "Injured",
    "chance": 0,
    "news": "Foot injury - Unknown return date",
-   "share_of_team_minutes_pct": 2.1,
-   "share_of_team_xgi_pct": 0.7
+   "share_of_team_minutes_pct": 2.0,
+   "share_of_team_xgi_pct": 0.6
+  },
+  {
+   "team": "Liverpool",
+   "player": "Kerkez",
+   "status": "Doubtful",
+   "chance": 75,
+   "news": "Illness - 75% chance of playing",
+   "share_of_team_minutes_pct": 7.8,
+   "share_of_team_xgi_pct": 1.6
   },
   {
    "team": "Liverpool",
    "player": "Virgil",
    "status": "Doubtful",
-   "chance": 50,
-   "news": "Knee injury - 50% chance of playing",
+   "chance": 25,
+   "news": "Knee injury - 25% chance of playing",
    "share_of_team_minutes_pct": 7.1,
    "share_of_team_xgi_pct": 2.1
   },
@@ -329,7 +365,7 @@
    "player": "Ndoye",
    "status": "Doubtful",
    "chance": 25,
-   "news": "Thigh injury - 25% chance of playing",
+   "news": "Hip injury - 25% chance of playing",
    "share_of_team_minutes_pct": 5.4,
    "share_of_team_xgi_pct": 12.7
   },
@@ -400,8 +436,8 @@
    "team": "Sunderland",
    "player": "Meunier",
    "status": "Doubtful",
-   "chance": 25,
-   "news": "Muscular injury - 25% chance of playing",
+   "chance": 50,
+   "news": "Muscular injury - 50% chance of playing",
    "share_of_team_minutes_pct": 4.1,
    "share_of_team_xgi_pct": 3.2
   },
@@ -418,8 +454,8 @@
    "team": "Sunderland",
    "player": "Rigg",
    "status": "Doubtful",
-   "chance": 50,
-   "news": "Unspecified injury - 50% chance of playing",
+   "chance": 75,
+   "news": "Unspecified injury - 75% chance of playing",
    "share_of_team_minutes_pct": 3.0,
    "share_of_team_xgi_pct": 1.8
   },
@@ -436,7 +472,7 @@
  "meta": [
   {
    "label": "Input",
-   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 01 Jan 2027"
+   "value": "Fantasy Premier League API (player status, chance of playing, season xG+xA, minutes, form), 02 Jan 2027"
   },
   {
    "label": "fpl.py",
